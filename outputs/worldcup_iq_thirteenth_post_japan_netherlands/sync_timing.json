@@ -1,0 +1,113 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 11.58,
+      "duration_seconds": 11.58,
+      "narration": "日本、価値ある勝ち点一です！ オランダ相手に二対二、最後まで食らいつき、グループ初戦で貴重な一ポイントをもぎ取りました。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 11.58,
+      "end_seconds": 24.96,
+      "duration_seconds": 13.38,
+      "narration": "日本の入りは三、四、二、一。うえだ あやせを先頭に、くぼ たけふさと前田大然が間で受け、堂安律と中村敬斗が幅を取ります。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 24.96,
+      "end_seconds": 36.06,
+      "duration_seconds": 11.1,
+      "narration": "五十七分、なかむら けいと。左ウイングバックの位置から内側へ入り、低いシュートで同点。日本の狙いが形になりました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 36.06,
+      "end_seconds": 48.36,
+      "duration_seconds": 12.3,
+      "narration": "そして八十九分。右から、いとう じゅんやのコーナーキック。おがわ こうきが頭で合わせ、かまだ だいちがヘディングでコースを変えて同点です。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 48.36,
+      "end_seconds": 58.87,
+      "duration_seconds": 10.51,
+      "narration": "オランダに二度リードされても追いついた。この勝ち点一は、順位表以上にチームへ勇気を与える一ポイントです！"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 10.24,
+      "duration_seconds": 10.24,
+      "narration": "日本队抢下宝贵的一分！面对荷兰，日本二比二战平对手，在世界杯小组首战展现了强大的韧性。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 10.24,
+      "end_seconds": 23.28,
+      "duration_seconds": 13.04,
+      "narration": "日本开局使用三四二一。上田绮世顶在最前，久保建英和前田大然在中间区域活动，堂安律与中村敬斗负责拉开宽度。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 23.28,
+      "end_seconds": 32.32,
+      "duration_seconds": 9.04,
+      "narration": "第五十七分钟，中村敬斗从左翼卫位置进入内侧，低射破门，把比分扳平。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 32.32,
+      "end_seconds": 43.8,
+      "duration_seconds": 11.48,
+      "narration": "第八十九分钟，伊东纯也从右侧开出角球。小川航基头球争到第一点，鎌田大地再用头改变方向，把比分追平。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 43.8,
+      "end_seconds": 54.72,
+      "duration_seconds": 10.92,
+      "narration": "两次落后，两次追平。面对欧洲强队，这不只是积分榜上的一分，更是给下一场比赛带来信心的一分。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 9.44,
+      "duration_seconds": 9.44,
+      "narration": "Japan have stolen a priceless point! Against the Netherlands, a two-two draw became a statement of resilience in their World Cup opener."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 9.44,
+      "end_seconds": 21.24,
+      "duration_seconds": 11.8,
+      "narration": "Japan started in a three-four-two-one. Ayase Ueda led the line, with Takefusa Kubo and Daizen Maeda between the lines, while Ritsu Doan and Keito Nakamura gave the team width."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 21.24,
+      "end_seconds": 30.68,
+      "duration_seconds": 9.44,
+      "narration": "In the fifty-seventh minute, Keito Nakamura stepped inside from the left wing-back channel and struck low to bring Japan level."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 30.68,
+      "end_seconds": 42.38,
+      "duration_seconds": 11.7,
+      "narration": "Then in the eighty-ninth minute, Junya Ito delivered the corner from the right. Koki Ogawa met it with a header, and Daichi Kamada redirected it with his own header to equalize."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 42.38,
+      "end_seconds": 51.55,
+      "duration_seconds": 9.17,
+      "narration": "Twice behind, twice back. Against a European heavyweight, this is more than one point on the table. It is belief for the next match."
+    }
+  ]
+}

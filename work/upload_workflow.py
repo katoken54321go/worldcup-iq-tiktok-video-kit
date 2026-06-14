@@ -4,7 +4,7 @@ from pathlib import Path
 
 MUSIC_TITLE = "DAI DAI FIFA WORLD CUP 2026"
 MUSIC_SOURCE = "favorites"
-MUSIC_VOLUME_DB = -11
+MUSIC_VOLUME_DB = -15
 TIMEZONE = "Asia/Tokyo"
 DEFAULT_SCHEDULE_TIME = "19:00"
 
@@ -119,7 +119,7 @@ def render_upload_plan(status):
                 f"  Thumbnail: {post.get('thumbnail') or 'missing'}",
                 f"  Duration seconds: {post.get('duration_seconds') or 'unknown'}",
                 f"  Schedule: {post.get('scheduled_for') or status['default_schedule_time']}",
-                "  Checklist: upload video, paste caption, add music, set -11 dB, schedule, verify in Content.",
+                f"  Checklist: upload video, paste caption, add music, set {status['music']['volume_db']} dB, schedule, verify in Content.",
             ]
         )
     lines.extend(

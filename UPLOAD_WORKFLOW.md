@@ -18,7 +18,7 @@ Posting routine:
 2. Use one fresh TikTok Studio upload tab per video.
 3. Confirm the editor Save button is visible before adding music.
 4. Add `DAI DAI FIFA WORLD CUP 2026` from favorites.
-5. Set audio volume to `-11 dB`.
+5. Set audio volume to `-15 dB`.
 6. Schedule the post, then verify it appears in TikTok Studio Content.
 7. Update `scheduled_status.json` after each completed step.
 

@@ -5,7 +5,7 @@ Timezone: Asia/Tokyo
 Default schedule time: 19:00
 Music: DAI DAI FIFA WORLD CUP 2026
 Music source: favorites
-Audio volume: -11 dB
+Audio volume: -15 dB
 
 Preflight
 - Close duplicate TikTok Studio tabs before starting.
@@ -20,21 +20,21 @@ Posts
   Thumbnail: worldcup_iq_07_japanese_thumbnail.jpg
   Duration seconds: 71.16
   Schedule: 19:00
-  Checklist: upload video, paste caption, add music, set -11 dB, schedule, verify in Content.
+  Checklist: upload video, paste caption, add music, set -15 dB, schedule, verify in Content.
 - Chinese
   Video: worldcup_iq_07_chinese_openai_tts_synced.mp4
   Caption: worldcup_iq_07_chinese_upload_text.txt
   Thumbnail: worldcup_iq_07_chinese_thumbnail.jpg
   Duration seconds: 64.37
   Schedule: 19:00
-  Checklist: upload video, paste caption, add music, set -11 dB, schedule, verify in Content.
+  Checklist: upload video, paste caption, add music, set -15 dB, schedule, verify in Content.
 - English
   Video: worldcup_iq_07_english_openai_tts_synced.mp4
   Caption: worldcup_iq_07_english_upload_text.txt
   Thumbnail: worldcup_iq_07_english_thumbnail.jpg
   Duration seconds: 53.9
   Schedule: 19:00
-  Checklist: upload video, paste caption, add music, set -11 dB, schedule, verify in Content.
+  Checklist: upload video, paste caption, add music, set -15 dB, schedule, verify in Content.
 
 Recovery
 - If upload fails, close duplicate TikTok Studio tabs and restart from this post.
