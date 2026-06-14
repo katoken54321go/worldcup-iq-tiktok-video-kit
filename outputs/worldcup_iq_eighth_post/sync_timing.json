@@ -1,0 +1,113 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 10.09,
+      "duration_seconds": 10.09,
+      "narration": "開催国アメリカ、圧巻の四発です！パラグアイを四対一で破り、ワールドカップ初戦を最高の形でスタートしました。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 10.09,
+      "end_seconds": 22.44,
+      "duration_seconds": 12.35,
+      "narration": "アメリカは立ち上がりから前へ出ます。高い位置でボールを奪い、迷わず縦へ。ウェストン・マッケニーのゴールで勢いに乗ると、前半だけで三点を奪いました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 22.44,
+      "end_seconds": 37.28,
+      "duration_seconds": 14.84,
+      "narration": "主役はフォラリン・バログン。相手最終ラインの背後を鋭く突き、ワールドカップ初出場で二得点。プリシッチとティルマンを中心にした速い攻撃が、パラグアイ守備を切り裂きました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 37.28,
+      "end_seconds": 48.52,
+      "duration_seconds": 11.24,
+      "narration": "後半に一点を返されても、アメリカは慌てません。最後は途中出場のジオ・レイナが四点目。攻め切る姿勢を最後まで貫きました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 48.52,
+      "end_seconds": 63.04,
+      "duration_seconds": 14.52,
+      "narration": "これで開催三か国は、すべて初戦で勝ち点を獲得。メキシコとアメリカは勝利、カナダは引き分けです。三つの開催国に、おめでとうございます！ワールドカップは、ここからさらに熱くなります！"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 8.94,
+      "duration_seconds": 8.94,
+      "narration": "The United States have arrived with a four-goal statement! The hosts beat Paraguay four to one and opened their World Cup in style."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 8.94,
+      "end_seconds": 20.52,
+      "duration_seconds": 11.58,
+      "narration": "From the opening whistle, the U.S. pressed high and attacked forward immediately. Weston McKennie made the breakthrough, and the hosts struck three times before halftime."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 20.52,
+      "end_seconds": 32.82,
+      "duration_seconds": 12.3,
+      "narration": "Folarin Balogun was the star. His explosive runs behind the defensive line produced two goals on his World Cup debut, while Christian Pulisic and Malik Tillman drove the attack."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 32.82,
+      "end_seconds": 42.96,
+      "duration_seconds": 10.14,
+      "narration": "Paraguay pulled one back in the second half, but the U.S. never lost control. Substitute Gio Reyna added the fourth and completed a commanding opening victory."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 42.96,
+      "end_seconds": 54.41,
+      "duration_seconds": 11.45,
+      "narration": "All three host nations earned points in their first match. Mexico and the United States won, while Canada drew. Congratulations to all three hosts. This World Cup is only getting hotter!"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 8.84,
+      "duration_seconds": 8.84,
+      "narration": "东道主美国队，用四个进球强势亮相！他们四比一击败巴拉圭，取得世界杯开门红。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 8.84,
+      "end_seconds": 21.38,
+      "duration_seconds": 12.54,
+      "narration": "比赛开始后，美国队立即展开高位压迫，夺回球权后快速向前。韦斯顿·麦肯尼率先破门，球队在上半场就攻入三球。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 21.38,
+      "end_seconds": 37.66,
+      "duration_seconds": 16.28,
+      "narration": "福拉林·巴洛贡成为全场焦点。他不断冲击防线身后，在世界杯首秀中梅开二度。普利西奇和马利克·蒂尔曼带动的快速进攻，让巴拉圭难以招架。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 37.66,
+      "end_seconds": 48.5,
+      "duration_seconds": 10.84,
+      "narration": "巴拉圭在下半场扳回一球，但美国队没有慌乱。替补登场的吉奥·雷纳攻入第四球，为这场大胜画上句号。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 48.5,
+      "end_seconds": 61.56,
+      "duration_seconds": 13.06,
+      "narration": "至此，三个东道主都在首场比赛中拿到积分。墨西哥和美国获胜，加拿大战平。祝贺三个东道主！世界杯的热度，还在继续上升！"
+    }
+  ]
+}

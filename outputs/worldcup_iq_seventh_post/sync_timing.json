@@ -1,0 +1,113 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 11.75,
+      "duration_seconds": 11.75,
+      "narration": "開催国カナダ、おめでとうございます！ ボスニア・ヘルツェゴビナと一対一で引き分け、男子ワールドカップ史上初めて勝ち点を獲得しました。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 11.75,
+      "end_seconds": 22.78,
+      "duration_seconds": 11.03,
+      "narration": "試合は二十一分、ボスニアのヨヴォ・ルキッチがコーナーキックを頭で決めて先制。カナダはセットプレーの一発で、追いかける展開になります。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 22.78,
+      "end_seconds": 35.82,
+      "duration_seconds": 13.04,
+      "narration": "それでもカナダはサイドに幅を作り、相手陣内へ押し込み続けました。ゴール前まで運びながら、最後のシュートとラストパスだけが届かない、苦しい時間が続きます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 35.82,
+      "end_seconds": 50.35,
+      "duration_seconds": 14.53,
+      "narration": "そして、ななじゅうはっぷん。プロミス・デイヴィッドのパスを受けたサイル・ラリンが、相手を背負いながら素早く反転し、同点ゴール。投入からおよそ二分で、国の歴史を変えました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 50.35,
+      "end_seconds": 71.16,
+      "duration_seconds": 20.81,
+      "narration": "カナダは千九百八十六年と二千二十二年の六試合をすべて敗れていました。七試合目でつかんだ、初めての勝ち点です。勝利ではなくても、これは確かな第一歩。開催国カナダ、本当におめでとうございます！"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 8.48,
+      "duration_seconds": 8.48,
+      "narration": "Congratulations, Canada! The co-hosts drew one one with Bosnia and Herzegovina and earned the first men's World Cup point in their history."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 8.48,
+      "end_seconds": 16.41,
+      "duration_seconds": 7.93,
+      "narration": "Bosnia took the lead in the twenty-first minute. Jovo Lukić attacked a corner and powered in the header, forcing Canada to chase the match."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 16.41,
+      "end_seconds": 25.4,
+      "duration_seconds": 8.99,
+      "narration": "Canada kept creating width and pushing Bosnia deeper. They reached dangerous areas again and again, but the final pass and finish would not arrive."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 25.4,
+      "end_seconds": 38.04,
+      "duration_seconds": 12.64,
+      "narration": "Then came the seventy-eighth minute. Promise David found Cyle Larin, who received with a defender behind him, turned quickly, and fired home. Larin had entered the match only about two minutes earlier."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 38.04,
+      "end_seconds": 53.9,
+      "duration_seconds": 15.86,
+      "narration": "Canada had lost all six of their previous World Cup matches across nineteen eighty-six and twenty twenty-two. In match number seven, they finally earned a point. It is not yet a victory, but it is a historic first step. Congratulations, Canada!"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 7.55,
+      "duration_seconds": 7.55,
+      "narration": "恭喜东道主加拿大！ 他们一比一战平波黑，拿到了加拿大男足世界杯历史上的第一个积分。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 7.55,
+      "end_seconds": 19.73,
+      "duration_seconds": 12.18,
+      "narration": "第二十一分钟，波黑利用角球取得领先。约沃·卢基奇冲向落点，头球破门，加拿大不得不开始追赶比分。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 19.73,
+      "end_seconds": 33.16,
+      "duration_seconds": 13.43,
+      "narration": "加拿大随后不断利用场地宽度，把对手压回禁区附近。他们多次进入危险区域，但最后一传和临门一脚始终差了一点。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 33.16,
+      "end_seconds": 49.06,
+      "duration_seconds": 15.9,
+      "narration": "第七十八分钟，普罗米斯·戴维送出传球。赛尔·拉林背对防守接球，快速转身完成破门。他替补登场仅仅大约两分钟，就改写了加拿大足球的历史。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 49.06,
+      "end_seconds": 64.37,
+      "duration_seconds": 15.31,
+      "narration": "加拿大在一九八六年和二零二二年的六场世界杯比赛中全部失利。第七场比赛，他们终于拿到了第一个积分。虽然还不是胜利，但这是历史性的第一步。恭喜加拿大！"
+    }
+  ]
+}

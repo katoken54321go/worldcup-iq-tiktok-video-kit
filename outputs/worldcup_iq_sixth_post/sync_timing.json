@@ -1,0 +1,113 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 13.79,
+      "duration_seconds": 13.79,
+      "narration": "緊急速報です。日本代表キャプテン、遠藤航が怪我によりワールドカップのメンバーから離脱。そして今回の活動をもって、日本代表を引退すると表明しました。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 13.79,
+      "end_seconds": 27.63,
+      "duration_seconds": 13.84,
+      "narration": "残念でなりません。遠藤は球際で戦い、こぼれ球を回収し、危険な場所を埋め続けました。それ以上に、苦しい時ほど仲間を前へ向かせた、日本のキャプテンでした。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 27.63,
+      "end_seconds": 43.12,
+      "duration_seconds": 15.49,
+      "narration": "本人は、できることは全てやったので後悔はない、このチームを誇りに思うと伝えています。そして日本がワールドカップで優勝する瞬間は必ず来ると、仲間へ夢を託しました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 43.12,
+      "end_seconds": 61.8,
+      "duration_seconds": 18.68,
+      "narration": "その中で緊急招集されたのが、町野修斗です。読み方は、まちの、しゅうと。身長百八十五センチのフォワードで、日本代表十四試合五得点。前回のワールドカップでも追加招集を経験しています。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 61.8,
+      "end_seconds": 81.6,
+      "duration_seconds": 19.8,
+      "narration": "町野に遠藤と同じ仕事を求めるのではありません。リーダーの穴はチーム全員で埋める。そして町野は、ゴール前の強さ、空中戦、シュートで新しい力を加える。遠藤への感謝を胸に、町野修斗と日本代表を全力で応援しましょう。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 10.14,
+      "duration_seconds": 10.14,
+      "narration": "Breaking news. Japan captain Wataru Endo has withdrawn from the World Cup squad because of injury. He has also announced that this national team camp will be his last."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 10.14,
+      "end_seconds": 23.09,
+      "duration_seconds": 12.95,
+      "narration": "This is a painful loss. Endo fought for every duel, recovered loose balls, covered danger, and kept Japan moving forward. More than a midfielder, he was the captain who gave the team courage under pressure."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 23.09,
+      "end_seconds": 33.78,
+      "duration_seconds": 10.69,
+      "narration": "Endo says he did everything he could and has no regrets. He is proud of this team, and he believes the day Japan wins the World Cup will come. He leaves that dream with his teammates."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 33.78,
+      "end_seconds": 44.88,
+      "duration_seconds": 11.1,
+      "narration": "Japan have called up Shuto Machino. The six-foot-one striker has five goals in fourteen international appearances and was also added to Japan's squad during the 2022 World Cup."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 44.88,
+      "end_seconds": 62.5,
+      "duration_seconds": 17.62,
+      "narration": "Machino is not a direct replacement for Endo. The whole team must share the leadership gap. Machino's job is different: bring strength in the box, aerial presence, link play, and finishing. Thank you, Captain Endo. Now we stand behind Shuto Machino and Japan."
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 12.08,
+      "duration_seconds": 12.08,
+      "narration": "紧急消息。日本队长远藤航因为受伤退出世界杯名单。他同时宣布，本次国家队活动将是自己最后一次为日本队效力。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 12.08,
+      "end_seconds": 28.22,
+      "duration_seconds": 16.14,
+      "narration": "这无疑是令人遗憾的消息。远藤航在对抗中战斗，抢回球权，填补危险区域，也总能在困难时刻带领队友向前。他不仅是中场核心，更是日本队真正的队长。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 28.22,
+      "end_seconds": 42.06,
+      "duration_seconds": 13.84,
+      "narration": "远藤航表示，自己已经做完了所有能做的事，所以没有遗憾。他为这支球队感到骄傲，也相信日本队夺得世界杯冠军的那一天一定会到来。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 42.06,
+      "end_seconds": 58.75,
+      "duration_seconds": 16.69,
+      "narration": "日本队紧急征召了町野修斗。日语读音是，马奇诺，修托。他身高一百八十五厘米，代表日本出场十四次，打进五球。二零二二年世界杯时，他也曾递补入选。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 58.75,
+      "end_seconds": 80.21,
+      "duration_seconds": 21.46,
+      "narration": "町野并不是远藤航同位置的替代者。队长留下的空缺，需要全队一起填补。町野的任务，是用禁区内的力量、头球、配合和射门，为球队增加新的武器。感谢远藤队长，现在让我们支持町野修斗和日本队。"
+    }
+  ]
+}

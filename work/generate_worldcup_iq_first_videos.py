@@ -11,6 +11,7 @@ import imageio.v2 as imageio
 import imageio_ffmpeg
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+from language_fonts import resolve_font_path
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,23 +24,7 @@ W, H = 720, 1280
 FPS = 24
 
 
-def find_font():
-    candidates = [
-        Path(r"C:\Windows\Fonts\msyhbd.ttc"),
-        Path(r"C:\Windows\Fonts\msyh.ttc"),
-        Path(r"C:\Windows\Fonts\meiryo.ttc"),
-        Path(r"C:\Windows\Fonts\YuGothB.ttc"),
-        Path(r"C:\Windows\Fonts\YuGothM.ttc"),
-        Path(r"C:\Windows\Fonts\msgothic.ttc"),
-        Path(r"C:\Windows\Fonts\arial.ttf"),
-    ]
-    for path in candidates:
-        if path.exists():
-            return path
-    raise FileNotFoundError("No usable font found")
-
-
-FONT_PATH = find_font()
+FONT_PATH = resolve_font_path("ja")
 
 
 def font(size):
@@ -51,6 +36,16 @@ FONT_TITLE = font(46)
 FONT_BODY = font(34)
 FONT_SMALL = font(24)
 FONT_TAG = font(22)
+
+
+def set_language_fonts(lang):
+    global FONT_PATH, FONT_HOOK, FONT_TITLE, FONT_BODY, FONT_SMALL, FONT_TAG
+    FONT_PATH = resolve_font_path(lang)
+    FONT_HOOK = font(52)
+    FONT_TITLE = font(46)
+    FONT_BODY = font(34)
+    FONT_SMALL = font(24)
+    FONT_TAG = font(22)
 
 
 LANG = {
@@ -361,6 +356,7 @@ def mux_audio(video_path, audio_path, final_path):
 
 
 def make_video(lang, spec):
+    set_language_fonts(lang)
     temp_video = OUT_DIR / f"_{lang}_video_only.mp4"
     temp_audio = OUT_DIR / f"_{lang}_silent.m4a"
     final = OUT_DIR / spec["filename"]

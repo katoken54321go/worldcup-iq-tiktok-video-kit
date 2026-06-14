@@ -1,0 +1,113 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 9.49,
+      "duration_seconds": 9.49,
+      "narration": "王国ブラジルを救った、ヴィニシウスの個の力です！モロッコとの注目対決は、一対一の引き分けとなりました。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 9.49,
+      "end_seconds": 21.57,
+      "duration_seconds": 12.08,
+      "narration": "先制したのはモロッコ。二十一分、ブラヒム・ディアスの鋭い縦パスにイスマエル・サイバリが抜け出し、冷静なループシュートでゴールを奪います。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 21.57,
+      "end_seconds": 34.16,
+      "duration_seconds": 12.59,
+      "narration": "しかし三十二分、ヴィニシウス・ジュニオールが反撃。左サイドから角度のない位置へ進入し、強烈な一撃。代表五十試合目で十点目を記録しました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 34.16,
+      "end_seconds": 45.4,
+      "duration_seconds": 11.24,
+      "narration": "試合を動かしたのはモロッコの中盤です。十八歳のアイユーブ・ブアディを中心に中央で優位を作り、ブラジルの攻撃を何度も止めました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 45.4,
+      "end_seconds": 57.76,
+      "duration_seconds": 12.36,
+      "narration": "後半、ブラジルは配置を修正して押し返しましたが、モロッコも最後まで崩れません。両チームが優勝候補の力を見せた一戦。次の試合も見逃せません！"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 8.53,
+      "duration_seconds": 8.53,
+      "narration": "Vinicius Junior rescued Brazil with a moment of individual brilliance! Their World Cup opener against Morocco finished one one."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 8.53,
+      "end_seconds": 18.57,
+      "duration_seconds": 10.04,
+      "narration": "Morocco struck first in the twenty-first minute. Brahim Diaz split the defense with a superb vertical pass, and Ismael Saibari finished with a composed lob."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 18.57,
+      "end_seconds": 27.92,
+      "duration_seconds": 9.35,
+      "narration": "Eleven minutes later, Vinicius answered. He attacked from the left and scored from a tight angle, recording his tenth Brazil goal in his fiftieth appearance."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 27.92,
+      "end_seconds": 37.05,
+      "duration_seconds": 9.13,
+      "narration": "Morocco's midfield shaped the match. Eighteen-year-old Ayyoub Bouaddi helped create central superiority and repeatedly disrupted Brazil's rhythm."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 37.05,
+      "end_seconds": 47.06,
+      "duration_seconds": 10.01,
+      "narration": "Brazil improved their structure after halftime, but Morocco never broke. Two genuine contenders shared the points, and both gave the rest of Group C a warning."
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 11.63,
+      "duration_seconds": 11.63,
+      "narration": "维尼修斯用一次精彩的个人表演，拯救了巴西队！巴西与摩洛哥的世界杯首战，最终一比一战平。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 11.63,
+      "end_seconds": 22.92,
+      "duration_seconds": 11.29,
+      "narration": "第21分钟，摩洛哥率先进球。卜拉欣·迪亚斯送出精准直塞，伊斯梅尔·赛巴里冷静挑射破门。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 22.92,
+      "end_seconds": 35.82,
+      "duration_seconds": 12.9,
+      "narration": "第32分钟，维尼修斯·儒尼奥尔从左路突破，在小角度完成强力射门。这是他代表巴西出战第50场时打入的第10球。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 35.82,
+      "end_seconds": 47.3,
+      "duration_seconds": 11.48,
+      "narration": "摩洛哥的中场表现非常出色。18岁的阿尤布·布阿迪帮助球队在中路形成优势，多次打乱巴西的进攻节奏。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 47.3,
+      "end_seconds": 59.06,
+      "duration_seconds": 11.76,
+      "narration": "下半场，巴西调整阵型并加强进攻，但摩洛哥始终没有崩溃。两支夺冠热门各取一分，C组的竞争已经全面升温！"
+    }
+  ]
+}

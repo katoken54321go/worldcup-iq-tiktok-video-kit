@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 7.09,
+      "duration_seconds": 7.09,
+      "narration": "後半アディショナルタイム、歴史が動いた！ カタールがスイスと一対一で引き分けました！"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 7.09,
+      "end_seconds": 17.09,
+      "duration_seconds": 10.0,
+      "narration": "十七分、スイスのブレール・エンボロがペナルティーキックを成功。ボールを支配し、カタールのゴールへ圧力をかけ続けます。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 17.09,
+      "end_seconds": 27.18,
+      "duration_seconds": 10.09,
+      "narration": "スイスのシュートは二十六本。それでもカタールは中央を固め、ゴールキーパーを中心に一失点で耐え続けました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 27.18,
+      "end_seconds": 37.98,
+      "duration_seconds": 10.8,
+      "narration": "そして九十分プラス四分。左からのクロスがミロ・ミュハイムに当たり、オウンゴール！ カタールがワールドカップ史上初の勝ち点をつかみました！"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 8.7,
+      "duration_seconds": 8.7,
+      "narration": "补时阶段，历史被改写！卡塔尔一比一战平瑞士，拿到队史第一个世界杯积分。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 8.7,
+      "end_seconds": 16.94,
+      "duration_seconds": 8.24,
+      "narration": "第 十七 分钟，布雷尔·恩博洛罚进点球，瑞士依靠持续压迫掌控比赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 16.94,
+      "end_seconds": 26.77,
+      "duration_seconds": 9.83,
+      "narration": "瑞士全场完成二十六次射门，但卡塔尔始终保护中路，依靠顽强防守和门将表现保留希望。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 26.77,
+      "end_seconds": 37.79,
+      "duration_seconds": 11.02,
+      "narration": "第 九十四 分钟，左路传中击中米罗·穆海姆后飞入球门。一个戏剧性的乌龙球，为卡塔尔带来历史性一分。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 7.6,
+      "duration_seconds": 7.6,
+      "narration": "History arrived in stoppage time! Qatar drew one one with Switzerland and earned their first World Cup point."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 7.6,
+      "end_seconds": 15.15,
+      "duration_seconds": 7.55,
+      "narration": "Breel Embolo converted a penalty in the seventeenth minute, and Switzerland controlled the match with sustained pressure."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 15.15,
+      "end_seconds": 23.08,
+      "duration_seconds": 7.93,
+      "narration": "Switzerland attempted twenty-six shots, but Qatar protected the center and stayed alive through disciplined defending and goalkeeping."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 23.08,
+      "end_seconds": 32.44,
+      "duration_seconds": 9.36,
+      "narration": "Then, in the fourth minute of stoppage time, a cross struck Miro Muheim and went in. An own goal, a dramatic equalizer, and a historic point for Qatar."
+    }
+  ]
+}

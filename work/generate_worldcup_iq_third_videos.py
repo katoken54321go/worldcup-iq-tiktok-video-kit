@@ -15,6 +15,8 @@ import imageio.v2 as imageio
 import imageio_ffmpeg
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+from language_fonts import resolve_font_path
+from upload_workflow import write_upload_workflow_files
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -38,22 +40,7 @@ BASE_INSTRUCTIONS = (
 )
 
 
-def find_font():
-    for path in [
-        Path(r"C:\Windows\Fonts\msyhbd.ttc"),
-        Path(r"C:\Windows\Fonts\msyh.ttc"),
-        Path(r"C:\Windows\Fonts\meiryob.ttc"),
-        Path(r"C:\Windows\Fonts\meiryo.ttc"),
-        Path(r"C:\Windows\Fonts\YuGothB.ttc"),
-        Path(r"C:\Windows\Fonts\YuGothM.ttc"),
-        Path(r"C:\Windows\Fonts\arial.ttf"),
-    ]:
-        if path.exists():
-            return path
-    raise FileNotFoundError("No usable font found")
-
-
-FONT_PATH = find_font()
+FONT_PATH = resolve_font_path("ja")
 
 
 def font(size):
@@ -65,6 +52,16 @@ FONT_TITLE = font(44)
 FONT_BODY = font(33)
 FONT_SMALL = font(24)
 FONT_TAG = font(22)
+
+
+def set_language_fonts(lang):
+    global FONT_PATH, FONT_HOOK, FONT_TITLE, FONT_BODY, FONT_SMALL, FONT_TAG
+    FONT_PATH = resolve_font_path(lang)
+    FONT_HOOK = font(54)
+    FONT_TITLE = font(44)
+    FONT_BODY = font(33)
+    FONT_SMALL = font(24)
+    FONT_TAG = font(22)
 
 
 LANG = {
@@ -98,7 +95,7 @@ LANG = {
             "だから受けてから考えるのではなく、受けた瞬間に次のプレーへ入れる。\n\n"
             "ファーストタッチの向きは、準備の差。\n"
             "次は誰の受け方を見たいですか？\n\n"
-            "#久保建英 #サッカー日本代表 #日本代表 #SAMURAIBLUE #ワールドカップ #W杯 #サッカー解説 #サッカーIQ #戦術分析 #首振り #ファーストタッチ #TikTokサッカー"
+            "#久保建英 #サッカー日本代表 #日本代表 #SAMURAIBLUE #ワールドカップ #W杯 #サッカー解説 #サッカーIQ #戦術分析 #首振り #ファーストタッチ #TikTokサッカー #TikTokSoccerキャンペーン #tiktoksoccercampaign #soccertiktok"
         ),
     },
     "en": {
@@ -130,7 +127,7 @@ LANG = {
             "That is why his first touch can take him straight into the next play.\n\n"
             "The first touch shows the preparation.\n"
             "Whose receiving should we watch next?\n\n"
-            "#TakefusaKubo #JapanFootball #SamuraiBlue #WorldCup #FIFAWorldCup #FootballTactics #SoccerTactics #FootballIQ #FirstTouch #Scanning #SoccerAnalysis #TikTokFootball"
+            "#TakefusaKubo #JapanFootball #SamuraiBlue #WorldCup #FIFAWorldCup #FootballTactics #SoccerTactics #FootballIQ #FirstTouch #Scanning #SoccerAnalysis #TikTokFootball #TikTokSoccerキャンペーン #tiktoksoccercampaign #soccertiktok"
         ),
     },
     "zh": {
@@ -163,7 +160,7 @@ LANG = {
             "所以第一脚触球，就能直接进入下一步。\n\n"
             "第一脚触球的方向，就是准备质量的体现。\n"
             "下次你想看谁的接球方式？\n\n"
-            "#久保建英 #日本队 #日本足球 #世界杯 #FIFA世界杯 #足球战术 #足球分析 #足球IQ #第一脚触球 #抬头观察 #TikTok足球"
+            "#久保建英 #日本队 #日本足球 #世界杯 #FIFA世界杯 #足球战术 #足球分析 #足球IQ #第一脚触球 #抬头观察 #TikTok足球 #TikTokSoccerキャンペーン #tiktoksoccercampaign #soccertiktok"
         ),
     },
 }
@@ -341,6 +338,7 @@ def mux_audio(video_path, audio_path, final_path, shortest=True):
 
 
 def make_base_video(lang, spec):
+    set_language_fonts(lang)
     temp_video = OUT_DIR / f"_{lang}_video_only.mp4"
     temp_audio = OUT_DIR / f"_{lang}_silent.m4a"
     final = OUT_DIR / spec["base_video"]
@@ -424,6 +422,7 @@ def main():
         audio = create_tts(key, spec)
         outputs.append(add_tts_audio(spec, audio))
     write_upload_texts(selected)
+    write_upload_workflow_files(OUT_DIR)
     for path in outputs:
         print(path)
 

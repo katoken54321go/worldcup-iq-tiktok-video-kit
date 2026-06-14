@@ -15,6 +15,8 @@ import imageio.v2 as imageio
 import imageio_ffmpeg
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+from language_fonts import resolve_font_path
+from upload_workflow import write_upload_workflow_files
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -42,22 +44,7 @@ BASE_INSTRUCTIONS = (
 )
 
 
-def find_font():
-    for path in [
-        Path(r"C:\Windows\Fonts\msyhbd.ttc"),
-        Path(r"C:\Windows\Fonts\msyh.ttc"),
-        Path(r"C:\Windows\Fonts\meiryob.ttc"),
-        Path(r"C:\Windows\Fonts\meiryo.ttc"),
-        Path(r"C:\Windows\Fonts\YuGothB.ttc"),
-        Path(r"C:\Windows\Fonts\YuGothM.ttc"),
-        Path(r"C:\Windows\Fonts\arial.ttf"),
-    ]:
-        if path.exists():
-            return path
-    raise FileNotFoundError("No usable font found")
-
-
-FONT_PATH = find_font()
+FONT_PATH = resolve_font_path("ja")
 
 
 def font(size):
@@ -70,6 +57,17 @@ FONT_BODY = font(33)
 FONT_SMALL = font(24)
 FONT_TAG = font(22)
 FONT_TINY = font(18)
+
+
+def set_language_fonts(lang):
+    global FONT_PATH, FONT_HOOK, FONT_TITLE, FONT_BODY, FONT_SMALL, FONT_TAG, FONT_TINY
+    FONT_PATH = resolve_font_path(lang)
+    FONT_HOOK = font(58)
+    FONT_TITLE = font(44)
+    FONT_BODY = font(33)
+    FONT_SMALL = font(24)
+    FONT_TAG = font(22)
+    FONT_TINY = font(18)
 
 
 LANG = {
@@ -100,7 +98,7 @@ LANG = {
             "日本語、英語、中国語で、試合の見どころ、結果、勝敗を分けたポイントを解説。\n\n"
             "日本代表だけじゃなく、各国の試合も追いかけます。\n"
             "ここから一緒に、世界のサッカーを楽しみましょう。\n\n"
-            "#ワールドカップ #W杯 #サッカー日本代表 #日本代表 #SAMURAIBLUE #FIFAワールドカップ #サッカー解説 #サッカーIQ #戦術分析 #開幕戦 #TikTokサッカー"
+            "#ワールドカップ #W杯 #サッカー日本代表 #日本代表 #SAMURAIBLUE #FIFAワールドカップ #サッカー解説 #サッカーIQ #戦術分析 #開幕戦 #TikTokサッカー #TikTokSoccerキャンペーン #tiktoksoccercampaign #soccertiktok"
         ),
     },
     "en": {
@@ -130,7 +128,7 @@ LANG = {
             "We will break down key moments, match results, tactics, and players to watch.\n\n"
             "Not only Japan. We will follow big matches from every country.\n"
             "Japan's first match is June 14 vs the Netherlands.\n\n"
-            "#WorldCup #FIFAWorldCup #JapanFootball #SamuraiBlue #FootballTactics #SoccerTactics #FootballIQ #MatchAnalysis #OpeningMatch #TikTokFootball"
+            "#WorldCup #FIFAWorldCup #JapanFootball #SamuraiBlue #FootballTactics #SoccerTactics #FootballIQ #MatchAnalysis #OpeningMatch #TikTokFootball #TikTokSoccerキャンペーン #tiktoksoccercampaign #soccertiktok"
         ),
     },
     "zh": {
@@ -160,7 +158,7 @@ LANG = {
             "我们会解析比赛看点、赛果、胜负关键和战术变化。\n\n"
             "不只看日本队，也会追各国的重要比赛。\n"
             "日本队首战是6月14日，对阵荷兰。\n\n"
-            "#世界杯 #FIFA世界杯 #日本队 #日本足球 #足球战术 #足球分析 #足球IQ #赛果解析 #开幕战 #TikTok足球"
+            "#世界杯 #FIFA世界杯 #日本队 #日本足球 #足球战术 #足球分析 #足球IQ #赛果解析 #开幕战 #TikTok足球 #TikTokSoccerキャンペーン #tiktoksoccercampaign #soccertiktok"
         ),
     },
 }
@@ -329,6 +327,7 @@ def mux_audio(video_path, audio_path, final_path, shortest=True):
 
 
 def make_base_video(lang, spec, crest_path):
+    set_language_fonts(lang)
     temp_video = OUT_DIR / f"_{lang}_video_only.mp4"
     temp_audio = OUT_DIR / f"_{lang}_silent.m4a"
     final = OUT_DIR / spec["base_video"]
@@ -420,6 +419,7 @@ def main():
         audio = create_tts(key, spec)
         outputs.append(add_tts_audio(spec, audio))
     write_upload_texts(selected)
+    write_upload_workflow_files(OUT_DIR)
     for path in outputs:
         print(path)
 

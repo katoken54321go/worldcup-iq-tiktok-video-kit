@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 7.6,
+      "duration_seconds": 7.6,
+      "narration": "大会序盤の大番狂わせ！ オーストラリアが、トルコを二対ゼロで撃破しました！"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 7.6,
+      "end_seconds": 21.1,
+      "duration_seconds": 13.5,
+      "narration": "二十七分、ネストリー・イランクンダが左から中央へ一気に加速。相手を外して右足を振り抜き、ワールドカップ初出場で先制します。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 21.1,
+      "end_seconds": 33.33,
+      "duration_seconds": 12.23,
+      "narration": "ボール保持率はわずか二十八パーセント。それでも最終ラインは中央を締め、初出場のゴールキーパー、パトリック・ビーチが八本のセーブ。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 33.33,
+      "end_seconds": 44.54,
+      "duration_seconds": 11.21,
+      "narration": "七十五分にはコナー・メトカーフが独走から追加点。耐えて、走って、仕留める。オーストラリアが二十年ぶりに初戦を制しました！"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 7.04,
+      "duration_seconds": 7.04,
+      "narration": "本届世界杯第一个大冷门！澳大利亚二比零击败土耳其。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 7.04,
+      "end_seconds": 18.48,
+      "duration_seconds": 11.44,
+      "narration": "第 二十七 分钟，内斯托里·伊兰昆达从左路高速冲向中路，摆脱防守后右脚破门，完成世界杯首秀进球。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 18.48,
+      "end_seconds": 29.63,
+      "duration_seconds": 11.15,
+      "narration": "澳大利亚控球率只有百分之二十八，但他们牢牢保护中路。首次登场的门将帕特里克·比奇完成八次扑救。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 29.63,
+      "end_seconds": 43.69,
+      "duration_seconds": 14.06,
+      "narration": "第 七十五 分钟，康纳·梅特卡夫利用反击再下一城。承受压力、攻击空间、完成致命一击，澳大利亚二十年来首次赢下世界杯首战。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 5.84,
+      "duration_seconds": 5.84,
+      "narration": "The first major shock of the tournament! Australia defeated Turkiye two nil in Vancouver."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 5.84,
+      "end_seconds": 15.43,
+      "duration_seconds": 9.59,
+      "narration": "In the twenty-seventh minute, Nestory Irankunda exploded from the left into the center and finished with his right foot on his World Cup debut."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 15.43,
+      "end_seconds": 25.67,
+      "duration_seconds": 10.24,
+      "narration": "Australia had only twenty-eight percent possession, but protected the center brilliantly. Debut goalkeeper Patrick Beach produced eight saves."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 25.67,
+      "end_seconds": 37.79,
+      "duration_seconds": 12.12,
+      "narration": "Connor Metcalfe sealed it in the seventy-fifth minute with another powerful transition. Australia absorbed the pressure, attacked the space, and won their opener for the first time in twenty years."
+    }
+  ]
+}

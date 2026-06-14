@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 6.35,
+      "duration_seconds": 6.35,
+      "narration": "三十六年ぶりの歓喜！ スコットランドが、ハイチを一対ゼロで下しました！"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 6.35,
+      "end_seconds": 16.3,
+      "duration_seconds": 9.95,
+      "narration": "決勝点は二十八分。左からの低いクロスへジョン・マッギンが走り込み、最後は体に当ててゴールへ押し込みます。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 16.3,
+      "end_seconds": 26.13,
+      "duration_seconds": 9.83,
+      "narration": "ハイチはフランツディ・ピエロを狙ったクロスと空中戦で反撃。しかしスコットランドは中央を締め、最後の一線を越えさせません。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 26.13,
+      "end_seconds": 37.65,
+      "duration_seconds": 11.52,
+      "narration": "スコットランドにとってワールドカップでの勝利は一九九〇年以来。内容には課題を残しても、グループCで歴史的な勝ち点三です！"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 7.19,
+      "duration_seconds": 7.19,
+      "narration": "三十六年的等待结束了！苏格兰一比零击败海地，赢得世界杯开门红。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 7.19,
+      "end_seconds": 17.28,
+      "duration_seconds": 10.09,
+      "narration": "第 二十八 分钟，约翰·麦金冲向左路低平传中，把球送入球门，打进全场唯一进球。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 17.28,
+      "end_seconds": 27.28,
+      "duration_seconds": 10.0,
+      "narration": "海地随后围绕弗朗茨迪·皮埃罗加强高空进攻，但苏格兰封锁中路，并控制了危险的第二落点。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 27.28,
+      "end_seconds": 37.05,
+      "duration_seconds": 9.77,
+      "narration": "这是苏格兰自一九九零年以来的首场世界杯胜利。表现并不完美，但这三分足以载入历史。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 6.23,
+      "duration_seconds": 6.23,
+      "narration": "Thirty-six years of waiting are over! Scotland defeated Haiti one nil in their World Cup return."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 6.23,
+      "end_seconds": 13.13,
+      "duration_seconds": 6.9,
+      "narration": "The winner arrived in the twenty-eighth minute. John McGinn attacked a low cross and forced the ball over the line."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 13.13,
+      "end_seconds": 22.12,
+      "duration_seconds": 8.99,
+      "narration": "Haiti responded through Frantzdy Pierrot and repeated aerial pressure, but Scotland protected the center and survived the dangerous second balls."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 22.12,
+      "end_seconds": 32.63,
+      "duration_seconds": 10.51,
+      "narration": "It is Scotland's first World Cup victory since nineteen ninety. The performance was not perfect, but these are three historic points in Group C."
+    }
+  ]
+}
