@@ -18,6 +18,11 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from language_fonts import resolve_font_path
 from upload_workflow import write_upload_workflow_files
+from video_rules import (
+    is_japanese_language_key,
+    prepare_tts_segments_for_language,
+    validate_japanese_tts_pronunciations,
+)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -572,7 +577,11 @@ def create_tts_segments(key, lang, spec):
     ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
     paths = []
     durations = []
-    for scene_idx, text in enumerate(spec["tts_segments"]):
+    tts_segments = prepare_tts_segments_for_language(lang, spec["tts_segments"])
+    if is_japanese_language_key(lang):
+        validate_japanese_tts_pronunciations(tts_segments, f"{OUT_DIR.name} {lang} TTS")
+    spec["tts_segments"] = tts_segments
+    for scene_idx, text in enumerate(tts_segments):
         audio_path = OUT_DIR / f"_{lang}_scene_{scene_idx}.mp3"
         payload = {
             "model": MODEL,

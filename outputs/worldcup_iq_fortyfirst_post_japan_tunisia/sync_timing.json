@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.83,
+      "duration_seconds": 9.83,
+      "narration": "日本、歴史の千試合目で四発です！チュニジアを四対ゼロ、うえだ あやせの二発で世界へ強烈なメッセージです。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.83,
+      "end_seconds": 20.76,
+      "duration_seconds": 10.93,
+      "narration": "開始四分、なかむら けいとのパスから、かまだ だいち。早すぎる先制点で、日本が試合の空気を一気に握りました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.76,
+      "end_seconds": 32.0,
+      "duration_seconds": 11.24,
+      "narration": "三十一分には、うえだ あやせが抜け出して追加点。さらに、いとう じゅんやが決め、八十四分には、うえだがヘディングで二点目です。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 32.0,
+      "end_seconds": 42.42,
+      "duration_seconds": 10.42,
+      "narration": "四対ゼロは、アジア勢としても歴史的な大勝。日本はオランダと勝ち点で並び、決勝トーナメントへ大きく前進しました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.3,
+      "duration_seconds": 9.3,
+      "narration": "世界杯历史第1000场，日本打进四球。四比零击败突尼斯，上田绮世梅开二度。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.3,
+      "end_seconds": 19.49,
+      "duration_seconds": 10.19,
+      "narration": "开场第4分钟，中村敬斗送出关键传球，镰田大地快速破门，日本很早就控制了比赛。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.49,
+      "end_seconds": 30.37,
+      "duration_seconds": 10.88,
+      "narration": "第31分钟，上田绮世用跑位完成第二球。之后伊东纯也破门，第84分钟上田再用头球完成双响。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 30.37,
+      "end_seconds": 39.08,
+      "duration_seconds": 8.71,
+      "narration": "这是一场非常有冲击力的大胜。日本追平荷兰的积分，也把出线主动权握得更紧。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.15,
+      "duration_seconds": 8.15,
+      "narration": "Japan just lit up World Cup match number one thousand! Four nil over Tunisia, with Ayase Ueda at the center of everything."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.15,
+      "end_seconds": 15.39,
+      "duration_seconds": 7.24,
+      "narration": "In the fourth minute, Keito Nakamura found Daichi Kamada, and Japan grabbed the match before Tunisia could settle."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.39,
+      "end_seconds": 22.43,
+      "duration_seconds": 7.04,
+      "narration": "Ueda scored in the thirty first, Junya Ito added the third, and Ueda came back with a header for his brace."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.43,
+      "end_seconds": 30.54,
+      "duration_seconds": 8.11,
+      "narration": "Four goals, clean sheet, massive goal difference. Japan move level with the Netherlands and look like a real knockout threat."
+    }
+  ]
+}

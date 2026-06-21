@@ -1,0 +1,4 @@
+- FIFA match report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/tunisia-japan-match-report-highlights
+- Guardian match report: https://www.theguardian.com/football/2026/jun/21/japan-tunisia-world-cup-group-f-match-report
+- ESPN match report: https://www.espn.com/soccer/report/_/gameId/760449
+- Ayase Ueda image: https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679351240_(Ayase_Ueda).jpg
