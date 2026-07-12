@@ -1,0 +1,3 @@
+- Sportsnet daily: https://www.sportsnet.ca/fifa-world-cup/article/world-cup-daily-cape-verde-keeps-dreaming/
+- Irish Examiner: https://www.irishexaminer.com/sport/soccer/arid-41870091.html
+- Oceania Football results: https://www.oceaniafootball.com/all-whites-eliminated-while-cape-verde-make-historic-progression/

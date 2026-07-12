@@ -1,0 +1,3 @@
+- FIFA official schedule and results: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums
+- Cadena SER match report: https://cadenaser.com/nacional/2026/07/09/francia-2-0-marruecos-resumen-resultado-y-goles-del-partido-de-cuartos-de-final-del-mundial-2026-cadena-ser/
+- Kylian Mbappe photo: https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_2018.jpg

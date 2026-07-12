@@ -1,0 +1,4 @@
+- Guardian report: https://www.theguardian.com/football/live/2026/jun/24/switzerland-v-canada-world-cup-2026-live
+- TNT Sports timeline: https://www.tntsports.co.uk/football/world-cup/2026/live-switzerland-canada_mtc1579423/live.shtml
+- ESPN final score: https://www.espn.com/soccer/match/_/gameId/760463/canada-switzerland
+- Ruben Vargas image: https://commons.wikimedia.org/wiki/File:Ruben_Vargas_SFV_2019.jpg

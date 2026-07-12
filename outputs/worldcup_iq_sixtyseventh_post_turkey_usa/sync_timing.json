@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.8,
+      "duration_seconds": 8.8,
+      "narration": "トルコが最後の最後に意地を見せました！ アメリカを三対二で破る、劇的なラストプレー決勝弾です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.8,
+      "end_seconds": 16.59,
+      "duration_seconds": 7.79,
+      "narration": "開始二分、アメリカはトラスティが先制。すでに首位通過を決めていても、入りは完璧でした。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.59,
+      "end_seconds": 25.89,
+      "duration_seconds": 9.3,
+      "narration": "しかしトルコは崩れません。アルダ・ギュレル、オルクン・キョクチュが流れを変え、一度は逆転に成功します。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.89,
+      "end_seconds": 34.75,
+      "duration_seconds": 8.86,
+      "narration": "アメリカはベルハルターが同点。それでも最後はカーン・アヤン。敗退が決まっていたトルコが、誇りを残しました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.58,
+      "duration_seconds": 8.58,
+      "narration": "土耳其在最后时刻打出尊严之战！三比二击败美国，用绝杀结束小组赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.58,
+      "end_seconds": 18.02,
+      "duration_seconds": 9.44,
+      "narration": "开场第二分钟，特拉斯蒂帮助美国领先。美国已经确定出线，但开局依旧很强。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.02,
+      "end_seconds": 26.26,
+      "duration_seconds": 8.24,
+      "narration": "随后土耳其反击。阿尔达居莱尔和奥尔昆柯克曲连续改变局面，一度反超比分。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.26,
+      "end_seconds": 36.72,
+      "duration_seconds": 10.46,
+      "narration": "美国由贝哈尔特扳平，但最后一攻，卡恩阿伊汉完成制胜。美国仍是小组第一，但防线敲响警钟。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.93,
+      "duration_seconds": 7.93,
+      "narration": "Turkey have stunned the United States at the death! A three-two win, sealed by Kaan Ayhan on the final play."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.93,
+      "end_seconds": 14.97,
+      "duration_seconds": 7.04,
+      "narration": "The USA started perfectly. Auston Trusty scored after two minutes, and the group winners looked comfortable."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.97,
+      "end_seconds": 20.67,
+      "duration_seconds": 5.7,
+      "narration": "Turkey fought back through Arda Guler and Orkun Kokcu, turning the match on its head before halftime."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.67,
+      "end_seconds": 29.43,
+      "duration_seconds": 8.76,
+      "narration": "Sebastian Berhalter equalized, but Ayhan finished the drama. The USA still top the group, but the warning signs are real."
+    }
+  ]
+}

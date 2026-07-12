@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 11.29,
+      "duration_seconds": 11.29,
+      "narration": "百十二分、アルバレスの衝撃弾です！アルゼンチン対スイスは延長の末、三対一。王者が準決勝へ進みました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 11.29,
+      "end_seconds": 19.87,
+      "duration_seconds": 8.58,
+      "narration": "十分、メッシの左コーナーキックを、アレクシス・マック・アリスターがヘッド。アルゼンチンが理想的に先制します。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.87,
+      "end_seconds": 30.56,
+      "duration_seconds": 10.69,
+      "narration": "しかし六十七分、ダン・ンドイェが同点弾。直後にスイスは退場者を出しますが、十人で耐え、試合は延長戦へ。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 30.56,
+      "end_seconds": 43.42,
+      "duration_seconds": 12.86,
+      "narration": "そして百十二分、フリアン・アルバレスがエリア外から右足一閃。最後はラウタロ・マルティネスも決め、次はイングランドとの準決勝です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 11.24,
+      "duration_seconds": 11.24,
+      "narration": "第112分钟，阿尔瓦雷斯轰出世界波！阿根廷三比一瑞士，比赛经过加时，卫冕冠军挺进四强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 11.24,
+      "end_seconds": 21.07,
+      "duration_seconds": 9.83,
+      "narration": "第10分钟，梅西从左侧开出角球，亚历克西斯 麦卡利斯特头球破门，阿根廷取得理想开局。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 21.07,
+      "end_seconds": 32.65,
+      "duration_seconds": 11.58,
+      "narration": "第67分钟，丹 恩多耶扳平比分。随后瑞士出现红牌，但十人顽强守住常规时间，把比赛拖入加时。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 32.65,
+      "end_seconds": 44.87,
+      "duration_seconds": 12.22,
+      "narration": "第112分钟，胡利安 阿尔瓦雷斯禁区外右脚爆射破门。补时阶段劳塔罗再进一球，阿根廷将在半决赛对阵英格兰。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.78,
+      "duration_seconds": 9.78,
+      "narration": "Alvarez with a rocket in the one hundred twelfth minute! Argentina three, Switzerland one after extra time, and the champions are into the semi-finals."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.78,
+      "end_seconds": 16.18,
+      "duration_seconds": 6.4,
+      "narration": "In the tenth minute, Messi's left-side corner found Alexis Mac Allister, who powered in the opening header."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.18,
+      "end_seconds": 24.06,
+      "duration_seconds": 7.88,
+      "narration": "Dan Ndoye levelled in the sixty seventh. Switzerland then went down to ten men, but survived regulation and forced extra time."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.06,
+      "end_seconds": 33.88,
+      "duration_seconds": 9.82,
+      "narration": "Then Julian Alvarez exploded from outside the box in the one hundred twelfth. Lautaro Martinez added a late third, and Argentina now face England."
+    }
+  ]
+}

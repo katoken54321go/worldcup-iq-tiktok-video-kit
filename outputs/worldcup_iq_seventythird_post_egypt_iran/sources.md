@@ -1,0 +1,3 @@
+- Guardian report: https://www.theguardian.com/football/2026/jun/27/egypt-iran-world-cup-group-g-match-report
+- Guardian live: https://www.theguardian.com/football/live/2026/jun/27/fifa-world-cup-2026-live-egypt-v-iran-updates-egy-vs-irn-group-g-match-score-latest
+- Al Jazeera live: https://www.aljazeera.com/sports/liveblog/2026/6/26/live-egypt-vs-iran-world-cup-2026

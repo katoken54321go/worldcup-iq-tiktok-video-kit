@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "platform": "TikTok Studio",
+  "timezone": "Asia/Tokyo",
+  "default_schedule_time": "19:30",
+  "music": {
+    "source": "favorites",
+    "title": "DAI DAI FIFA WORLD CUP 2026",
+    "volume_db": -15
+  },
+  "browser_preflight": [
+    "Close duplicate TikTok Studio tabs before starting.",
+    "Use one fresh TikTok Studio upload tab per video.",
+    "Confirm the editor Save button is visible before adding music.",
+    "After every scheduled post, verify it appears in TikTok Studio Content."
+  ],
+  "posts": [
+    {
+      "id": "japanese",
+      "language": "Japanese",
+      "video": "worldcup_iq_83_japanese_openai_tts_synced.mp4",
+      "caption": "worldcup_iq_83_japanese_upload_text.txt",
+      "thumbnail": "worldcup_iq_83_japanese_thumbnail.jpg",
+      "duration_seconds": 42.91,
+      "scheduled_for": null,
+      "status": {
+        "generated": true,
+        "uploaded": false,
+        "music_set": false,
+        "volume_set": false,
+        "scheduled": false,
+        "verified": false
+      },
+      "notes": ""
+    },
+    {
+      "id": "chinese",
+      "language": "Chinese",
+      "video": "worldcup_iq_83_chinese_openai_tts_synced.mp4",
+      "caption": "worldcup_iq_83_chinese_upload_text.txt",
+      "thumbnail": "worldcup_iq_83_chinese_thumbnail.jpg",
+      "duration_seconds": 43.1,
+      "scheduled_for": null,
+      "status": {
+        "generated": true,
+        "uploaded": false,
+        "music_set": false,
+        "volume_set": false,
+        "scheduled": false,
+        "verified": false
+      },
+      "notes": ""
+    },
+    {
+      "id": "english",
+      "language": "English",
+      "video": "worldcup_iq_83_english_openai_tts_synced.mp4",
+      "caption": "worldcup_iq_83_english_upload_text.txt",
+      "thumbnail": "worldcup_iq_83_english_thumbnail.jpg",
+      "duration_seconds": 38.94,
+      "scheduled_for": null,
+      "status": {
+        "generated": true,
+        "uploaded": false,
+        "music_set": false,
+        "volume_set": false,
+        "scheduled": false,
+        "verified": false
+      },
+      "notes": ""
+    }
+  ],
+  "overall_status": "awaiting_tiktok_studio_upload",
+  "output_dir": "worldcup_iq_eightythird_post_brazil_japan"
+}

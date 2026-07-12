@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.44,
+      "duration_seconds": 8.44,
+      "narration": "ベルギーが最後に爆発しました！ ニュージーランドを五対一で下し、得失点差でグループG首位に浮上です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.44,
+      "end_seconds": 16.42,
+      "duration_seconds": 7.98,
+      "narration": "二十八分、トロサールが先制。さらに後半五十分にも決め、ベルギーの攻撃に火をつけました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.42,
+      "end_seconds": 24.35,
+      "duration_seconds": 7.93,
+      "narration": "デブライネ、ルカク、サーレマーケルスも続き、必要だった大量得点を一気に積み上げます。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.35,
+      "end_seconds": 32.05,
+      "duration_seconds": 7.7,
+      "narration": "ニュージーランドはジャストが一矢報いましたが、試合はベルギーの完勝。首位で次のステージへ進みます。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.99,
+      "duration_seconds": 8.99,
+      "narration": "比利时在最后一轮彻底爆发！五比一击败新西兰，凭借净胜球升到小组第一。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.99,
+      "end_seconds": 18.77,
+      "duration_seconds": 9.78,
+      "narration": "第二十八分钟，特罗萨德打破僵局。第五十分钟，他再次破门，比赛开始向比利时倾斜。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.77,
+      "end_seconds": 27.21,
+      "duration_seconds": 8.44,
+      "narration": "随后德布劳内、卢卡库和萨勒马克尔斯连续进球，比利时把需要的比分打了出来。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.21,
+      "end_seconds": 34.31,
+      "duration_seconds": 7.1,
+      "narration": "新西兰由贾斯特追回一球，但无法改变结果。比利时头名进入淘汰赛。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.38,
+      "duration_seconds": 7.38,
+      "narration": "Belgium have exploded into first place! A five-one win over New Zealand lifts them above Egypt on goal difference."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.38,
+      "end_seconds": 14.52,
+      "duration_seconds": 7.14,
+      "narration": "Leandro Trossard opened the scoring in the twenty eighth minute, then struck again five minutes after halftime."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.52,
+      "end_seconds": 20.96,
+      "duration_seconds": 6.44,
+      "narration": "Kevin De Bruyne, Romelu Lukaku and Alexis Saelemaekers added the goals Belgium needed."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.96,
+      "end_seconds": 30.13,
+      "duration_seconds": 9.17,
+      "narration": "Elijah Just scored a consolation for New Zealand, but Belgium's statement was complete. Top of Group G, and into the knockouts."
+    }
+  ]
+}

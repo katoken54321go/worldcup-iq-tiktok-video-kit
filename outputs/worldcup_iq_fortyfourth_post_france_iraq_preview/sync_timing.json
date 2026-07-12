@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.68,
+      "duration_seconds": 9.68,
+      "narration": "フランス対イラク、最大の視線はエムバペです！代表百試合目の節目で、フランスが突破へ加速するのか。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.68,
+      "end_seconds": 18.43,
+      "duration_seconds": 8.75,
+      "narration": "フランスは左サイドの爆発力が武器。エムバペが縦に走るだけで、相手のラインは一気に下がります。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.43,
+      "end_seconds": 27.01,
+      "duration_seconds": 8.58,
+      "narration": "さらにミカエル・オリーズが内側で受けると、中央の選択肢も増える。ここがフランス攻撃の厚みです。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.01,
+      "end_seconds": 36.87,
+      "duration_seconds": 9.86,
+      "narration": "イラクはジダン・イクバルを中心に、どこまで耐えて前へ出られるか。40年ぶりのワールドカップで、誇りを懸けた一戦です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.23,
+      "duration_seconds": 9.23,
+      "narration": "法国对伊拉克，最大焦点是姆巴佩。他可能迎来国家队第一百场，法国也想提前接近出线。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.23,
+      "end_seconds": 17.47,
+      "duration_seconds": 8.24,
+      "narration": "法国的左路速度非常可怕。姆巴佩一旦启动，对手防线就会被迫后退。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.47,
+      "end_seconds": 24.71,
+      "duration_seconds": 7.24,
+      "narration": "同时，迈克尔 奥利塞在内线接球，可以让法国的进攻选择变得更多。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.71,
+      "end_seconds": 35.17,
+      "duration_seconds": 10.46,
+      "narration": "伊拉克则要依靠齐达内 伊克巴尔组织反击。时隔四十年回到世界杯，他们需要把韧性踢出来。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.88,
+      "duration_seconds": 7.88,
+      "narration": "France against Iraq brings a huge Mbappe storyline! His 100th cap could arrive as France push toward the knockouts."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.88,
+      "end_seconds": 15.07,
+      "duration_seconds": 7.19,
+      "narration": "The left channel is the danger zone. When Kylian Mbappe runs in behind, the entire defensive line has to drop."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.07,
+      "end_seconds": 21.75,
+      "duration_seconds": 6.68,
+      "narration": "Then Michael Olise can slide inside, receive between the lines, and give France another attacking layer."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.75,
+      "end_seconds": 30.61,
+      "duration_seconds": 8.86,
+      "narration": "Iraq need discipline, pride, and transition moments through Zidane Iqbal. This is a massive test on their World Cup return."
+    }
+  ]
+}

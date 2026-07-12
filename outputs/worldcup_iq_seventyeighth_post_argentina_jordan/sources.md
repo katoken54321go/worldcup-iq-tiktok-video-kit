@@ -1,0 +1,2 @@
+- Guardian live: https://www.theguardian.com/football/live/2026/jun/28/fifa-world-cup-2026-live-jordan-v-argentina-updates-jor-vs-arg-group-j-match-score-latest
+- Lionel Messi image: https://commons.wikimedia.org/wiki/File:Lionel_Messi_20180626.jpg

@@ -1,0 +1,113 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 10.0,
+      "duration_seconds": 10.0,
+      "narration": "カーボベルデ、歴史的勝ち点です！ 初出場のワールドカップで、強豪スペインをゼロ対ゼロに抑えました。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 10.0,
+      "end_seconds": 19.9,
+      "duration_seconds": 9.9,
+      "narration": "スペインは保持率七十四パーセント、シュート二十七本。押し込む時間は圧倒的でしたが、最後の一枚を破れません。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 19.9,
+      "end_seconds": 29.08,
+      "duration_seconds": 9.18,
+      "narration": "立ちはだかったのは四十歳の守護神、ボジーニャ。七つのセーブで、何度もスペインの決定機を止めました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 29.08,
+      "end_seconds": 37.66,
+      "duration_seconds": 8.58,
+      "narration": "カーボベルデは自陣深くに下がっても、中央を閉じ、クロスにも最後まで体を投げ出しました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 37.66,
+      "end_seconds": 46.56,
+      "duration_seconds": 8.9,
+      "narration": "スペインにとっては痛いドロー。しかしカーボベルデにとっては、国の歴史に残るワールドカップ初勝ち点です！"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 6.73,
+      "duration_seconds": 6.73,
+      "narration": "佛得角拿到历史性一分！世界杯首秀，他们零比零逼平强大的西班牙。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 6.73,
+      "end_seconds": 16.41,
+      "duration_seconds": 9.68,
+      "narration": "西班牙控球率达到七十四%，完成二十七次射门，比赛大部分时间都在压着对手踢。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 16.41,
+      "end_seconds": 26.41,
+      "duration_seconds": 10.0,
+      "narration": "但四十岁的门将沃齐尼亚成为最后一道墙，完成七次扑救，让西班牙始终无法破门。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 26.41,
+      "end_seconds": 33.96,
+      "duration_seconds": 7.55,
+      "narration": "佛得角的防线不断后退，但中路保护非常集中，每一次传中都有人补位。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 33.96,
+      "end_seconds": 43.82,
+      "duration_seconds": 9.86,
+      "narration": "对西班牙来说，这是失望的零比零。对佛得角来说，这是国家足球史上的世界杯第一分。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 6.83,
+      "duration_seconds": 6.83,
+      "narration": "Cape Verde have shocked Spain! On their World Cup debut, they held the European giants to a nil-nil draw."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 6.83,
+      "end_seconds": 14.81,
+      "duration_seconds": 7.98,
+      "narration": "Spain had seventy-four percent possession and twenty-seven shots. The pressure was constant, but the final touch never arrived."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 14.81,
+      "end_seconds": 22.19,
+      "duration_seconds": 7.38,
+      "narration": "The hero was forty-year-old goalkeeper Vozinha, who made seven saves and became the final wall in Atlanta."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 22.19,
+      "end_seconds": 29.52,
+      "duration_seconds": 7.33,
+      "narration": "Cape Verde defended deep, protected the center, and threw bodies at every cross until the final whistle."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 29.52,
+      "end_seconds": 36.43,
+      "duration_seconds": 6.91,
+      "narration": "For Spain, it is two points dropped. For Cape Verde, it is a historic first World Cup point."
+    }
+  ]
+}

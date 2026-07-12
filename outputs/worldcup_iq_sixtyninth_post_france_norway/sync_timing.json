@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.59,
+      "duration_seconds": 9.59,
+      "narration": "フランス、これは強すぎます！ デンベレがわずか三十二分でハットトリック、ノルウェーを四対一で粉砕です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.59,
+      "end_seconds": 19.49,
+      "duration_seconds": 9.9,
+      "narration": "開始七分、二十分、そして三十二分。デンベレが背後への加速と決定力で、試合を一気にフランスのものにしました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.49,
+      "end_seconds": 27.09,
+      "duration_seconds": 7.6,
+      "narration": "ノルウェーも二十一分にオースゴールが一点を返しましたが、流れを戻すには足りません。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.09,
+      "end_seconds": 35.8,
+      "duration_seconds": 8.71,
+      "narration": "最後はアディショナルタイムにドゥエが決めて四点目。フランスは三連勝、首位で決勝トーナメントへ向かいます。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.04,
+      "duration_seconds": 10.04,
+      "narration": "法国队打出冠军级压迫！登贝莱只用三十二分钟就完成帽子戏法，法国四比一击败挪威。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.04,
+      "end_seconds": 19.82,
+      "duration_seconds": 9.78,
+      "narration": "第七分钟、第二十分钟、第三十二分钟，登贝莱连续冲击身后，把比赛彻底打穿。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.82,
+      "end_seconds": 26.86,
+      "duration_seconds": 7.04,
+      "narration": "挪威依靠奥斯高追回一球，但法国的整体节奏和进攻层次更强。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.86,
+      "end_seconds": 34.61,
+      "duration_seconds": 7.75,
+      "narration": "补时阶段杜埃再进一球。三战全胜，法国以小组第一进入淘汰赛。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.33,
+      "duration_seconds": 7.33,
+      "narration": "France look frightening! Ousmane Dembele scored a hat-trick inside thirty two minutes as France beat Norway four-one."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.33,
+      "end_seconds": 13.77,
+      "duration_seconds": 6.44,
+      "narration": "Goals in the seventh, twentieth and thirty second minutes turned speed into total control."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.77,
+      "end_seconds": 20.67,
+      "duration_seconds": 6.9,
+      "narration": "Thelo Aasgaard pulled one back for Norway, but France kept the tempo high and the spaces open."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.67,
+      "end_seconds": 29.12,
+      "duration_seconds": 8.45,
+      "narration": "Desire Doue added the fourth in stoppage time. Three games, three wins, top of Group I."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.09,
+      "duration_seconds": 10.09,
+      "narration": "スイス、八十八年ぶりのワールドカップ決勝トーナメント勝利です！アルジェリアを二対ゼロで退け、ベストじゅうろくへ進みました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.09,
+      "end_seconds": 19.17,
+      "duration_seconds": 9.08,
+      "narration": "じゅっぷん、ヨハン・マンザンビの仕掛けからブリール・エンボロが先制。スイスがいきなり試合の主導権を握ります。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.17,
+      "end_seconds": 28.57,
+      "duration_seconds": 9.4,
+      "narration": "さらに、よんじゅうろっぷん。後半開始直後にダン・エンドイェが追加点。アルジェリアのミスを逃さず、一気に突き放しました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.57,
+      "end_seconds": 38.67,
+      "duration_seconds": 10.1,
+      "narration": "シュートオンターゲットでも五対二。攻守に安定したスイスが、歴史を塗り替えてラウンドオブじゅうろくへ進出です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.98,
+      "duration_seconds": 7.98,
+      "narration": "瑞士等了88年的世界杯淘汰赛胜利来了。二比零击败阿尔及利亚，晋级十六强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.98,
+      "end_seconds": 18.91,
+      "duration_seconds": 10.93,
+      "narration": "第10分钟，曼赞比的突破创造机会，恩博洛完成破门，瑞士早早取得领先。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.91,
+      "end_seconds": 26.55,
+      "duration_seconds": 7.64,
+      "narration": "第46分钟，恩多耶抓住防线失误再进一球，瑞士把优势扩大到两球。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.55,
+      "end_seconds": 35.5,
+      "duration_seconds": 8.95,
+      "narration": "全场射正五比二，瑞士攻守都非常稳定。这是一场历史性的胜利，他们进入世界杯十六强。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.04,
+      "duration_seconds": 7.04,
+      "narration": "Switzerland end an eighty eight year wait! A two nil win over Algeria sends them into the Round of 16."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.04,
+      "end_seconds": 14.28,
+      "duration_seconds": 7.24,
+      "narration": "In the tenth minute, Johan Manzambi created the opening, and Breel Embolo finished to put Switzerland in front."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.28,
+      "end_seconds": 21.71,
+      "duration_seconds": 7.43,
+      "narration": "Then, just after halftime, Dan Ndoye punished Algeria's defensive mistake and made it two nil in the forty sixth minute."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.71,
+      "end_seconds": 29.97,
+      "duration_seconds": 8.26,
+      "narration": "Five shots on target to two, a clean sheet, and a historic knockout win. Switzerland march on with real momentum."
+    }
+  ]
+}

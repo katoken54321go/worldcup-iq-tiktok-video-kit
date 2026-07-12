@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.58,
+      "duration_seconds": 8.58,
+      "narration": "スペイン、四発で完全に立て直しました！サウジアラビアを四対ゼロ、ラミン・ヤマルが初先発で初ゴールです。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.58,
+      "end_seconds": 15.72,
+      "duration_seconds": 7.14,
+      "narration": "開始十分、ヤマルが先制点。初戦の重い空気を、一気に吹き飛ばす入りでした。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.72,
+      "end_seconds": 28.16,
+      "duration_seconds": 12.44,
+      "narration": "さらにミケル・オヤルサバルが攻撃を加速。スペインは中央、サイド、背後を使い分け、サウジアラビアの守備を揺さぶります。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.16,
+      "end_seconds": 38.91,
+      "duration_seconds": 10.75,
+      "narration": "最後はオウンゴールも誘発して四対ゼロ。得失点差も回復し、スペインがグループHの主導権を取り戻しました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.13,
+      "duration_seconds": 9.13,
+      "narration": "西班牙用四个进球强势反弹！四比零击败沙特，亚马尔世界杯第一次首发就取得进球。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.13,
+      "end_seconds": 16.08,
+      "duration_seconds": 6.95,
+      "narration": "第十分钟，亚马尔率先破门，直接打破了西班牙首战后的压力。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.08,
+      "end_seconds": 26.27,
+      "duration_seconds": 10.19,
+      "narration": "奥亚萨瓦尔也不断制造威胁，西班牙在中路、边路和身后空间之间切换，节奏非常清楚。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.27,
+      "end_seconds": 35.68,
+      "duration_seconds": 9.41,
+      "narration": "最后他们还制造乌龙球，把比分扩大到四比零。西班牙重新拿回H组主动权。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.84,
+      "duration_seconds": 7.84,
+      "narration": "Spain are back! A four nil win over Saudi Arabia, with Lamine Yamal scoring on his first World Cup start."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.84,
+      "end_seconds": 15.22,
+      "duration_seconds": 7.38,
+      "narration": "The opener came in the 10th minute, and it changed the entire mood around Spain after that frustrating first match."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.22,
+      "end_seconds": 25.96,
+      "duration_seconds": 10.74,
+      "narration": "Mikel Oyarzabal then helped Spain turn control into goals. The movement between central runs and wide overloads pulled Saudi Arabia apart."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.96,
+      "end_seconds": 33.93,
+      "duration_seconds": 7.97,
+      "narration": "Spain even forced the fourth through pressure. Four nil, goal difference repaired, and Group H suddenly looks very different."
+    }
+  ]
+}

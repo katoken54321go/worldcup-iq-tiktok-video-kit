@@ -1,0 +1,35 @@
+{
+  "japanese": {
+    "rule": "hero-first thumbnail: player/reaction image first, tactics after the hook",
+    "primary": "worldcup_iq_23_japanese_thumbnail.jpg",
+    "candidates": {
+      "primary": "worldcup_iq_23_japanese_thumbnail.jpg",
+      "score": "worldcup_iq_23_japanese_thumbnail_score.jpg",
+      "question": "worldcup_iq_23_japanese_thumbnail_question.jpg"
+    },
+    "hero_asset": "C:\\Users\\Kentaro Kato\\Documents\\Codex\\2026-06-08\\tiktok\\work\\match_assets\\worldcup_iq_23_iraq_norway\\erling_haaland_norway_cc.jpg",
+    "hero_name": "ERLING HAALAND"
+  },
+  "chinese": {
+    "rule": "hero-first thumbnail: player/reaction image first, tactics after the hook",
+    "primary": "worldcup_iq_23_chinese_thumbnail.jpg",
+    "candidates": {
+      "primary": "worldcup_iq_23_chinese_thumbnail.jpg",
+      "score": "worldcup_iq_23_chinese_thumbnail_score.jpg",
+      "question": "worldcup_iq_23_chinese_thumbnail_question.jpg"
+    },
+    "hero_asset": "C:\\Users\\Kentaro Kato\\Documents\\Codex\\2026-06-08\\tiktok\\work\\match_assets\\worldcup_iq_23_iraq_norway\\erling_haaland_norway_cc.jpg",
+    "hero_name": "ERLING HAALAND"
+  },
+  "english": {
+    "rule": "hero-first thumbnail: player/reaction image first, tactics after the hook",
+    "primary": "worldcup_iq_23_english_thumbnail.jpg",
+    "candidates": {
+      "primary": "worldcup_iq_23_english_thumbnail.jpg",
+      "score": "worldcup_iq_23_english_thumbnail_score.jpg",
+      "question": "worldcup_iq_23_english_thumbnail_question.jpg"
+    },
+    "hero_asset": "C:\\Users\\Kentaro Kato\\Documents\\Codex\\2026-06-08\\tiktok\\work\\match_assets\\worldcup_iq_23_iraq_norway\\erling_haaland_norway_cc.jpg",
+    "hero_name": "ERLING HAALAND"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 12.18,
+      "duration_seconds": 12.18,
+      "narration": "開始わずか七十一秒、モロッコが試合を撃ち抜きました！スコットランドを一対ゼロで下し、決勝トーナメントへ大きく前進です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 12.18,
+      "end_seconds": 22.27,
+      "duration_seconds": 10.09,
+      "narration": "主役はイスマエル・サイバリ。立ち上がりから背後を取り、冷静なフィニッシュでモロッコに先制点をもたらしました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 22.27,
+      "end_seconds": 32.51,
+      "duration_seconds": 10.24,
+      "narration": "後半はスコットランドが押し込みます。それでもモロッコは中央を閉じ、最後の局面で体を張ってリードを守ります。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 32.51,
+      "end_seconds": 41.73,
+      "duration_seconds": 9.22,
+      "narration": "ブラジル戦に続いてサイバリが得点。速さ、技術、そして勝負強さ。モロッコの勢いは本物です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.68,
+      "duration_seconds": 9.68,
+      "narration": "开场仅仅七十一秒，摩洛哥就把比赛点燃了！一比零击败苏格兰，出线形势大幅提升。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.68,
+      "end_seconds": 19.17,
+      "duration_seconds": 9.49,
+      "narration": "关键人物是伊斯梅尔・萨伊巴里。他利用开局的纵向冲击杀到身后，冷静完成致命一击。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.17,
+      "end_seconds": 28.3,
+      "duration_seconds": 9.13,
+      "narration": "下半场苏格兰不断压上，但摩洛哥把中路保护得很紧，禁区前沿没有给出太多干净机会。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.3,
+      "end_seconds": 39.15,
+      "duration_seconds": 10.85,
+      "narration": "继对巴西进球之后，萨伊巴里再次决定比赛。速度、技术和执行力，摩洛哥的状态正在升温。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.34,
+      "duration_seconds": 8.34,
+      "narration": "Seventy one seconds, and Morocco had already changed the night! A one nil win over Scotland puts them close to the knockout rounds."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.34,
+      "end_seconds": 16.27,
+      "duration_seconds": 7.93,
+      "narration": "Ismael Saibari was the difference. Morocco went direct early, found the run behind, and Saibari finished with real calm."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.27,
+      "end_seconds": 22.81,
+      "duration_seconds": 6.54,
+      "narration": "Scotland pushed after halftime, but Morocco protected the middle and defended the box with discipline."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.81,
+      "end_seconds": 31.38,
+      "duration_seconds": 8.57,
+      "narration": "After scoring against Brazil, Saibari delivers again. Morocco have speed, control, and a serious World Cup pulse."
+    }
+  ]
+}

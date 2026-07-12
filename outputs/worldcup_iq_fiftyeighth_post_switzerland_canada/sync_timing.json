@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.75,
+      "duration_seconds": 8.75,
+      "narration": "スイス、開催国カナダを二対一で撃破です！グループB首位で決勝トーナメントへ進みます。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.75,
+      "end_seconds": 17.83,
+      "duration_seconds": 9.08,
+      "narration": "後半開始直後、ルーベン・バルガスが先制。わずか三十九秒で、試合の空気を一気にスイスへ引き寄せました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.83,
+      "end_seconds": 26.58,
+      "duration_seconds": 8.75,
+      "narration": "五十七分にはジョアン・マンザンビが追加点。スイスの修正と交代策が、きれいに結果へつながります。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.58,
+      "end_seconds": 36.9,
+      "duration_seconds": 10.32,
+      "narration": "カナダもプロミス・デイヴィッドのボレーで反撃しましたが、同点までは届かず。それでも史上初のノックアウト進出は大きな一歩です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.9,
+      "duration_seconds": 6.9,
+      "narration": "瑞士二比一击败东道主加拿大，以B组第一进入淘汰赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.9,
+      "end_seconds": 13.8,
+      "duration_seconds": 6.9,
+      "narration": "下半场刚开始，巴尔加斯就打进第一球，瑞士立刻掌控比赛。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.8,
+      "end_seconds": 19.88,
+      "duration_seconds": 6.08,
+      "narration": "第57分钟，曼赞比再进一球，把优势扩大到两球。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 19.88,
+      "end_seconds": 30.3,
+      "duration_seconds": 10.42,
+      "narration": "加拿大随后由普罗米斯 戴维凌空破门，但没能追平。不过加拿大队史首次进入淘汰赛，依然值得祝贺。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.64,
+      "duration_seconds": 6.64,
+      "narration": "Switzerland top Group B! A two one win over co-hosts Canada gives the Swiss the top spot."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.64,
+      "end_seconds": 12.17,
+      "duration_seconds": 5.53,
+      "narration": "Ruben Vargas scored just seconds after halftime, changing the rhythm immediately."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 12.17,
+      "end_seconds": 19.0,
+      "duration_seconds": 6.83,
+      "narration": "Johan Manzambi added the second in the 57th minute, and Switzerland had the group in their hands."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 19.0,
+      "end_seconds": 28.17,
+      "duration_seconds": 9.17,
+      "narration": "Promise David pulled one back with a superb volley, but Canada could not find the equaliser. Still, their first knockout appearance is historic."
+    }
+  ]
+}

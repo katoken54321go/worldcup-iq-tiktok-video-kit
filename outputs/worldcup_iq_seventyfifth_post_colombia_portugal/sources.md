@@ -1,0 +1,3 @@
+- Guardian report: https://www.theguardian.com/football/2026/jun/28/colombia-portugal-world-cup-group-k-match-report
+- Guardian live: https://www.theguardian.com/football/live/2026/jun/27/colombia-v-portugal-world-cup-2026-live
+- Daniel Munoz image: https://commons.wikimedia.org/wiki/File:Daniel_Munoz_Colombia.jpg

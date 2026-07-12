@@ -1,0 +1,3 @@
+- Guardian live reaction: https://www.theguardian.com/football/live/2026/jun/29/brazil-v-japan-world-cup-2026-last-32-live
+- The Times live report: https://www.thetimes.com/sport/football/world-cup/article/world-cup-2026-latest-news-live-scores-team-updates-brazil-japan-germany-netherlands-gcz6mv0mm
+- Kaishu Sano image: https://commons.wikimedia.org/wiki/File:Kaishu_Sano_2024_(cropped).jpg

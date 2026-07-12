@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.93,
+      "duration_seconds": 7.93,
+      "narration": "ロナウド、六大会連続ゴールです！ポルトガルがウズベキスタンを五対ゼロ、歴史的な大勝です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.93,
+      "end_seconds": 16.73,
+      "duration_seconds": 8.8,
+      "narration": "開始六分、クリスティアーノ・ロナウドが先制。ワールドカップ六大会で得点という、とんでもない記録を作りました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.73,
+      "end_seconds": 27.61,
+      "duration_seconds": 10.88,
+      "narration": "十七分にはヌーノ・メンデス、三十九分には再びロナウド。前半のうちに試合の空気を完全にポルトガルへ持っていきます。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.61,
+      "end_seconds": 36.37,
+      "duration_seconds": 8.76,
+      "narration": "後半もオウンゴールとラファエル・レオンで五発。ポルトガルは勝ち点四、決勝トーナメントへ一気に視界が開けました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.73,
+      "duration_seconds": 9.73,
+      "narration": "C罗连续六届世界杯进球！葡萄牙五比零击败乌兹别克斯坦，打出一场强势大胜。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.73,
+      "end_seconds": 16.37,
+      "duration_seconds": 6.64,
+      "narration": "第六分钟，克里斯蒂亚诺 罗纳尔多率先破门，创造世界杯历史。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.37,
+      "end_seconds": 26.51,
+      "duration_seconds": 10.14,
+      "narration": "第十七分钟，努诺 门德斯扩大比分。第三十九分钟，C罗再次进球，葡萄牙上半场就掌控比赛。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.51,
+      "end_seconds": 35.68,
+      "duration_seconds": 9.17,
+      "narration": "下半场还有乌龙球和莱奥的进球。葡萄牙拿到四分，淘汰赛希望一下变得清晰。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.94,
+      "duration_seconds": 8.94,
+      "narration": "Ronaldo scores at a sixth World Cup! Portugal smash Uzbekistan five nil, and Cristiano Ronaldo makes history again."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.94,
+      "end_seconds": 14.52,
+      "duration_seconds": 5.58,
+      "narration": "The opener came in the sixth minute, a huge moment for a player still deciding games at 41."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.52,
+      "end_seconds": 22.62,
+      "duration_seconds": 8.1,
+      "narration": "Nuno Mendes added the second, then Ronaldo struck again before halftime. Portugal had the match under control early."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.62,
+      "end_seconds": 31.98,
+      "duration_seconds": 9.36,
+      "narration": "An own goal and Rafael Leao's late finish made it five. Portugal move to four points, and their tournament is alive in a big way."
+    }
+  ]
+}

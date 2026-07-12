@@ -1,0 +1,3 @@
+- theScore timeline: https://www.thescore.com/worldcup/event/93027
+- Axios report: https://www.axios.com/2026/07/02/us-bosnia-herzegovina-world-cup-balogun
+- Folarin Balogun image: https://commons.wikimedia.org/wiki/File:Folarin_Balogun_2022.jpg

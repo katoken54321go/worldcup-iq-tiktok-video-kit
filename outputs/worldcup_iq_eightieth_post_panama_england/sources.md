@@ -1,0 +1,3 @@
+- Guardian report: https://www.theguardian.com/football/2026/jun/27/england-panama-world-cup-group-l-match-report
+- Guardian live: https://www.theguardian.com/football/live/2026/jun/27/panama-v-england-world-cup-2026-live-updates
+- Jude Bellingham image: https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_2022.jpg

@@ -1,0 +1,4 @@
+- Guardian match report: https://www.theguardian.com/football/2026/jun/20/germany-cote-divoire-group-e-match-report
+- Sky Sports report: https://www.skysports.com/football/news/12098/13553785/world-cup-2026-germany-2-1-ivory-coast-deniz-undav-scores-94th-minute-winner-in-group-e-clash
+- ESPN final score: https://www.espn.com/soccer/match/_/gameId/760448
+- Deniz Undav image: https://commons.wikimedia.org/wiki/File:Deniz_undav.jpg

@@ -1,18 +1,26 @@
 import json
 from pathlib import Path
 
+from video_rules import validate_required_upload_hashtags, validate_text_integrity
+
 
 MUSIC_TITLE = "DAI DAI FIFA WORLD CUP 2026"
 MUSIC_SOURCE = "favorites"
 MUSIC_VOLUME_DB = -15
 TIMEZONE = "Asia/Tokyo"
-DEFAULT_SCHEDULE_TIME = "19:00"
+DEFAULT_SCHEDULE_TIME = "19:30"
 
 LANGUAGE_ORDER = ("japanese", "chinese", "english")
 LANGUAGE_LABELS = {
     "japanese": "Japanese",
     "chinese": "Chinese",
     "english": "English",
+}
+
+LANGUAGE_RULE_KEYS = {
+    "japanese": "japanese",
+    "chinese": "chinese",
+    "english": "english",
 }
 
 
@@ -33,6 +41,13 @@ def _find_single(directory, pattern):
     return matches[-1] if matches else None
 
 
+def validate_caption_file(path, language):
+    text = Path(path).read_text(encoding="utf-8")
+    label = f"{Path(path).name} ({language})"
+    validate_text_integrity(text, label=label, language=LANGUAGE_RULE_KEYS.get(language))
+    validate_required_upload_hashtags(text, label=label)
+
+
 def discover_posts(output_dir, timing=None):
     output_dir = Path(output_dir)
     timing = timing or {}
@@ -48,6 +63,8 @@ def discover_posts(output_dir, timing=None):
         thumbnail = _find_single(output_dir, f"*_{language}_thumbnail.jpg")
         if video is None and caption is None:
             continue
+        if caption is not None:
+            validate_caption_file(caption, language)
 
         posts.append(
             {

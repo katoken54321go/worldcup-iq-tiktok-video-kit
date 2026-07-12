@@ -1,0 +1,3 @@
+- England Football report: https://www.englandfootball.com/england/mens-senior-team/fixtures-results/2025-26/World-Cup/england-v-dr-congo-fifa-world-cup-wednesday-1-july-2026-match-centre
+- AS live summary: https://en.as.com/soccer/world-cup/england-vs-dr-congo-live-online-score-stats-goals-updates-world-cup-2026-f202607-d/
+- Harry Kane image: https://commons.wikimedia.org/wiki/File:Harry_Kane_2023.jpg

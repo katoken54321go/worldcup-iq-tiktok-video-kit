@@ -1,0 +1,28 @@
+{
+  "date_jst": "2026-06-26",
+  "expected_fixtures": [
+    "CURACAO v COTE D'IVOIRE",
+    "ECUADOR v GERMANY",
+    "JAPAN v SWEDEN",
+    "PARAGUAY v AUSTRALIA",
+    "TUNISIA v NETHERLANDS",
+    "TURKEY v USA"
+  ],
+  "actual_fixtures": [
+    "ECUADOR v GERMANY",
+    "CURACAO v COTE D'IVOIRE",
+    "JAPAN v SWEDEN",
+    "TUNISIA v NETHERLANDS",
+    "TURKEY v USA",
+    "PARAGUAY v AUSTRALIA"
+  ],
+  "rule": "generation aborts if actual_fixtures do not exactly match expected_fixtures",
+  "primary_sources": [
+    "https://www.theguardian.com/football/live/2026/jun/25/germany-v-ecuador-world-cup-2026-live",
+    "https://www.theguardian.com/football/live/2026/jun/25/curacao-v-cote-divoire-world-cup-2026-live",
+    "https://www.theguardian.com/football/live/2026/jun/25/japan-v-sweden-world-cup-2026-live",
+    "https://www.theguardian.com/football/live/2026/jun/25/tunisia-v-netherlands-world-cup-2026-live",
+    "https://www.theguardian.com/football/live/2026/jun/26/turkey-v-usa-world-cup-2026-live",
+    "https://www.theguardian.com/football/2026/jun/26/australia-socceroos-paraguay-world-cup-2026-match-report"
+  ]
+}

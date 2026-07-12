@@ -1,0 +1,2 @@
+- https://www.theguardian.com/football/2026/jun/17/portugal-dr-congo-world-cup-2026-group-k-match-report
+- https://www.espn.com/soccer/report/_/gameId/760435

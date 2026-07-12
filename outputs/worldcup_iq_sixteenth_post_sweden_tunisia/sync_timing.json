@@ -1,0 +1,113 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 10.33,
+      "duration_seconds": 10.33,
+      "narration": "スウェーデン、五発快勝です！ チュニジアを五対一で下し、グループFの初戦で一気に得失点差を作りました。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 10.33,
+      "end_seconds": 20.66,
+      "duration_seconds": 10.33,
+      "narration": "試合の入りからスウェーデンは相手のミスを逃しません。チュニジアの守備とGKの不安定さを、早い段階でスコアに変えました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 20.66,
+      "end_seconds": 28.16,
+      "duration_seconds": 7.5,
+      "narration": "主役はヤシン・アイアリ。チュニジアにルーツを持つ選手が、この大舞台で二得点を決めました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 28.16,
+      "end_seconds": 37.29,
+      "duration_seconds": 9.13,
+      "narration": "さらにイサク、ギェケレシュ、スヴァンベリも絡み、前線の個の力と連動で五点。これは強烈です。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 37.29,
+      "end_seconds": 47.06,
+      "duration_seconds": 9.77,
+      "narration": "日本と同じグループFで、スウェーデンが大きな白星発進。日本にとっても、この五対一は見逃せない結果です！"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 9.4,
+      "duration_seconds": 9.4,
+      "narration": "瑞典五球大胜！五比一击败突尼斯，在F组第一场就建立了巨大的净胜球优势。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 9.4,
+      "end_seconds": 17.88,
+      "duration_seconds": 8.48,
+      "narration": "比赛一开始，瑞典就抓住突尼斯后防和门将的不稳定，迅速把失误变成进球。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 17.88,
+      "end_seconds": 27.11,
+      "duration_seconds": 9.23,
+      "narration": "主角是雅辛·阿亚里。面对自己有血缘背景的对手，他在世界杯舞台上完成梅开二度。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 27.11,
+      "end_seconds": 36.51,
+      "duration_seconds": 9.4,
+      "narration": "伊萨克、约克雷斯和斯万贝里也参与进攻，瑞典前场个人能力和整体配合同时爆发。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 36.51,
+      "end_seconds": 45.27,
+      "duration_seconds": 8.76,
+      "narration": "这场五比一对日本也很重要。F组第一轮，瑞典已经把压力和净胜球优势摆在了桌面上。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 6.4,
+      "duration_seconds": 6.4,
+      "narration": "Sweden have started with five! A five-one win over Tunisia sends a loud message in Group F."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 6.4,
+      "end_seconds": 13.83,
+      "duration_seconds": 7.43,
+      "narration": "From the opening stages, Sweden punished mistakes. Tunisia looked unstable at the back, and Sweden turned those errors into control."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 13.83,
+      "end_seconds": 20.92,
+      "duration_seconds": 7.09,
+      "narration": "The headline name was Yasin Ayari. With Tunisian roots, he scored twice on one of the biggest stages in football."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.92,
+      "end_seconds": 32.02,
+      "duration_seconds": 11.1,
+      "narration": "Alexander Isak, Viktor Gyokeres and Mattias Svanberg all joined the attacking wave. Sweden combined individual power with sharp movement."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 32.02,
+      "end_seconds": 39.99,
+      "duration_seconds": 7.97,
+      "narration": "For Japan's group, this result matters. Sweden have three points, a big goal difference, and pressure now moves to everyone else."
+    }
+  ]
+}

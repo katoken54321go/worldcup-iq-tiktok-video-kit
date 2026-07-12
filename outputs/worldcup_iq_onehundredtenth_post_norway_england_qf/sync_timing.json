@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 11.1,
+      "duration_seconds": 11.1,
+      "narration": "ベリンガム、二発でイングランドを救いました！ノルウェー対イングランドは延長の末、一対二。イングランドが準決勝進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 11.1,
+      "end_seconds": 20.64,
+      "duration_seconds": 9.54,
+      "narration": "三十六分、ノルウェーが先制。アンドレアス・シェルデルップが左足で鮮やかに巻き込み、優勝候補を追い詰めます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.64,
+      "end_seconds": 33.04,
+      "duration_seconds": 12.4,
+      "narration": "しかし前半アディショナルタイム二分、ジュード・ベリンガムが左足で同点弾。さらに延長前半三分、ロジャーズの強烈なシュートのこぼれ球へ飛び込みました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 33.04,
+      "end_seconds": 44.7,
+      "duration_seconds": 11.66,
+      "narration": "大舞台でまたも二得点。ハーランドを無得点に抑えたイングランドは、次戦で王者アルゼンチンと激突。決勝を懸けた超重量級カードです。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.83,
+      "duration_seconds": 9.83,
+      "narration": "贝林厄姆双响救主！挪威一比二英格兰，比赛进入加时，英格兰最终挺进世界杯四强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.83,
+      "end_seconds": 19.97,
+      "duration_seconds": 10.14,
+      "narration": "第36分钟，挪威率先破门。安德烈亚斯 谢尔德鲁普左脚兜出漂亮弧线，把夺冠热门逼入困境。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.97,
+      "end_seconds": 33.95,
+      "duration_seconds": 13.98,
+      "narration": "上半场补时第2分钟，裘德 贝林厄姆左脚扳平。加时第3分钟，罗杰斯远射造成门将脱手，贝林厄姆迅速补射得分。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 33.95,
+      "end_seconds": 44.51,
+      "duration_seconds": 10.56,
+      "narration": "两粒关键进球，哈兰德则被限制到没有进球。英格兰将在半决赛对阵卫冕冠军阿根廷，这将是一场真正的重量级对决。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.1,
+      "duration_seconds": 8.1,
+      "narration": "Bellingham has saved England! Norway one, England two after extra time, and the Three Lions are into the World Cup semi-finals."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.1,
+      "end_seconds": 15.53,
+      "duration_seconds": 7.43,
+      "narration": "Andreas Schjelderup stunned them in the thirty sixth minute, curling a brilliant left-footed finish into the far corner."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.53,
+      "end_seconds": 25.77,
+      "duration_seconds": 10.24,
+      "narration": "But at forty five plus two, Jude Bellingham levelled with his left foot. Then in the ninety third, Morgan Rogers forced a rebound and Bellingham reacted first."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.77,
+      "end_seconds": 33.98,
+      "duration_seconds": 8.21,
+      "narration": "Two huge goals, while Haaland was held scoreless. England now face defending champions Argentina in a heavyweight semi-final."
+    }
+  ]
+}

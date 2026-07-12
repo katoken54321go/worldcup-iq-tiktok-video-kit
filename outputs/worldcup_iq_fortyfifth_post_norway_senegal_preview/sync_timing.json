@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.54,
+      "duration_seconds": 9.54,
+      "narration": "ノルウェー対セネガル、視線はハーランドに集中です！初戦二発の怪物が、また試合を壊すのか。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.54,
+      "end_seconds": 19.49,
+      "duration_seconds": 9.95,
+      "narration": "ノルウェーはイラク戦で高い決定機の質を作りました。ウーデゴールからハーランド、この縦の線は一瞬でゴール前まで届きます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.49,
+      "end_seconds": 28.98,
+      "duration_seconds": 9.49,
+      "narration": "ただしセネガルは身体能力と守備の粘りがある。中央を閉めて、奪った瞬間にスピードで返す形が狙いです。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.98,
+      "end_seconds": 38.63,
+      "duration_seconds": 9.65,
+      "narration": "ノルウェーが押し切るのか、セネガルが踏みとどまるのか。グループIの突破争いを左右する、相当大きな一戦です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.08,
+      "duration_seconds": 9.08,
+      "narration": "挪威对塞内加尔，所有目光都会看向哈兰德。首战两球之后，他还能继续破门吗。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.08,
+      "end_seconds": 17.78,
+      "duration_seconds": 8.7,
+      "narration": "挪威上一场制造了很高质量的机会。厄德高到哈兰德，这条纵向线路可以瞬间打到禁区。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.78,
+      "end_seconds": 26.22,
+      "duration_seconds": 8.44,
+      "narration": "但塞内加尔有身体能力，也有防守韧性。他们会压缩中路，抢到球后立刻打反击。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.22,
+      "end_seconds": 35.22,
+      "duration_seconds": 9.0,
+      "narration": "挪威能否继续强势，还是塞内加尔守住希望。I组出线形势，这场非常关键。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.38,
+      "duration_seconds": 7.38,
+      "narration": "Norway against Senegal is a Haaland watch! After two goals in the opener, the Golden Boot story is already moving."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.38,
+      "end_seconds": 14.98,
+      "duration_seconds": 7.6,
+      "narration": "Norway created high-quality chances against Iraq, and the direct line from Odegaard into Haaland is the central threat."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.98,
+      "end_seconds": 24.11,
+      "duration_seconds": 9.13,
+      "narration": "But Senegal have athleticism, defensive bite, and transition speed. If they close the middle, they can make this uncomfortable."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.11,
+      "end_seconds": 31.21,
+      "duration_seconds": 7.1,
+      "narration": "Can Norway power through, or can Senegal keep their campaign alive? Group I gets a massive pressure match today."
+    }
+  ]
+}

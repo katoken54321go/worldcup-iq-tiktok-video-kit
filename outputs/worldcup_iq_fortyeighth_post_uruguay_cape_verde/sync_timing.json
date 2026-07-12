@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.18,
+      "duration_seconds": 9.18,
+      "narration": "カーボベルデ、また世界を驚かせました！ウルグアイと二対二、デビュー国が二試合連続で勝ち点です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.18,
+      "end_seconds": 17.06,
+      "duration_seconds": 7.88,
+      "narration": "二十一分、ケビン・ピナの直接フリーキック。これがカーボベルデのワールドカップ初ゴールです。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.06,
+      "end_seconds": 26.29,
+      "duration_seconds": 9.23,
+      "narration": "しかしウルグアイも黙りません。マキシ・アラウホ、そしてアグスティン・カノッビオが決め、前半のうちに逆転します。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.29,
+      "end_seconds": 36.11,
+      "duration_seconds": 9.82,
+      "narration": "それでも六十一分、エリオ・ヴァレラが同点弾。スペインに続き、ウルグアイからも勝ち点。これはもう偶然ではありません。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.4,
+      "duration_seconds": 9.4,
+      "narration": "佛得角再次震惊世界杯！二比二逼平乌拉圭，首次参赛的球队连续拿到积分。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.4,
+      "end_seconds": 18.03,
+      "duration_seconds": 8.63,
+      "narration": "第二十一分钟，凯文 皮纳直接任意球破门。这是佛得角世界杯历史第一球。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.03,
+      "end_seconds": 27.57,
+      "duration_seconds": 9.54,
+      "narration": "乌拉圭随后反击，马克西 阿劳霍和阿古斯丁 卡诺比奥连续进球，在上半场完成反超。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.57,
+      "end_seconds": 39.28,
+      "duration_seconds": 11.71,
+      "narration": "但第六十一分钟，埃利奥 瓦雷拉扳平比分。逼平西班牙之后，又逼平乌拉圭，佛得角的故事还没有结束。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.64,
+      "duration_seconds": 6.64,
+      "narration": "Cape Verde have shocked the World Cup again! A two two draw with Uruguay, and another point for the debutants."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.64,
+      "end_seconds": 15.87,
+      "duration_seconds": 9.23,
+      "narration": "In the 21st minute, Kevin Pina scored a direct free-kick. Cape Verde's first ever World Cup goal was a moment of history."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.87,
+      "end_seconds": 22.91,
+      "duration_seconds": 7.04,
+      "narration": "Uruguay responded through Maxi Araujo and Agustin Canobbio, turning the match around before halftime."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.91,
+      "end_seconds": 32.73,
+      "duration_seconds": 9.82,
+      "narration": "But in the 61st minute, Helio Varela equalised. After holding Spain, Cape Verde have now held Uruguay too. This is no accident anymore."
+    }
+  ]
+}

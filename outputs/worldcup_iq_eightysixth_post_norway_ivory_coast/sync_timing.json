@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.7,
+      "duration_seconds": 8.7,
+      "narration": "ハーランド、終盤で決め切った！ノルウェーがコートジボワールを二対一で破り、ベストじゅうろくへ進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.7,
+      "end_seconds": 16.25,
+      "duration_seconds": 7.55,
+      "narration": "前半、ノルウェーはヌサが先制。スピードで背後を取り、試合の主導権をつかみました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.25,
+      "end_seconds": 26.08,
+      "duration_seconds": 9.83,
+      "narration": "しかし後半、ペペが同点弾。コートジボワールが押し返し、試合は最後まで分からない展開になります。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.08,
+      "end_seconds": 33.74,
+      "duration_seconds": 7.66,
+      "narration": "そしてはちじゅうろっぷん、ハーランド。エースが決勝点を沈め、ノルウェーがラウンドオブじゅうろくへ進みました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.58,
+      "duration_seconds": 8.58,
+      "narration": "哈兰德在最后阶段决定胜负。挪威二比一击败科特迪瓦，晋级世界杯十六强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.58,
+      "end_seconds": 17.66,
+      "duration_seconds": 9.08,
+      "narration": "上半场，努萨先为挪威破门。挪威利用速度打到身后，拿到比赛主动权。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.66,
+      "end_seconds": 27.2,
+      "duration_seconds": 9.54,
+      "narration": "但下半场，佩佩完成扳平。科特迪瓦重新压上，让比赛悬念一直保持到最后。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.2,
+      "end_seconds": 34.81,
+      "duration_seconds": 7.61,
+      "narration": "第86分钟，哈兰德站了出来。挪威依靠核心球星的终结，闯进十六强。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.59,
+      "duration_seconds": 6.59,
+      "narration": "Haaland wins it late! Norway beat Cote d'Ivoire two one, and they are into the Round of 16."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.59,
+      "end_seconds": 12.58,
+      "duration_seconds": 5.99,
+      "narration": "Nusa struck first for Norway, attacking the space and giving them control before halftime."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 12.58,
+      "end_seconds": 19.07,
+      "duration_seconds": 6.49,
+      "narration": "But after the break, Pepe equalized, and Cote d'Ivoire dragged the match right back into the balance."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 19.07,
+      "end_seconds": 25.53,
+      "duration_seconds": 6.46,
+      "narration": "Then in the eighty sixth minute, Haaland delivered the winner. Norway survive the fight and move on."
+    }
+  ]
+}

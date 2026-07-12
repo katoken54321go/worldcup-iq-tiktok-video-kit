@@ -1,0 +1,5 @@
+- Guardian match report: https://www.theguardian.com/football/2026/jun/18/canada-qatar-world-cup-2026-group-b-match-report
+- Opta Analyst stats and goal timeline: https://theanalyst.com/articles/canada-vs-qatar-stats-world-cup-2026-live
+- Al Jazeera live report: https://www.aljazeera.com/sports/liveblog/2026/6/18/live-canada-vs-qatar-fifa-world-cup-2026
+- Jonathan David image: https://commons.wikimedia.org/wiki/File:Jonathan_David_asse_losc_2425_(cropped).jpg
+- Canada team image: https://commons.wikimedia.org/wiki/File:-_Canada_vs_Panama.jpg

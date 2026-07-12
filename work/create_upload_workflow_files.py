@@ -25,7 +25,7 @@ def main():
         nargs="*",
         help="Specific output directory names or paths. Defaults to every outputs/worldcup_iq_* directory.",
     )
-    parser.add_argument("--schedule-time", default="19:00", help="Default TikTok schedule time.")
+    parser.add_argument("--schedule-time", default="19:30", help="Default TikTok schedule time.")
     args = parser.parse_args()
 
     if args.output_dirs:

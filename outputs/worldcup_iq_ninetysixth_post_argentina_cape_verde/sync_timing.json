@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.11,
+      "duration_seconds": 9.11,
+      "narration": "メッシ、王者を救いました！アルゼンチンがカーボベルデを延長三対二で振り切り、ベストじゅうろくへ進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.11,
+      "end_seconds": 17.88,
+      "duration_seconds": 8.77,
+      "narration": "にじゅうきゅうふん、リオネル・メッシが先制。しかしごじゅうきゅうふん、ドゥアルテが決めてカーボベルデが追いつきます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.88,
+      "end_seconds": 28.16,
+      "duration_seconds": 10.28,
+      "narration": "延長に入ってもドラマは続きます。きゅうじゅうにふんにリサンドロ・マルティネス、ひゃくよんふんにカブラル。再び同点です。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.16,
+      "end_seconds": 38.0,
+      "duration_seconds": 9.84,
+      "narration": "最後はひゃくじゅういっぷん、メッシのコーナーからディネイのオウンゴール。カーボベルデは胸を張れる大善戦、王者は辛くも突破です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.98,
+      "duration_seconds": 7.98,
+      "narration": "梅西救下卫冕冠军。阿根廷加时三比二击败佛得角，惊险进入世界杯十六强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.98,
+      "end_seconds": 17.57,
+      "duration_seconds": 9.59,
+      "narration": "第29分钟，梅西先拔头筹。但第59分钟，杜阿尔特破门，佛得角把比赛拖回同一起点。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.57,
+      "end_seconds": 27.01,
+      "duration_seconds": 9.44,
+      "narration": "加时赛继续疯狂。第92分钟利桑德罗 马丁内斯进球，第104分钟卡布拉尔再次扳平。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.01,
+      "end_seconds": 36.42,
+      "duration_seconds": 9.41,
+      "narration": "第111分钟，梅西开出角球，迪内不慎自摆乌龙。佛得角虽败犹荣，阿根廷艰难晋级。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.29,
+      "duration_seconds": 8.29,
+      "narration": "Messi saves the champions! Argentina beat Cape Verde three two after extra time and move into the Round of 16."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.29,
+      "end_seconds": 16.97,
+      "duration_seconds": 8.68,
+      "narration": "In the twenty ninth minute, Lionel Messi opened the scoring. But in the fifty ninth, Deroy Duarte brought Cape Verde level."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.97,
+      "end_seconds": 26.61,
+      "duration_seconds": 9.64,
+      "narration": "Extra time was chaos. Lisandro Martinez scored in the ninety second, before Sidny Lopes Cabral equalised in the one hundred fourth."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.61,
+      "end_seconds": 35.49,
+      "duration_seconds": 8.88,
+      "narration": "Then in the one hundred eleventh, Messi's corner led to Diney Borges' own goal. Cape Verde leave with pride, Argentina survive."
+    }
+  ]
+}

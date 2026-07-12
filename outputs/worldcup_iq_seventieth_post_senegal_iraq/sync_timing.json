@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.64,
+      "duration_seconds": 9.64,
+      "narration": "セネガル、歴史を塗り替える五発です！ イラクを五対ゼロで下し、三位突破へ一気に望みをつなぎました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.64,
+      "end_seconds": 18.53,
+      "duration_seconds": 8.89,
+      "narration": "開始四分にディアラが先制し、直後にイラクは退場。ここからセネガルが試合を完全に支配します。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.53,
+      "end_seconds": 27.71,
+      "duration_seconds": 9.18,
+      "narration": "後半はサール、そしてパプ・ゲイが二発。得失点差が必要な状況で、欲しかったゴールを積み上げました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.71,
+      "end_seconds": 38.03,
+      "duration_seconds": 10.32,
+      "narration": "最後はエンディアイェが五点目。セネガルはアフリカ勢として歴史的な大勝で、決勝トーナメントへの扉をこじ開けました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.53,
+      "duration_seconds": 8.53,
+      "narration": "塞内加尔打出历史级一战！五比零击败伊拉克，三名出线希望大幅提升。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.53,
+      "end_seconds": 17.47,
+      "duration_seconds": 8.94,
+      "narration": "第四分钟迪亚拉先拔头筹，随后伊拉克吃到红牌，比赛主动权彻底倾向塞内加尔。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.47,
+      "end_seconds": 26.6,
+      "duration_seconds": 9.13,
+      "narration": "下半场萨尔进球，帕普盖伊梅开二度，塞内加尔把需要的净胜球全部打出来。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.6,
+      "end_seconds": 33.66,
+      "duration_seconds": 7.06,
+      "narration": "最后恩迪亚耶远射锁定五球大胜。这是一场足以改变命运的胜利。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.24,
+      "duration_seconds": 7.24,
+      "narration": "Senegal have produced a historic five-nil statement! Iraq are beaten, and Senegal's knockout hopes are alive."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.24,
+      "end_seconds": 14.52,
+      "duration_seconds": 7.28,
+      "narration": "Habib Diarra scored inside four minutes, and Iraq's early red card gave Senegal full control."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.52,
+      "end_seconds": 21.42,
+      "duration_seconds": 6.9,
+      "narration": "After halftime, Ismaila Sarr scored, then Pape Gueye struck twice. The goal difference swing was massive."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.42,
+      "end_seconds": 28.14,
+      "duration_seconds": 6.72,
+      "narration": "Iliman Ndiaye made it five. Senegal did everything they could, and forced their way into the knockout conversation."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+- FIFA match report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/netherlands-sweden-match-report-highlights
+- Guardian live report: https://www.theguardian.com/football/live/2026/jun/20/netherlands-v-sweden-world-cup-2026-live
+- FOX Sports box score: https://www.foxsports.com/soccer/fifa-world-cup-men-netherlands-vs-sweden-jun-20-2026-game-boxscore-647648
+- Brian Brobbey image: https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788070671_(cropped).jpg

@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.08,
+      "duration_seconds": 9.08,
+      "narration": "メキシコ、三戦全勝です！チェコを三対ゼロで下し、九ポイント、無失点でグループA首位突破です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.08,
+      "end_seconds": 17.42,
+      "duration_seconds": 8.34,
+      "narration": "試合が動いたのは五十四分。マテオ・チャベスが均衡を破り、そこから一気にメキシコの時間になります。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.42,
+      "end_seconds": 25.76,
+      "duration_seconds": 8.34,
+      "narration": "六十一分にはフリアン・キニョネスが追加点。後半アディショナルタイムにはアルバロ・フィダルゴも決めました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.76,
+      "end_seconds": 36.13,
+      "duration_seconds": 10.37,
+      "narration": "四十歳のオチョアも終盤に登場。開催国メキシコ、守備の安定と決定力をそろえて、最高の形で次へ進みます。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.5,
+      "duration_seconds": 7.5,
+      "narration": "墨西哥三战全胜！三比零击败捷克，九分零失球，小组第一出线。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.5,
+      "end_seconds": 14.64,
+      "duration_seconds": 7.14,
+      "narration": "第54分钟，马特奥 查韦斯打破僵局，比赛节奏立刻转向墨西哥。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.64,
+      "end_seconds": 22.79,
+      "duration_seconds": 8.15,
+      "narration": "第61分钟，基尼奥内斯扩大比分。补时阶段，菲达尔戈打进第三球。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.79,
+      "end_seconds": 33.35,
+      "duration_seconds": 10.56,
+      "narration": "老门将奥乔亚也在最后阶段登场。东道主墨西哥用稳定防守和高效率进攻，完成完美小组赛。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.53,
+      "duration_seconds": 8.53,
+      "narration": "Mexico sweep Group A! A three nil win over Czechia gives the co-hosts nine points and zero goals conceded."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.53,
+      "end_seconds": 15.12,
+      "duration_seconds": 6.59,
+      "narration": "Mateo Chavez broke the match open in the 54th minute, and Mexico never looked back."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.12,
+      "end_seconds": 22.86,
+      "duration_seconds": 7.74,
+      "narration": "Julian Quinones added the second seven minutes later, before Alvaro Fidalgo made it three in stoppage time."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.86,
+      "end_seconds": 31.62,
+      "duration_seconds": 8.76,
+      "narration": "Guillermo Ochoa also got a late ovation. Mexico move on with confidence, balance, and a perfect group stage."
+    }
+  ]
+}

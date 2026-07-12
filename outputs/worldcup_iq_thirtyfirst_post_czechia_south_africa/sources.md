@@ -1,0 +1,4 @@
+- Guardian live report: https://www.theguardian.com/football/live/2026/jun/18/czechia-v-south-africa-world-cup-live
+- ESPN match report: https://africa.espn.com/football/report/_/gameId/760438
+- Yahoo/AP summary: https://sports.yahoo.com/soccer/article/world-cup-2026-teboho-mokoenas-goal-rescues-a-1-1-draw-for-south-africa-against-czechia-175953334.html
+- South Africa icon: https://commons.wikimedia.org/wiki/File:Soccer_South_Africa.png

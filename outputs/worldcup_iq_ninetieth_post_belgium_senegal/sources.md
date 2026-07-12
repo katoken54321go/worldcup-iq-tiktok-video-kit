@@ -1,0 +1,3 @@
+- ESPN report: https://africa.espn.com/football/match/_/gameId/760493/senegal-belgium
+- NDTV highlights: https://sports.ndtv.com/fifa-world-cup-2026/belgium-vs-senegal-live-score-fifa-world-cup-2026-bel-vs-sen-live-updates-11714898
+- Youri Tielemans image: https://commons.wikimedia.org/wiki/File:Youri_Tielemans_USMNT_v_Belgium_Mar_28_2026-20_(cropped).jpg

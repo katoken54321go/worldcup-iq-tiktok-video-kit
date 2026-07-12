@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.43,
+      "duration_seconds": 10.43,
+      "narration": "オランダ、五発で完全復活です！スウェーデンを五対一、ブロビーとガクポが二発ずつ決める圧巻の勝利です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.43,
+      "end_seconds": 21.53,
+      "duration_seconds": 11.1,
+      "narration": "開始五分、コーディ・ガクポのクロスにブライアン・ブロビー。さらに十七分にもブロビーが決め、序盤で試合を支配しました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 21.53,
+      "end_seconds": 31.91,
+      "duration_seconds": 10.38,
+      "narration": "後半に入ると今度はガクポが二発。外から崩して中央で仕留める形が、スウェーデンの守備を何度も切り裂きます。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 31.91,
+      "end_seconds": 40.53,
+      "duration_seconds": 8.62,
+      "narration": "最後はサマーフィルも決めて五点目。オランダはグループF首位へ浮上し、決勝トーナメントへ大きく前進です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.2,
+      "duration_seconds": 8.2,
+      "narration": "荷兰用五个进球宣告回归。五比一击败瑞典，布罗贝和加克波各进两球。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.2,
+      "end_seconds": 19.04,
+      "duration_seconds": 10.84,
+      "narration": "开场第五分钟，加克波从边路送出传中，布罗贝抢点破门。第十七分钟，布罗贝再次完成终结。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.04,
+      "end_seconds": 28.48,
+      "duration_seconds": 9.44,
+      "narration": "下半场轮到加克波爆发。他连续两次把边路优势转化成进球，瑞典防线完全被拉开。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.48,
+      "end_seconds": 36.74,
+      "duration_seconds": 8.26,
+      "narration": "最后萨默维尔再进一球。荷兰升至F组第一，出线形势瞬间变得非常有利。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.33,
+      "duration_seconds": 7.33,
+      "narration": "The Netherlands are back with a statement! Five one over Sweden, with Brian Brobbey and Cody Gakpo scoring twice each."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.33,
+      "end_seconds": 15.53,
+      "duration_seconds": 8.2,
+      "narration": "After just five minutes, Gakpo's cross found Brobbey. By the seventeenth minute, Brobbey had another and the Dutch had control."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.53,
+      "end_seconds": 23.17,
+      "duration_seconds": 7.64,
+      "narration": "Then Gakpo took over after halftime. The wide attack kept stretching Sweden, and the central runs kept arriving."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.17,
+      "end_seconds": 29.63,
+      "duration_seconds": 6.46,
+      "narration": "Summerville added the fifth late. The Netherlands move top of Group F with a huge goal-difference swing."
+    }
+  ]
+}

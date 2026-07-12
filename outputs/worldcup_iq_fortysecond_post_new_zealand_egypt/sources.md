@@ -1,0 +1,4 @@
+- FIFA match report: https://www.fifa.com/en/articles/new-zealand-egypt-match-report-highlights
+- Guardian live report: https://www.theguardian.com/football/live/2026/jun/22/fifa-world-cup-2026-live-new-zealand-v-egypt-updates-nzl-vs-egy-group-g-match-score-latest
+- Sky Sports report: https://www.skysports.com/football/news/35849/13553798/world-cup-2026-new-zealand-x-x-egypt
+- Mohamed Salah image: https://commons.wikimedia.org/wiki/File:Mo_Salah_2018.png

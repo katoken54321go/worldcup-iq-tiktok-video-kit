@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 12.83,
+      "duration_seconds": 12.83,
+      "narration": "王者アルゼンチン、奇跡の大逆転です！エジプトに二点を先行されながら、終盤三発で三対二。エンソ・フェルナンデスが試合を決めました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 12.83,
+      "end_seconds": 25.56,
+      "duration_seconds": 12.73,
+      "narration": "十五分、エジプトはヤセル・イブラヒムのヘッドで先制。さらに六十七分、モスタファ・ジコが高速カウンターを仕留め、王者を崖っぷちへ追い込みます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 25.56,
+      "end_seconds": 39.76,
+      "duration_seconds": 14.2,
+      "narration": "しかし七十九分、メッシのフリーキックからクリスティアン・ロメロが一点差。八十三分にはメッシ自身が左足で同点弾を叩き込みました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 39.76,
+      "end_seconds": 51.71,
+      "duration_seconds": 11.95,
+      "narration": "そして後半アディショナルタイム二分。ラウタロ・マルティネスのクロスに、エンソが飛び込み決勝ヘッド。アルゼンチン、スイスとの準々決勝へ進みます。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.69,
+      "duration_seconds": 10.69,
+      "narration": "卫冕冠军阿根廷完成奇迹逆转！从零比二落后，到三比二击败埃及，恩佐 费尔南德斯在补时阶段完成绝杀。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.69,
+      "end_seconds": 22.87,
+      "duration_seconds": 12.18,
+      "narration": "第15分钟，埃及由亚瑟 易卜拉欣头球破门。第67分钟，穆斯塔法 齐科完成快速反击，把阿根廷逼到悬崖边。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 22.87,
+      "end_seconds": 34.81,
+      "duration_seconds": 11.94,
+      "narration": "但第79分钟，梅西任意球助攻罗梅罗追回一球。第83分钟，梅西自己左脚抽射破门，比分被扳成二比二。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 34.81,
+      "end_seconds": 46.02,
+      "duration_seconds": 11.21,
+      "narration": "补时第92分钟，劳塔罗 马丁内斯传中，恩佐高速插上头球破门。阿根廷死里逃生，下一轮面对瑞士。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.84,
+      "duration_seconds": 8.84,
+      "narration": "Argentina have escaped the impossible! From two nil down against Egypt, the champions score three late goals and win three two."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.84,
+      "end_seconds": 18.28,
+      "duration_seconds": 9.44,
+      "narration": "Yasser Ibrahim shocked them in the fifteenth minute. Then Mostafa Ziko finished a lightning counter in the sixty seventh, and Egypt were dreaming."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.28,
+      "end_seconds": 26.43,
+      "duration_seconds": 8.15,
+      "narration": "But in the seventy ninth minute, Messi's free-kick found Cristian Romero. Four minutes later, Messi himself lashed in the equalizer."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.43,
+      "end_seconds": 32.98,
+      "duration_seconds": 6.55,
+      "narration": "Then at ninety plus two, Lautaro Martinez crossed from the right and Enzo Fernandez powered in the winning header. Argentina move on to face Switzerland."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+- Sky Sports report: https://www.skysports.com/football/portugal-vs-croatia/report/549850
+- Al Jazeera live summary: https://www.aljazeera.com/sports/liveblog/2026/7/2/live-portugal-vs-croatia-fifa-world-cup-2026
+- Guardian report: https://www.theguardian.com/football/2026/jul/02/portugal-croatia-world-cup-2026-last-32-match-report
+- Cristiano Ronaldo image: https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_2018.jpg

@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.69,
+      "duration_seconds": 10.69,
+      "narration": "カナダ、後半アディショナルタイムに歴史を動かしました！ 南アフリカを一対ゼロで下し、ラウンド十六進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.69,
+      "end_seconds": 18.89,
+      "duration_seconds": 8.2,
+      "narration": "六十四分にはゴールライン上のクリアもあり、カナダは押し込みながらも決め切れない苦しい展開でした。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.89,
+      "end_seconds": 28.79,
+      "duration_seconds": 9.9,
+      "narration": "七十五分、アルフォンソ・デイヴィス投入で攻撃の推進力が上がります。ここから南アフリカをさらに押し込みました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.79,
+      "end_seconds": 39.45,
+      "duration_seconds": 10.66,
+      "narration": "そして最後の最後、スティーブン・エウスタキオ。右からのクロスのこぼれ球をエリア外で受け、低い一撃で試合を決めました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.43,
+      "duration_seconds": 7.43,
+      "narration": "加拿大在补时阶段改写历史！一比零击败南非，成功进入世界杯16强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.43,
+      "end_seconds": 14.43,
+      "duration_seconds": 7.0,
+      "narration": "第六十四分钟，加拿大曾经制造门线险情，但南非防线顽强守住。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.43,
+      "end_seconds": 24.47,
+      "duration_seconds": 10.04,
+      "narration": "第七十五分钟，阿方索戴维斯登场，加拿大左路推进明显提速，比赛重心不断压向南非禁区。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.47,
+      "end_seconds": 32.82,
+      "duration_seconds": 8.35,
+      "narration": "最后时刻，右路传中被解围，斯蒂芬埃乌斯塔基奥在禁区外控球低射，完成绝杀。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.83,
+      "duration_seconds": 6.83,
+      "narration": "Canada have done it at the death! A one-nil win over South Africa sends the co-hosts into the Round of sixteen."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.83,
+      "end_seconds": 13.87,
+      "duration_seconds": 7.04,
+      "narration": "Canada had the pressure, including a goal-line scramble in the sixty fourth minute, but South Africa kept surviving."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.87,
+      "end_seconds": 20.27,
+      "duration_seconds": 6.4,
+      "narration": "Then Alphonso Davies came on in the seventy fifth minute, and Canada's left side gained another gear."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.27,
+      "end_seconds": 29.49,
+      "duration_seconds": 9.22,
+      "narration": "In stoppage time, the ball dropped to Stephen Eustaquio on the edge of the area. One touch, one low finish, and a historic Canadian winner."
+    }
+  ]
+}

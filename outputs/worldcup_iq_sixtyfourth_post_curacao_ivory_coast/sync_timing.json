@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.73,
+      "duration_seconds": 9.73,
+      "narration": "コートジボワールが、ついに歴史の扉を開きました！ キュラソーを二対ゼロで下し、初の決勝トーナメント進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.73,
+      "end_seconds": 19.56,
+      "duration_seconds": 9.83,
+      "narration": "主役はニコラ・ペペ。チャンスを逃さず二発。派手さだけでなく、必要な場面で決める冷静さが光りました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.56,
+      "end_seconds": 27.85,
+      "duration_seconds": 8.29,
+      "narration": "キュラソーも最後まで粘りましたが、ゴール前の精度と試合管理ではコートジボワールが上回りました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.85,
+      "end_seconds": 34.71,
+      "duration_seconds": 6.86,
+      "narration": "グループE二位通過。ここから先は一発勝負、勢いに乗るオレンジの突破力に注目です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.24,
+      "duration_seconds": 8.24,
+      "narration": "科特迪瓦创造历史！二比零击败库拉索，队史首次进入世界杯淘汰赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.24,
+      "end_seconds": 16.03,
+      "duration_seconds": 7.79,
+      "narration": "尼古拉佩佩就是主角。两次机会，两次终结，他把比赛带向科特迪瓦。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.03,
+      "end_seconds": 22.57,
+      "duration_seconds": 6.54,
+      "narration": "库拉索踢得很顽强，也制造过威胁，但禁区里的效率决定了胜负。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.57,
+      "end_seconds": 29.43,
+      "duration_seconds": 6.86,
+      "narration": "小组第二晋级，科特迪瓦带着信心进入淘汰赛。接下来，他们会更危险。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.64,
+      "duration_seconds": 7.64,
+      "narration": "Cote d'Ivoire have made history! A two-nil win over Curacao sends them to the World Cup knockouts for the first time."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.64,
+      "end_seconds": 14.73,
+      "duration_seconds": 7.09,
+      "narration": "Nicolas Pepe was the headline. Two finishes, two huge moments, and the composure his team needed."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.73,
+      "end_seconds": 22.42,
+      "duration_seconds": 7.69,
+      "narration": "Curacao kept fighting and gave this tournament a memorable debut, but Ivory Coast had the sharper edge in the box."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.42,
+      "end_seconds": 27.72,
+      "duration_seconds": 5.3,
+      "narration": "Second in Group E, and now into the Round of thirty two. This team has momentum."
+    }
+  ]
+}

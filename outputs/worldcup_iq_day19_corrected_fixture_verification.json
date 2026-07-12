@@ -1,0 +1,20 @@
+{
+  "date_jst": "2026-06-22",
+  "expected_fixtures": [
+    "BELGIUM v IRAN",
+    "SPAIN v SAUDI ARABIA",
+    "URUGUAY v CAPE VERDE"
+  ],
+  "actual_fixtures": [
+    "BELGIUM v IRAN",
+    "SPAIN v SAUDI ARABIA",
+    "URUGUAY v CAPE VERDE"
+  ],
+  "rule": "generation aborts if actual_fixtures do not exactly match expected_fixtures",
+  "primary_sources": [
+    "https://www.espn.com/soccer/story/_/id/48939282/2026-fifa-world-cup-fixtures-results-match-schedule-group-stage-knockout-rounds-bracket",
+    "https://www.aljazeera.com/sports/2026/6/21/spain-thrash-saudi-arabia-as-lamine-yamal-off-mark-at-world-cup-2026",
+    "https://www.theguardian.com/football/2026/jun/21/belgium-iran-world-cup-group-g-match-report",
+    "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/uruguay-cabo-verde-match-report-highlights"
+  ]
+}

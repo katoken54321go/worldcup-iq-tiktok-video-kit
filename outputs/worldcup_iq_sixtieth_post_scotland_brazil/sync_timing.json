@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.84,
+      "duration_seconds": 8.84,
+      "narration": "ヴィニシウス、二発です！ブラジルがスコットランドを三対ゼロで下し、グループC首位突破を決めました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.84,
+      "end_seconds": 17.68,
+      "duration_seconds": 8.84,
+      "narration": "開始七分、相手のミスを逃さず先制。さらに前半アディショナルタイムにも決め、ブラジルが一気に試合を握ります。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.68,
+      "end_seconds": 27.08,
+      "duration_seconds": 9.4,
+      "narration": "六十分にはマテウス・クーニャが三点目。ネイマールも終盤に復帰し、ブラジルの空気は一段上がりました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.08,
+      "end_seconds": 36.94,
+      "duration_seconds": 9.86,
+      "narration": "ヴィニシウスは今大会ゴール関与五。得点王争い、そしてブラジルの中心として、存在感が一気に増しています。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.23,
+      "duration_seconds": 9.23,
+      "narration": "维尼修斯完成梅开二度！巴西三比零击败苏格兰，以C组第一晋级。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.23,
+      "end_seconds": 17.38,
+      "duration_seconds": 8.15,
+      "narration": "第七分钟，维尼修斯抓住对手失误率先进球。半场补时阶段，他又打进第二球。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.38,
+      "end_seconds": 24.42,
+      "duration_seconds": 7.04,
+      "narration": "第60分钟，马特乌斯 库尼亚再进一球，比赛基本失去悬念。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.42,
+      "end_seconds": 31.79,
+      "duration_seconds": 7.37,
+      "narration": "维尼修斯本届比赛已经有五次进球参与。巴西的进攻核心，正在变得越来越清楚。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.28,
+      "duration_seconds": 10.28,
+      "narration": "Vinicius Junior scores twice and Brazil win Group C! A three nil victory over Scotland puts Brazil into the knockouts as group winners."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.28,
+      "end_seconds": 16.22,
+      "duration_seconds": 5.94,
+      "narration": "The first came in the seventh minute, when Vinicius punished a defensive mistake with ruthless speed."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.22,
+      "end_seconds": 22.11,
+      "duration_seconds": 5.89,
+      "narration": "He struck again in first-half stoppage time, then Matheus Cunha added the third on the hour."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.11,
+      "end_seconds": 29.31,
+      "duration_seconds": 7.2,
+      "narration": "Brazil look controlled, and Vinicius now has five goal involvements. The Golden Boot race has another serious name."
+    }
+  ]
+}

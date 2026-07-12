@@ -1,0 +1,4 @@
+- FIFA official schedule and results: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums
+- Associated Press report: https://apnews.com/article/f246f138c3a8563cb5a0e3f4037e930a
+- Guardian live report: https://www.theguardian.com/football/live/2026/jul/11/norway-v-england-world-cup-2026-quarter-final-live
+- Jude Bellingham photo: https://commons.wikimedia.org/wiki/Category:Jude_Bellingham

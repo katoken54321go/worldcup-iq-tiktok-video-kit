@@ -1,0 +1,2 @@
+- Guardian live: https://www.theguardian.com/football/live/2026/jun/28/south-africa-v-canada-world-cup-2026-last-32-live
+- Stephen Eustaquio image: https://commons.wikimedia.org/wiki/File:S_Eustaqui_Canada_national_football_team_WC2022_(cropped).jpg

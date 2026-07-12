@@ -1,0 +1,4 @@
+- FIFA full-time match report PDF: https://fdp.fifa.org/assetspublic/ce281/r12542/pdf/FullTimeMatchReport-English.pdf
+- Opta Analyst stats: https://theanalyst.com/articles/paraguay-vs-france-stats-world-cup-2026-last-16
+- Guardian live report: https://www.theguardian.com/football/live/2026/jul/04/france-v-paraguay-world-cup-last-32-live
+- Kylian Mbappe image: https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_2018.jpg

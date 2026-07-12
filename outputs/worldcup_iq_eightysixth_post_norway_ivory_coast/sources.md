@@ -1,0 +1,2 @@
+- The Guardian report: https://www.theguardian.com/football/2026/jun/30/norway-ivory-coast-world-cup-last-32-match-report
+- Haaland image: https://commons.wikimedia.org/wiki/File:Erling_Haaland_2023_(cropped).jpg

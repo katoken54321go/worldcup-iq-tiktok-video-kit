@@ -1,0 +1,29 @@
+{
+  "date_jst": "2026-06-25",
+  "expected_fixtures": [
+    "BOSNIA AND HERZEGOVINA v QATAR",
+    "CZECHIA v MEXICO",
+    "MOROCCO v HAITI",
+    "SCOTLAND v BRAZIL",
+    "SOUTH AFRICA v KOREA REPUBLIC",
+    "SWITZERLAND v CANADA"
+  ],
+  "actual_fixtures": [
+    "BOSNIA AND HERZEGOVINA v QATAR",
+    "SWITZERLAND v CANADA",
+    "MOROCCO v HAITI",
+    "SCOTLAND v BRAZIL",
+    "CZECHIA v MEXICO",
+    "SOUTH AFRICA v KOREA REPUBLIC"
+  ],
+  "rule": "generation aborts if actual_fixtures do not exactly match expected_fixtures",
+  "primary_sources": [
+    "https://www.olympics.com/en/news/fifa-world-cup-2026-every-match-result-wednesday-24-june-live-scores",
+    "https://www.espn.com/soccer/report/_/gameId/760462",
+    "https://www.theguardian.com/football/live/2026/jun/24/switzerland-v-canada-world-cup-2026-live",
+    "https://www.theguardian.com/football/live/2026/jun/24/morocco-v-haiti-world-cup-2026-live",
+    "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/scotland-brazil-match-report-highlights",
+    "https://www.theguardian.com/football/live/2026/jun/24/czechia-v-mexico-world-cup-2026-live",
+    "https://www.theguardian.com/football/live/2026/jun/24/south-africa-v-south-korea-world-cup-2026-live"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.84,
+      "duration_seconds": 10.84,
+      "narration": "ゴールレスでも、価値は最大級です！ オーストラリアがパラグアイとゼロ対ゼロで引き分け、決勝トーナメント進出を決めました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.84,
+      "end_seconds": 20.43,
+      "duration_seconds": 9.59,
+      "narration": "オーストラリアは五バック気味の守備で中央を封鎖。サウター、チルカティを中心に、危険なエリアを消しました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.43,
+      "end_seconds": 28.72,
+      "duration_seconds": 8.29,
+      "narration": "パラグアイも後半に圧力を強め、エンシソが仕掛けますが、最後の崩し切る一手が足りません。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.72,
+      "end_seconds": 37.38,
+      "duration_seconds": 8.66,
+      "narration": "派手な試合ではなくても、これが大会のリアルです。勝ち点一で道を切り開く、オーストラリアらしい突破でした。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.75,
+      "duration_seconds": 8.75,
+      "narration": "零比零，也是一场决定命运的比赛！澳大利亚战平巴拉圭，成功进入世界杯32强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.75,
+      "end_seconds": 16.3,
+      "duration_seconds": 7.55,
+      "narration": "澳大利亚用接近五后卫的结构保护中路，萨塔和奇尔卡蒂撑起防线。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.3,
+      "end_seconds": 24.93,
+      "duration_seconds": 8.63,
+      "narration": "巴拉圭下半场提高压力，恩西索不断寻找机会，但最后一击始终没有到位。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.93,
+      "end_seconds": 34.1,
+      "duration_seconds": 9.17,
+      "narration": "这不是最华丽的比赛，却是最现实的世界杯。一分，足够把澳大利亚送进淘汰赛。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.78,
+      "duration_seconds": 6.78,
+      "narration": "No goals, but a huge result! Australia draw nil-nil with Paraguay and secure a place in the Round of thirty two."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.78,
+      "end_seconds": 14.62,
+      "duration_seconds": 7.84,
+      "narration": "The Socceroos managed the risk with a compact defensive shape, protecting the central lanes and forcing Paraguay wide."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.62,
+      "end_seconds": 21.35,
+      "duration_seconds": 6.73,
+      "narration": "Paraguay pushed in the second half, with Enciso looking for the spark, but Australia absorbed the pressure."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.35,
+      "end_seconds": 28.81,
+      "duration_seconds": 7.46,
+      "narration": "It was not spectacular, but it was tournament football at its most practical. One point, and Australia move on."
+    }
+  ]
+}

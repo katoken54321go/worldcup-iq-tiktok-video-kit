@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.48,
+      "duration_seconds": 8.48,
+      "narration": "アメリカ、十人で突破です！ボスニア・ヘルツェゴビナを二対ゼロで破り、ベストじゅうろくへ進みました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.48,
+      "end_seconds": 16.63,
+      "duration_seconds": 8.15,
+      "narration": "前半アディショナルタイム、四十五分プラス一分。バログンが先制し、アメリカが試合を動かします。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.63,
+      "end_seconds": 27.18,
+      "duration_seconds": 10.55,
+      "narration": "しかし六十四分、そのバログンが退場。ここからアメリカは十人で戦う厳しい展開になります。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.18,
+      "end_seconds": 36.83,
+      "duration_seconds": 9.65,
+      "narration": "それでも八十二分、ティルマンのフリーキックが決まる。アメリカが粘り強く勝ち切り、ラウンドオブじゅうろくへ進出です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.35,
+      "duration_seconds": 6.35,
+      "narration": "美国十人作战晋级。二比零击败波黑，进入世界杯十六强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.35,
+      "end_seconds": 14.28,
+      "duration_seconds": 7.93,
+      "narration": "上半场补时第45加1分钟，巴洛贡破门，美国先取得领先。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.28,
+      "end_seconds": 22.72,
+      "duration_seconds": 8.44,
+      "narration": "但第64分钟，巴洛贡被红牌罚下，美国必须少打一人坚持比赛。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.72,
+      "end_seconds": 29.78,
+      "duration_seconds": 7.06,
+      "narration": "第82分钟，蒂尔曼任意球破门。美国顶住压力，完成淘汰赛突破。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.69,
+      "duration_seconds": 7.69,
+      "narration": "The United States win with ten men! A two nil victory over Bosnia and Herzegovina sends them into the Round of 16."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.69,
+      "end_seconds": 14.69,
+      "duration_seconds": 7.0,
+      "narration": "In first half stoppage time, Folarin Balogun scored the opener, giving the U.S. control at the break."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.69,
+      "end_seconds": 20.39,
+      "duration_seconds": 5.7,
+      "narration": "But in the sixty fourth minute, Balogun was sent off, and the match became a test of discipline and survival."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.39,
+      "end_seconds": 26.89,
+      "duration_seconds": 6.5,
+      "narration": "Then in the eighty second, Malik Tillman scored a brilliant free kick. The U.S. hold firm and move on."
+    }
+  ]
+}

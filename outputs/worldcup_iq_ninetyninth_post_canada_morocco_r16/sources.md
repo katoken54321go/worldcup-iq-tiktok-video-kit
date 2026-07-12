@@ -1,0 +1,4 @@
+- FIFA match report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/canada-morocco-match-report-highlights
+- Opta Analyst stats: https://theanalyst.com/articles/canada-vs-morocco-stats-world-cup-2026-last-16
+- Guardian match report: https://www.theguardian.com/football/2026/jul/04/canada-morocco-last-16-world-cup-match-report
+- Azzedine Ounahi photo: https://commons.wikimedia.org/wiki/File:Azzedine_Ounahi_Morocco_v_Norway_7_June_2026-111.jpg

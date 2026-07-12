@@ -1,0 +1,4 @@
+- FIFA official schedule and results: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums
+- Associated Press match report: https://apnews.com/article/780243a17571b6b2b26074b66feec90a
+- Cadena SER match report: https://cadenaser.com/nacional/2026/07/10/espana-2-1-belgica-resumen-resultado-y-goles-del-partido-de-cuartos-de-final-del-mundial-2026-cadena-ser/
+- Mikel Merino photo: https://commons.wikimedia.org/wiki/File:Mikel_Merino_2024.jpg

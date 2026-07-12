@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 11.34,
+      "duration_seconds": 11.34,
+      "narration": "エクアドルが、土壇場でワールドカップを動かしました！ ドイツを二対一で倒し、決勝トーナメントへ大きく前進です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 11.34,
+      "end_seconds": 21.84,
+      "duration_seconds": 10.5,
+      "narration": "開始二分、サネにいきなり先制を許します。ですが九分、アンギュロが素早く同点。ここで試合の空気を取り戻しました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 21.84,
+      "end_seconds": 31.93,
+      "duration_seconds": 10.09,
+      "narration": "勝負を決めたのは七十七分。コーナーキックの流れからゴンサロ・プラタが押し込み、エクアドルが逆転に成功します。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 31.93,
+      "end_seconds": 41.94,
+      "duration_seconds": 10.01,
+      "narration": "ドイツは首位通過を決めていましたが、この敗戦は大きな警告。エクアドルは勝ち切る力を世界へ示しました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.79,
+      "duration_seconds": 7.79,
+      "narration": "厄瓜多尔打出本轮最大冲击！他们二比一逆转德国，把晋级希望牢牢抓住。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.79,
+      "end_seconds": 17.47,
+      "duration_seconds": 9.68,
+      "narration": "开场第二分钟，萨内率先进球。但第九分钟，安古洛立刻回应，厄瓜多尔没有被打垮。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.47,
+      "end_seconds": 25.91,
+      "duration_seconds": 8.44,
+      "narration": "第七十七分钟，角球进攻制造机会，贡萨洛普拉塔把球送进球门，完成反超。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.91,
+      "end_seconds": 35.27,
+      "duration_seconds": 9.36,
+      "narration": "德国已经锁定小组第一，但这场失利敲响警钟。厄瓜多尔则证明，他们还有继续向前的力量。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 5.63,
+      "duration_seconds": 5.63,
+      "narration": "Ecuador have shaken the group! A two-one comeback over Germany keeps their World Cup alive."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 5.63,
+      "end_seconds": 13.01,
+      "duration_seconds": 7.38,
+      "narration": "Germany struck after just two minutes through Leroy Sane, but Ecuador answered quickly. Angulo made it one-one in the ninth minute."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.01,
+      "end_seconds": 21.45,
+      "duration_seconds": 8.44,
+      "narration": "The decisive moment came in the seventy seventh minute. A corner created chaos, and Gonzalo Plata finished the move."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.45,
+      "end_seconds": 28.22,
+      "duration_seconds": 6.77,
+      "narration": "Germany still top the group, but Ecuador leave with belief, momentum, and a knockout-stage lifeline."
+    }
+  ]
+}

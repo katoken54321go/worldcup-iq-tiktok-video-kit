@@ -1,0 +1,35 @@
+{
+  "japanese": {
+    "rule": "hero-first thumbnail: player/reaction image first, tactics after the hook",
+    "primary": "worldcup_iq_16_japanese_thumbnail.jpg",
+    "candidates": {
+      "primary": "worldcup_iq_16_japanese_thumbnail.jpg",
+      "score": "worldcup_iq_16_japanese_thumbnail_score.jpg",
+      "question": "worldcup_iq_16_japanese_thumbnail_question.jpg"
+    },
+    "hero_asset": "",
+    "hero_name": "YASIN AYARI"
+  },
+  "chinese": {
+    "rule": "hero-first thumbnail: player/reaction image first, tactics after the hook",
+    "primary": "worldcup_iq_16_chinese_thumbnail.jpg",
+    "candidates": {
+      "primary": "worldcup_iq_16_chinese_thumbnail.jpg",
+      "score": "worldcup_iq_16_chinese_thumbnail_score.jpg",
+      "question": "worldcup_iq_16_chinese_thumbnail_question.jpg"
+    },
+    "hero_asset": "",
+    "hero_name": "YASIN AYARI"
+  },
+  "english": {
+    "rule": "hero-first thumbnail: player/reaction image first, tactics after the hook",
+    "primary": "worldcup_iq_16_english_thumbnail.jpg",
+    "candidates": {
+      "primary": "worldcup_iq_16_english_thumbnail.jpg",
+      "score": "worldcup_iq_16_english_thumbnail_score.jpg",
+      "question": "worldcup_iq_16_english_thumbnail_question.jpg"
+    },
+    "hero_asset": "",
+    "hero_name": "YASIN AYARI"
+  }
+}

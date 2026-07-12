@@ -1,0 +1,67 @@
+{
+  "platform": "TikTok Studio",
+  "timezone": "Asia/Tokyo",
+  "scheduled_at": null,
+  "music": {
+    "source": "favorites",
+    "title": "DAI DAI FIFA WORLD CUP 2026",
+    "volume_db": -15
+  },
+  "posts": [
+    {
+      "id": "japanese",
+      "language": "Japanese",
+      "video": "worldcup_iq_37_japanese_openai_tts_synced.mp4",
+      "caption": "worldcup_iq_37_japanese_upload_text.txt",
+      "thumbnail": "worldcup_iq_37_japanese_thumbnail.jpg",
+      "duration_seconds": 42.13,
+      "scheduled_for": null,
+      "status": {
+        "generated": true,
+        "uploaded": false,
+        "music_set": false,
+        "volume_set": false,
+        "scheduled": false,
+        "verified": false
+      },
+      "notes": ""
+    },
+    {
+      "id": "chinese",
+      "language": "Chinese",
+      "video": "worldcup_iq_37_chinese_openai_tts_synced.mp4",
+      "caption": "worldcup_iq_37_chinese_upload_text.txt",
+      "thumbnail": "worldcup_iq_37_chinese_thumbnail.jpg",
+      "duration_seconds": 35.58,
+      "scheduled_for": null,
+      "status": {
+        "generated": true,
+        "uploaded": false,
+        "music_set": false,
+        "volume_set": false,
+        "scheduled": false,
+        "verified": false
+      },
+      "notes": ""
+    },
+    {
+      "id": "english",
+      "language": "English",
+      "video": "worldcup_iq_37_english_openai_tts_synced.mp4",
+      "caption": "worldcup_iq_37_english_upload_text.txt",
+      "thumbnail": "worldcup_iq_37_english_thumbnail.jpg",
+      "duration_seconds": 29.25,
+      "scheduled_for": null,
+      "status": {
+        "generated": true,
+        "uploaded": false,
+        "music_set": false,
+        "volume_set": false,
+        "scheduled": false,
+        "verified": false
+      },
+      "notes": ""
+    }
+  ],
+  "status": "awaiting_tiktok_studio_upload"
+}

@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.64,
+      "duration_seconds": 9.64,
+      "narration": "ドイツ、PK戦で散る！パラグアイが一対一からPK四対三、ワールドカップ史に残る、おおばんくるわせです。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.64,
+      "end_seconds": 20.28,
+      "duration_seconds": 10.64,
+      "narration": "よんじゅうにふん、アルミロンが右サイドで作り直し、ガラルサのクロスへエンシソ。強烈なヘディングでパラグアイが先制しました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.28,
+      "end_seconds": 31.57,
+      "duration_seconds": 11.29,
+      "narration": "後半、ごじゅうよんぷん、ハヴァーツが頭で同点。ドイツは押し込み続け、延長にはタのゴールもありましたが、VARで取り消されます。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 31.57,
+      "end_seconds": 44.07,
+      "duration_seconds": 12.5,
+      "narration": "そしてPK戦。オルランド・ギルが止め、最後はカナレが決める。ドイツは男子ワールドカップのPK戦で初黒星。パラグアイ、歴史的突破です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.04,
+      "duration_seconds": 10.04,
+      "narration": "德国倒在点球大战。巴拉圭一比一之后，点球四比三晋级，制造世界杯淘汰赛的大冷门。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.04,
+      "end_seconds": 20.32,
+      "duration_seconds": 10.28,
+      "narration": "第42分钟，阿尔米隆在右路重新组织进攻，加拉尔萨传中，恩西索用头球帮助巴拉圭领先。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.32,
+      "end_seconds": 31.8,
+      "duration_seconds": 11.48,
+      "narration": "下半场第54分钟，哈弗茨头球扳平。德国持续围攻，加时赛还曾经进球，但因为VAR被取消。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 31.8,
+      "end_seconds": 43.97,
+      "duration_seconds": 12.17,
+      "narration": "最后进入点球大战。门将吉尔完成关键扑救，卡纳莱罚进制胜点球。德国在世界杯点球大战中第一次输球。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.29,
+      "duration_seconds": 8.29,
+      "narration": "Germany are out on penalties! Paraguay win four three in the shootout after a one one draw, and this is a huge World Cup shock."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.29,
+      "end_seconds": 16.92,
+      "duration_seconds": 8.63,
+      "narration": "In the forty second minute, Almiron recycled the attack on the right. Galarza crossed, and Julio Enciso powered in the header."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.92,
+      "end_seconds": 28.5,
+      "duration_seconds": 11.58,
+      "narration": "Kai Havertz equalized in the fifty fourth minute, and Germany kept pushing. In extra time, Tah thought he had won it, but VAR took the goal away."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.5,
+      "end_seconds": 39.11,
+      "duration_seconds": 10.61,
+      "narration": "Then came penalties. Orlando Gill made the saves, Jose Canale scored the decisive kick, and Germany lose a men's World Cup shootout for the first time."
+    }
+  ]
+}

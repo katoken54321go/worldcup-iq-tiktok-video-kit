@@ -1,0 +1,3 @@
+- Al Jazeera preview: https://www.aljazeera.com/sports/2026/6/21/mbappe-france-play-iraq-in-world-cup-match-prediction-team-news-lineups
+- The Analyst preview: https://theanalyst.com/articles/france-vs-iraq-prediction-world-cup-2026-match-preview
+- Guardian live build-up: https://www.theguardian.com/football/live/2026/jun/22/world-cup-2026-cape-verde-continue-remarkable-story-messi-mbappe-and-haaland-return-live

@@ -1,0 +1,4 @@
+- FIFA match report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/uruguay-cabo-verde-match-report-highlights
+- AP match report: https://apnews.com/article/world-cup-cape-verde-uruguay-vozinha-fd5ad696b6eb54626600a16d51c98741
+- Guardian live report: https://www.theguardian.com/football/live/2026/jun/21/uruguay-v-cape-verde-world-cup-2026-live
+- Kevin Pina image: https://commons.wikimedia.org/wiki/File:Kevin_Pina_(footballer)_2022.jpg

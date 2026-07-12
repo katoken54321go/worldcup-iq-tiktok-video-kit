@@ -1,0 +1,28 @@
+{
+  "date_jst": "2026-06-28",
+  "expected_fixtures": [
+    "ALGERIA v AUSTRIA",
+    "COLOMBIA v PORTUGAL",
+    "CROATIA v GHANA",
+    "DR CONGO v UZBEKISTAN",
+    "JORDAN v ARGENTINA",
+    "PANAMA v ENGLAND"
+  ],
+  "actual_fixtures": [
+    "COLOMBIA v PORTUGAL",
+    "DR CONGO v UZBEKISTAN",
+    "ALGERIA v AUSTRIA",
+    "JORDAN v ARGENTINA",
+    "CROATIA v GHANA",
+    "PANAMA v ENGLAND"
+  ],
+  "rule": "generation aborts if actual_fixtures do not exactly match expected_fixtures",
+  "primary_sources": [
+    "https://www.theguardian.com/football/2026/jun/28/colombia-portugal-world-cup-group-k-match-report",
+    "https://www.theguardian.com/football/live/2026/jun/27/dr-congo-v-uzbekistan-world-cup-2026-live",
+    "https://www.theguardian.com/football/live/2026/jun/28/fifa-world-cup-2026-live-algeria-v-austria-updates-alg-vs-aut-group-j-match-score-latest",
+    "https://www.theguardian.com/football/live/2026/jun/28/fifa-world-cup-2026-live-jordan-v-argentina-updates-jor-vs-arg-group-j-match-score-latest",
+    "https://www.theguardian.com/football/2026/jun/28/croatia-ghana-world-cup-group-l-match-report",
+    "https://www.theguardian.com/football/2026/jun/27/england-panama-world-cup-group-l-match-report"
+  ]
+}

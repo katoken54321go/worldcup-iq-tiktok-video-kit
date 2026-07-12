@@ -1,0 +1,29 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 54.72,
+      "duration_seconds": 54.72,
+      "narration": "Actual video duration verified after text fix."
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 50.78,
+      "duration_seconds": 50.78,
+      "narration": "Actual video duration verified after text fix."
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 39.91,
+      "duration_seconds": 39.91,
+      "narration": "Actual video duration verified after text fix."
+    }
+  ]
+}

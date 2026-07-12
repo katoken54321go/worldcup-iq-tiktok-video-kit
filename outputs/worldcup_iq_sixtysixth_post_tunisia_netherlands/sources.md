@@ -1,0 +1,3 @@
+- Guardian live: https://www.theguardian.com/football/live/2026/jun/25/tunisia-v-netherlands-world-cup-2026-live
+- ESPN final: https://www.espn.com/soccer/match/_/gameId/760472/netherlands-tunisia
+- beIN Sports report: https://www.beinsports.com/en-us/soccer/fifa-world-cup-2026/articles/tunisia-1-3-netherlands-brobbey-on-target-as-koemans-side-seal-top-spot-in-group-f-2026-06-26

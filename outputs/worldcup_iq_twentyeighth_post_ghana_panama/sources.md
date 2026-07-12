@@ -1,0 +1,2 @@
+- https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/ghana-panama-highlights-match-report
+- https://www.skysports.com/football/news/12309/13552730/world-cup-ghana-1-0-panama-caleb-yirenkyi-scores-95th-minute-winner-for-carlos-queiroz-s-side-in-group-l-opener

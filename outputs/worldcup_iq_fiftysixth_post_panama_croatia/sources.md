@@ -1,0 +1,4 @@
+- FIFA match report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/panama-croatia-match-report-highlights
+- Guardian report: https://www.theguardian.com/football/2026/jun/24/croatia-panama-world-cup-2026-match-report
+- ESPN report: https://www.espn.com/soccer/report/_/gameId/760460
+- Ante Budimir image: https://commons.wikimedia.org/wiki/File:Budimir,_Ante_FCSP_15-16_WP_(cropped).jpg

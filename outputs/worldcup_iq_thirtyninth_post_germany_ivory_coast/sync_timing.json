@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.9,
+      "duration_seconds": 9.9,
+      "narration": "ドイツ、九十四分に劇的逆転です！コートジボワールを二対一、デニス・ウンダフの二発で決勝トーナメント進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.9,
+      "end_seconds": 17.09,
+      "duration_seconds": 7.19,
+      "narration": "三十分、フランク・ケシエに先制を許し、ドイツは苦しい展開に追い込まれました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.09,
+      "end_seconds": 26.17,
+      "duration_seconds": 9.08,
+      "narration": "しかし六十八分、途中出場のウンダフがアミリのクロスに反応。同点に戻し、試合の空気を変えます。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.17,
+      "end_seconds": 34.93,
+      "duration_seconds": 8.76,
+      "narration": "そして後半アディショナルタイム、ヌメチャのパスを受けたウンダフが決勝弾。ドイツらしい勝負強さが戻ってきました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.3,
+      "duration_seconds": 9.3,
+      "narration": "德国在第九十四分钟完成逆转绝杀。二比一击败科特迪瓦，温达夫替补登场打进两球。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.3,
+      "end_seconds": 17.45,
+      "duration_seconds": 8.15,
+      "narration": "第三十分钟，凯西为科特迪瓦先拔头筹，德国一度被对手的速度和反击压住。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.45,
+      "end_seconds": 26.03,
+      "duration_seconds": 8.58,
+      "narration": "第六十八分钟，阿米里送出传中，温达夫抓住机会扳平比分，德国重新获得主动。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.03,
+      "end_seconds": 36.18,
+      "duration_seconds": 10.15,
+      "narration": "补时阶段，恩梅查送出关键传球，温达夫完成致命一击。德国惊险晋级32强。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.84,
+      "duration_seconds": 7.84,
+      "narration": "Germany win it at ninety plus four! A two one comeback over Cote d'Ivoire, and Deniz Undav sends them through."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.84,
+      "end_seconds": 14.98,
+      "duration_seconds": 7.14,
+      "narration": "Franck Kessie put Ivory Coast ahead in the thirtieth minute, and Germany had to chase a dangerous, fast opponent."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.98,
+      "end_seconds": 22.91,
+      "duration_seconds": 7.93,
+      "narration": "Then the substitutes changed it. Nadiem Amiri crossed, Undav arrived, and Germany were level in the sixty eighth minute."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.91,
+      "end_seconds": 31.77,
+      "duration_seconds": 8.86,
+      "narration": "Deep in stoppage time, Felix Nmecha found Undav again. One touch, one finish, and Germany are into the Round of thirty two."
+    }
+  ]
+}

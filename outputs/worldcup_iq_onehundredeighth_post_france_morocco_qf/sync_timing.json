@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.6,
+      "duration_seconds": 10.6,
+      "narration": "フランス、準決勝進出です！フランス対モロッコは二対ゼロ。エムバペとデンベレ、後半わずか六分間で勝負を決めました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.6,
+      "end_seconds": 19.83,
+      "duration_seconds": 9.23,
+      "narration": "前半はゼロ対ゼロ。モロッコは集中した守備で食らいつき、フランスは決定打を出せないままハーフタイムを迎えます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.83,
+      "end_seconds": 29.78,
+      "duration_seconds": 9.95,
+      "narration": "だが後半六十分、ついにエムバペ。左から運んで中央へ入り込み、先制点を奪って均衡を壊しました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 29.78,
+      "end_seconds": 41.78,
+      "duration_seconds": 12.0,
+      "narration": "さらに六十六分、デンベレが追加点。フランスは一気に二対ゼロとして準決勝へ。次はスペイン対ベルギーの勝者と激突します。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.93,
+      "duration_seconds": 10.93,
+      "narration": "法国杀进半决赛！法国二比零摩洛哥，姆巴佩和登贝莱在下半场六分钟内连进两球，彻底决定比赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.93,
+      "end_seconds": 20.42,
+      "duration_seconds": 9.49,
+      "narration": "上半场是零比零。摩洛哥依靠高度专注的防守顶住压力，法国迟迟无法找到破门机会。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.42,
+      "end_seconds": 31.9,
+      "duration_seconds": 11.48,
+      "narration": "但第60分钟，姆巴佩从左侧推进后切入中路，终于打破僵局。法国拿到最关键的领先。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 31.9,
+      "end_seconds": 44.36,
+      "duration_seconds": 12.46,
+      "narration": "第66分钟，登贝莱再进一球。法国迅速把比分扩大到二比零，晋级半决赛，下一轮将对阵西班牙和比利时之间的胜者。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.44,
+      "duration_seconds": 9.44,
+      "narration": "France are into the semi-finals! France two, Morocco nil, and Mbappe plus Dembele decided it in a ruthless six-minute spell after the break."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.44,
+      "end_seconds": 17.83,
+      "duration_seconds": 8.39,
+      "narration": "The first half finished nil nil. Morocco defended with discipline and focus, while France could not turn their pressure into a breakthrough."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.83,
+      "end_seconds": 26.58,
+      "duration_seconds": 8.75,
+      "narration": "Then in the sixtieth minute, Mbappe drove in from the left and found the opening goal. The deadlock was finally broken."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.58,
+      "end_seconds": 34.88,
+      "duration_seconds": 8.3,
+      "narration": "Six minutes later, Dembele added the second. France are through to the semi-finals, where Spain or Belgium will be waiting."
+    }
+  ]
+}

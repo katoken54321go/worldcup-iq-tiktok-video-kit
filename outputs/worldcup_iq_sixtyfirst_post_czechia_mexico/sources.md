@@ -1,0 +1,4 @@
+- Guardian report: https://www.theguardian.com/football/live/2026/jun/24/czechia-v-mexico-world-cup-2026-live
+- ESPN final score: https://www.espn.com/soccer/match/_/gameId/760467/mexico-czechia
+- FOX live blog: https://www.foxsports.com/live-blog/soccer/czechia-vs-mexico-live-updates-score-latest-world-cup-news-goals
+- Luis Romo image: https://commons.wikimedia.org/wiki/File:Luis_Romo.png

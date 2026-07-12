@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.59,
+      "duration_seconds": 9.59,
+      "narration": "ケイン、終盤二発で逆転です！イングランドがDRコンゴを二対一で破り、ベストじゅうろくへ進みました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.59,
+      "end_seconds": 18.99,
+      "duration_seconds": 9.4,
+      "narration": "開始ななふん、シペンガが先制。DRコンゴが一気に試合を動かし、イングランドは追う展開になります。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.99,
+      "end_seconds": 28.67,
+      "duration_seconds": 9.68,
+      "narration": "しかしななじゅうごふん、ハリー・ケインが同点弾。そしてはちじゅうろっぷん、もう一度ケインが決め切ります。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.67,
+      "end_seconds": 36.73,
+      "duration_seconds": 8.06,
+      "narration": "苦しい試合をエースが救いました。イングランドはメキシコとのラウンドオブじゅうろくへ進出です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.8,
+      "duration_seconds": 8.8,
+      "narration": "凯恩最后阶段梅开二度，英格兰二比一逆转民主刚果，晋级世界杯十六强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.8,
+      "end_seconds": 17.0,
+      "duration_seconds": 8.2,
+      "narration": "第7分钟，西彭加为民主刚果首开纪录，英格兰很早就进入追分局面。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.0,
+      "end_seconds": 26.68,
+      "duration_seconds": 9.68,
+      "narration": "但第75分钟，哈里 凯恩扳平比分。第86分钟，凯恩再次完成终结，帮助英格兰反超。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.68,
+      "end_seconds": 34.53,
+      "duration_seconds": 7.85,
+      "narration": "这是一场艰难的逆转。英格兰依靠队长的关键进球，进入十六强。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.44,
+      "duration_seconds": 6.44,
+      "narration": "Kane saves England late! England beat DR Congo two one, and move into the Round of 16."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.44,
+      "end_seconds": 13.27,
+      "duration_seconds": 6.83,
+      "narration": "In the seventh minute, Brian Cipenga gave DR Congo the lead, and England were forced to chase the match."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.27,
+      "end_seconds": 21.25,
+      "duration_seconds": 7.98,
+      "narration": "But in the seventy fifth minute, Harry Kane equalized. In the eighty sixth, Kane struck again to complete the comeback."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.25,
+      "end_seconds": 27.61,
+      "duration_seconds": 6.36,
+      "narration": "It was not comfortable, but England survived. Their next stop is a Round of 16 clash with Mexico."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "date_jst": "2026-06-29",
+  "expected_fixtures": [
+    "SOUTH AFRICA v CANADA"
+  ],
+  "actual_fixtures": [
+    "SOUTH AFRICA v CANADA"
+  ],
+  "rule": "generation aborts if actual_fixtures do not exactly match expected_fixtures",
+  "primary_sources": [
+    "https://www.theguardian.com/football/live/2026/jun/28/south-africa-v-canada-world-cup-2026-last-32-live"
+  ]
+}

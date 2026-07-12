@@ -1,0 +1,4 @@
+- FIFA match report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/brazil-norway-match-report-highlights
+- Guardian match report: https://www.theguardian.com/football/2026/jul/05/brazil-norway-world-cup-2026-last-16-match-report
+- Guardian live report: https://www.theguardian.com/football/live/2026/jul/05/brazil-v-norway-world-cup-2026-last-16-live
+- Erling Haaland photo: local archive from Wikimedia Commons source

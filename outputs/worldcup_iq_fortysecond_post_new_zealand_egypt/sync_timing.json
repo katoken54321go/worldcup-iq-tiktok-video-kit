@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.38,
+      "duration_seconds": 10.38,
+      "narration": "エジプト、ついにワールドカップ初勝利です！ニュージーランドを三対一、後半の三発で歴史を動かしました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.38,
+      "end_seconds": 20.02,
+      "duration_seconds": 9.64,
+      "narration": "前半はニュージーランドがサーマンのヘディングで先制。それでもエジプトは焦らず、後半から一気に圧力を上げます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.02,
+      "end_seconds": 31.0,
+      "duration_seconds": 10.98,
+      "narration": "モスタファ・ジコが頭で同点。そこからモハメド・サラーが逆転弾、最後はコーナーからトレゼゲがヘディングで仕留めました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 31.0,
+      "end_seconds": 40.31,
+      "duration_seconds": 9.31,
+      "narration": "これでエジプトは勝ち点四。初勝利という歴史と、決勝トーナメントへの現実味を同時につかんだ一戦です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.48,
+      "duration_seconds": 8.48,
+      "narration": "埃及终于拿到世界杯首胜！三比一逆转新西兰，下半场三粒进球改变历史。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.48,
+      "end_seconds": 19.51,
+      "duration_seconds": 11.03,
+      "narration": "上半场新西兰由瑟曼头球领先，但埃及没有慌。下半场开始后，他们的压迫和节奏明显提升。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.51,
+      "end_seconds": 30.39,
+      "duration_seconds": 10.88,
+      "narration": "穆斯塔法 齐科头球扳平，穆罕默德 萨拉赫完成反超，最后特雷泽盖接角球头球破门。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 30.39,
+      "end_seconds": 38.6,
+      "duration_seconds": 8.21,
+      "narration": "这场胜利让埃及拿到四分。第一次世界杯胜利，也让他们真正接近淘汰赛。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.24,
+      "duration_seconds": 7.24,
+      "narration": "Egypt have finally won a World Cup match! A three one comeback over New Zealand, powered by a huge second half."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.24,
+      "end_seconds": 13.83,
+      "duration_seconds": 6.59,
+      "narration": "New Zealand led through Finn Surman's header, but Egypt came out after halftime with a different level of pressure."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.83,
+      "end_seconds": 21.67,
+      "duration_seconds": 7.84,
+      "narration": "Mostafa Ziko headed in the equaliser, Mohamed Salah put Egypt in front, and Trezeguet sealed it from a corner."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.67,
+      "end_seconds": 29.64,
+      "duration_seconds": 7.97,
+      "narration": "Egypt now have four points and a piece of history. Their first World Cup win could also become the launchpad for the knockout stage."
+    }
+  ]
+}

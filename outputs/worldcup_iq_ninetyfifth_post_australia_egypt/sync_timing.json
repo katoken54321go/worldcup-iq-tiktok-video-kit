@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.73,
+      "duration_seconds": 9.73,
+      "narration": "エジプト、PK戦で歴史を作りました！オーストラリアと一対一、PK四対二でベストじゅうろくへ進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.73,
+      "end_seconds": 17.37,
+      "duration_seconds": 7.64,
+      "narration": "じゅうさんぷん、エマム・アシュールがヘディングで先制。エジプトが序盤から試合を動かします。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.37,
+      "end_seconds": 26.26,
+      "duration_seconds": 8.89,
+      "narration": "しかしごじゅうごふん、モハメド・ハニーのオウンゴールでオーストラリアが同点。百二十分でも決着はつきません。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.26,
+      "end_seconds": 35.5,
+      "duration_seconds": 9.24,
+      "narration": "最後はPK戦。モハメド・サラーも冷静に決め、エジプトが初のワールドカップ決勝トーナメント勝利をつかみました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.8,
+      "duration_seconds": 8.8,
+      "narration": "埃及在点球大战创造历史。一比一之后点球四比二击败澳大利亚，晋级世界杯十六强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.8,
+      "end_seconds": 14.52,
+      "duration_seconds": 5.72,
+      "narration": "第13分钟，阿舒尔头球破门，埃及早早取得领先。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.52,
+      "end_seconds": 22.81,
+      "duration_seconds": 8.29,
+      "narration": "第55分钟，哈尼不慎自摆乌龙，澳大利亚追成一比一，比赛被拖入加时和点球大战。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.81,
+      "end_seconds": 30.63,
+      "duration_seconds": 7.82,
+      "narration": "最后埃及四罚全中，萨拉赫也冷静命中。埃及拿到历史性的淘汰赛胜利。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.75,
+      "duration_seconds": 8.75,
+      "narration": "Egypt make history on penalties! After a one one draw with Australia, they win the shootout four two and reach the Round of 16."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.75,
+      "end_seconds": 14.88,
+      "duration_seconds": 6.13,
+      "narration": "In the thirteenth minute, Emam Ashour headed Egypt in front and gave the Pharaohs the perfect start."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.88,
+      "end_seconds": 23.41,
+      "duration_seconds": 8.53,
+      "narration": "In the fifty fifth, Mohamed Hany's own goal brought Australia level. After extra time, it came down to penalties."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.41,
+      "end_seconds": 29.65,
+      "duration_seconds": 6.24,
+      "narration": "Salah converted, Egypt stayed perfect from the spot, and their first World Cup knockout win is real."
+    }
+  ]
+}

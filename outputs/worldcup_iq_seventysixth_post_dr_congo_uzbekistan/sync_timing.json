@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.3,
+      "duration_seconds": 9.3,
+      "narration": "DRコンゴ、歴史を動かしました！ ウズベキスタンに三対一で逆転勝利、決勝トーナメント進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.3,
+      "end_seconds": 16.25,
+      "duration_seconds": 6.95,
+      "narration": "前半はショムロドフに先制を許しましたが、後半の圧力は別物でした。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.25,
+      "end_seconds": 26.89,
+      "duration_seconds": 10.64,
+      "narration": "六十八分、ヨアン・ウィサがPKを沈めて同点。さらにマイェレが勝ち越し、流れを完全につかみます。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.89,
+      "end_seconds": 34.86,
+      "duration_seconds": 7.97,
+      "narration": "最後もウィサが決めて二発。ワールドカップ初勝利で、次はイングランドとの大一番です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.68,
+      "duration_seconds": 9.68,
+      "narration": "刚果民主共和国创造历史！三比一逆转乌兹别克斯坦，拿到世界杯首胜并进入淘汰赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.68,
+      "end_seconds": 16.68,
+      "duration_seconds": 7.0,
+      "narration": "上半场他们被舒穆罗多夫先进一球，但下半场完全换了节奏。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.68,
+      "end_seconds": 24.56,
+      "duration_seconds": 7.88,
+      "narration": "第六十八分钟，约阿内维萨点球扳平。随后马耶莱完成反超。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.56,
+      "end_seconds": 31.28,
+      "duration_seconds": 6.72,
+      "narration": "补时阶段维萨再进一球完成双响。下一轮，他们将挑战英格兰。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.1,
+      "duration_seconds": 8.1,
+      "narration": "DR Congo have made history! A three-one comeback over Uzbekistan gives them a first World Cup win and a place in the knockouts."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.1,
+      "end_seconds": 13.94,
+      "duration_seconds": 5.84,
+      "narration": "Uzbekistan led through Eldor Shomurodov, but Congo changed the rhythm after halftime."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.94,
+      "end_seconds": 21.03,
+      "duration_seconds": 7.09,
+      "narration": "Yoane Wissa levelled from the penalty spot in the sixty eighth minute, then Fiston Mayele put Congo in front."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.03,
+      "end_seconds": 25.73,
+      "duration_seconds": 4.7,
+      "narration": "Wissa struck again late. The Leopards move on, and England are next."
+    }
+  ]
+}

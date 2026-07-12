@@ -1,0 +1,3 @@
+- Guardian live: https://www.theguardian.com/football/live/2026/jun/26/turkey-v-usa-world-cup-2026-live
+- Guardian report: https://www.theguardian.com/football/2026/jun/26/turkey-usa-world-cup-2026-match-report
+- New York Post: https://nypost.com/2026/06/25/sports/usmnt-scores-second-fastest-goal-in-their-world-cup-history/

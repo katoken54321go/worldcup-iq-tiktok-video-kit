@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.8,
+      "duration_seconds": 8.8,
+      "narration": "アルゼンチン、三連勝で堂々の首位突破です！ ヨルダンを三対一、最後はメッシがまた決めました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.8,
+      "end_seconds": 16.78,
+      "duration_seconds": 7.98,
+      "narration": "ロセルソのフリーキック、ラウタロのPKでリードを広げ、主力を休ませても試合をコントロールします。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.78,
+      "end_seconds": 23.73,
+      "duration_seconds": 6.95,
+      "narration": "ヨルダンもターマリが一点を返し、初出場の大会で最後まで意地を見せました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.73,
+      "end_seconds": 34.53,
+      "duration_seconds": 10.8,
+      "narration": "しかし締めはメッシ。途中出場から低いフリーキックを沈め、今大会六点目。次はカーボベルデとの決勝トーナメントです。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.64,
+      "duration_seconds": 7.64,
+      "narration": "阿根廷三连胜收官！三比一击败约旦，梅西替补登场依然进球。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.64,
+      "end_seconds": 16.48,
+      "duration_seconds": 8.84,
+      "narration": "洛塞尔索用任意球打开局面，劳塔罗点球扩大比分，阿根廷轮换阵容仍然稳定。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.48,
+      "end_seconds": 23.76,
+      "duration_seconds": 7.28,
+      "narration": "约旦由塔马里追回一球，他们的世界杯首秀虽然结束，但留下了斗志。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.76,
+      "end_seconds": 33.07,
+      "duration_seconds": 9.31,
+      "narration": "最后梅西用低射任意球锁定胜局。本届第六球，阿根廷小组第一进入淘汰赛。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.59,
+      "duration_seconds": 6.59,
+      "narration": "Argentina finish perfect! A three-one win over Jordan gives them three wins from three."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.59,
+      "end_seconds": 13.03,
+      "duration_seconds": 6.44,
+      "narration": "Giovani Lo Celso opened the scoring from a free-kick, and Lautaro Martinez converted from the spot."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.03,
+      "end_seconds": 19.81,
+      "duration_seconds": 6.78,
+      "narration": "Jordan showed pride through Musa Al-Taamari, scoring again in their debut World Cup campaign."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 19.81,
+      "end_seconds": 26.87,
+      "duration_seconds": 7.06,
+      "narration": "Then Lionel Messi came off the bench and buried a low free-kick. Six goals in the tournament, and Cape Verde are next."
+    }
+  ]
+}

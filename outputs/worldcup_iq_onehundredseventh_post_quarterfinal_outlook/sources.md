@@ -1,0 +1,2 @@
+- FIFA official schedule: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums
+- User-provided quarter-final bracket image: work/match_assets/worldcup_iq_107_quarterfinal_outlook/quarterfinal_source.png

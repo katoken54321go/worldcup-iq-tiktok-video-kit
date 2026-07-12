@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 11.39,
+      "duration_seconds": 11.39,
+      "narration": "十人のイングランドが、アステカで死闘を制しました！メキシコ対イングランドは二対三。ベリンガム二発、ケインのPKが決勝点です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 11.39,
+      "end_seconds": 23.74,
+      "duration_seconds": 12.35,
+      "narration": "三十六分、サカのクロスにジュード・ベリンガム。ヘディングで先制すると、そのわずか二分後、もう一度ベリンガムがゴール前へ飛び込みます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 23.74,
+      "end_seconds": 33.33,
+      "duration_seconds": 9.59,
+      "narration": "四十二分にキニョネスが返して、五十四分にはクアンサー退場。流れは完全にメキシコへ傾きかけました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 33.33,
+      "end_seconds": 49.43,
+      "duration_seconds": 16.1,
+      "narration": "それでも六十分、ハリー・ケインがPKを沈めます。六十九分にヒメネスが返して一点差。最後はピックフォードと守備陣が体を張り、イングランドがノルウェーとの準々決勝へ進みます。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 11.44,
+      "duration_seconds": 11.44,
+      "narration": "十人英格兰在阿兹特克球场守住胜利！墨西哥二比三英格兰，贝林厄姆两球，凯恩点球成为制胜球。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 11.44,
+      "end_seconds": 23.62,
+      "duration_seconds": 12.18,
+      "narration": "第36分钟，萨卡传中，贝林厄姆头球破门。仅仅两分钟后，英格兰前场抢断，凯恩低传，贝林厄姆再进一球。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 23.62,
+      "end_seconds": 35.06,
+      "duration_seconds": 11.44,
+      "narration": "第42分钟，基尼奥内斯为墨西哥追回一球。第54分钟，夸安萨被红牌罚下，比赛气势完全改变。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 35.06,
+      "end_seconds": 49.22,
+      "duration_seconds": 14.16,
+      "narration": "第60分钟，凯恩点球命中。第69分钟，希门尼斯也用点球追回一球。最后阶段，皮克福德和防线顶住压力，英格兰进入八强对阵挪威。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.49,
+      "duration_seconds": 9.49,
+      "narration": "Ten-man England have survived at the Azteca! Mexico two, England three, with Jude Bellingham's brace and Harry Kane's penalty sending them through."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.49,
+      "end_seconds": 20.37,
+      "duration_seconds": 10.88,
+      "narration": "In the thirty sixth minute, Bukayo Saka crossed to the back post and Bellingham headed England in front. Two minutes later, Kane squared it and Bellingham struck again."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.37,
+      "end_seconds": 28.61,
+      "duration_seconds": 8.24,
+      "narration": "Mexico hit back through Julian Quinones, and when Jarell Quansah was sent off in the fifty fourth minute, the whole match tilted toward the hosts."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.61,
+      "end_seconds": 38.98,
+      "duration_seconds": 10.37,
+      "narration": "But Kane converted the penalty at sixty minutes. Raul Jimenez answered at sixty nine, then Pickford and the defence held on. England now face Norway."
+    }
+  ]
+}

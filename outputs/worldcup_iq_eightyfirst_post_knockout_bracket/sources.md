@@ -1,0 +1,3 @@
+- Japanese bracket image: C:/Users/Kentaro Kato/Downloads/HL34a4Da4AAt9bs.jpg
+- English source bracket image: C:/Users/Kentaro Kato/Downloads/HL32iaYXEAA9nPS.jpg
+- English/Chinese bracket rebuilt from the provided tournament image.

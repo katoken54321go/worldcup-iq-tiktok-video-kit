@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.2,
+      "duration_seconds": 8.2,
+      "narration": "スペイン、きっちり首位突破です！ ウルグアイを一対ゼロで下し、グループHをトップで抜けました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.2,
+      "end_seconds": 16.23,
+      "duration_seconds": 8.03,
+      "narration": "決勝点は四十二分。アレックス・バエナがチャンスを逃さず、スペインの選手層の厚さを見せつけます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.23,
+      "end_seconds": 25.22,
+      "duration_seconds": 8.99,
+      "narration": "勝利が必要なウルグアイも後半に前へ出ましたが、最後の崩しとフィニッシュが届きません。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.22,
+      "end_seconds": 32.97,
+      "duration_seconds": 7.75,
+      "narration": "この一敗でウルグアイは敗退。スペインは内容以上に、勝ち切る強さを持って次へ進みます。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.69,
+      "duration_seconds": 7.69,
+      "narration": "西班牙稳稳拿下小组第一！一比零击败乌拉圭，用一场硬仗完成收官。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.69,
+      "end_seconds": 15.33,
+      "duration_seconds": 7.64,
+      "narration": "第四十二分钟，阿莱克斯巴埃纳抓住机会完成破门，展现了西班牙阵容深度。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.33,
+      "end_seconds": 23.36,
+      "duration_seconds": 8.03,
+      "narration": "乌拉圭必须赢球才有希望，后半场不断压上，但最后的传球和射门始终差一点。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.36,
+      "end_seconds": 30.73,
+      "duration_seconds": 7.37,
+      "narration": "最终西班牙第一晋级，乌拉圭则在小组赛结束后告别本届世界杯。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.38,
+      "duration_seconds": 7.38,
+      "narration": "Spain finish top of Group H! A one-nil win over Uruguay sends Spain through as group winners."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.38,
+      "end_seconds": 14.21,
+      "duration_seconds": 6.83,
+      "narration": "The goal came in the forty second minute, with Alex Baena taking his chance and showing Spain's depth."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.21,
+      "end_seconds": 22.0,
+      "duration_seconds": 7.79,
+      "narration": "Uruguay needed a win and pushed hard after halftime, but the final pass and final shot never arrived."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.0,
+      "end_seconds": 28.26,
+      "duration_seconds": 6.26,
+      "narration": "Spain move on with control and efficiency. Uruguay's World Cup ends at the group stage."
+    }
+  ]
+}

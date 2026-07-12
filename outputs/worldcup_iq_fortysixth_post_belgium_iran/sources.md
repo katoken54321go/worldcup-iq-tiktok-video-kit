@@ -1,0 +1,4 @@
+- Guardian match report: https://www.theguardian.com/football/2026/jun/21/belgium-iran-world-cup-group-g-match-report
+- ESPN World Cup daily: https://www.espn.com/soccer/story/_/id/49132966/world-cup-daily-nasa-astronauts-kick-ball-space-spain-belgium-action
+- Times of India report: https://timesofindia.indiatimes.com/sports/football/fifa-world-cup/belgium-vs-iran-fifa-world-cup-match-result-iran-survive-belgian-pressure-to-secure-hard-fought-0-0-draw/articleshow/131898727.cms
+- Alireza Beiranvand image: https://commons.wikimedia.org/wiki/File:Alireza_Beiranvand_Iran_national_football_team.jpg

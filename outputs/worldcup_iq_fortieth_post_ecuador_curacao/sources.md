@@ -1,0 +1,4 @@
+- FIFA match report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/ecuador-curacao-match-report-highlights
+- Guardian match report: https://www.theguardian.com/football/2026/jun/21/curacao-ecuador-world-cup-group-e-match-report
+- Sky Sports report: https://www.skysports.com/football/ecuador-vs-curacao/549799
+- Eloy Room image: https://commons.wikimedia.org/wiki/File:Eloy_Room.png

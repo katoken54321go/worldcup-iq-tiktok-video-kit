@@ -1,0 +1,4 @@
+- Al Jazeera/AFP report: https://www.aljazeera.com/amp/sports/2026/6/20/morocco-beat-scotland-1-0-as-saibari-scores-fastest-world-cup-2026
+- Guardian match report: https://www.theguardian.com/football/2026/jun/20/scotland-morocco-world-cup-match-report
+- Guardian live report: https://www.theguardian.com/football/live/2026/jun/19/scotland-v-morocco-world-cup-2026-live
+- Ismael Saibari image: https://commons.wikimedia.org/wiki/File:Ismael_Saibari_Morocco_v_Norway_7_June_2026-162_(cropped).jpg

@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.18,
+      "duration_seconds": 9.18,
+      "narration": "ベルギー、ゼロ対二から大逆転です！セネガルを延長三対二で破り、ベストじゅうろくへ進みました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.18,
+      "end_seconds": 18.72,
+      "duration_seconds": 9.54,
+      "narration": "二十四分にディアラ、五十一分にサール。セネガルが二点を先行し、ベルギーは完全に追い込まれます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.72,
+      "end_seconds": 28.31,
+      "duration_seconds": 9.59,
+      "narration": "しかし八十六分にルカク、八十九分にティーレマンス。わずか三分でベルギーが試合を戻します。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.31,
+      "end_seconds": 38.92,
+      "duration_seconds": 10.61,
+      "narration": "そして延長百二十分プラス五分、ティーレマンスがPKを決める。ベルギーが劇的にラウンドオブじゅうろくへ進出です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.34,
+      "duration_seconds": 8.34,
+      "narration": "比利时从零比二落后完成大逆转。三比二击败塞内加尔，晋级世界杯十六强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.34,
+      "end_seconds": 16.18,
+      "duration_seconds": 7.84,
+      "narration": "第24分钟迪亚拉破门，第51分钟萨尔再进一球，塞内加尔一度两球领先。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.18,
+      "end_seconds": 26.18,
+      "duration_seconds": 10.0,
+      "narration": "但第86分钟卢卡库追回一球，第89分钟蒂勒曼斯头球扳平，比利时把比赛拖入加时。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.18,
+      "end_seconds": 36.64,
+      "duration_seconds": 10.46,
+      "narration": "加时最后阶段，第120加5分钟，蒂勒曼斯罚进点球。比利时完成惊险晋级。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.74,
+      "duration_seconds": 7.74,
+      "narration": "Belgium survive from two nil down! They beat Senegal three two after extra time, and reach the Round of 16."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.74,
+      "end_seconds": 15.43,
+      "duration_seconds": 7.69,
+      "narration": "Diarra scored in the twenty fourth, and Ismaila Sarr added another in the fifty first. Senegal were two goals up."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.43,
+      "end_seconds": 22.62,
+      "duration_seconds": 7.19,
+      "narration": "Then Belgium exploded late. Lukaku scored in the eighty sixth, and Tielemans headed in the equalizer in the eighty ninth."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.62,
+      "end_seconds": 29.22,
+      "duration_seconds": 6.6,
+      "narration": "At one hundred twenty plus five, Tielemans converted the penalty. Belgium complete the comeback and move on."
+    }
+  ]
+}

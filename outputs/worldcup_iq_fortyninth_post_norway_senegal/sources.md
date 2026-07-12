@@ -1,0 +1,4 @@
+- Al Jazeera report: https://www.aljazeera.com/sports/2026/6/23/haaland-scores-two-as-norway-beat-senegal-3-2-enter-world-cup-knockouts
+- ESPN report: https://www.espn.com/soccer/story/_/id/49146699/norway-senegal-live-world-cup-2026-latest-updates-commentary-score-result
+- Guardian live report: https://www.theguardian.com/football/live/2026/jun/22/norway-v-senegal-world-cup-2026-live
+- Erling Haaland image: https://commons.wikimedia.org/wiki/File:Erling_Haaland_Norway.jpg

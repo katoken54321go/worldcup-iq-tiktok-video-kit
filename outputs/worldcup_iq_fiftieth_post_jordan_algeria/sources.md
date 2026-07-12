@@ -1,0 +1,4 @@
+- Al Jazeera report: https://www.aljazeera.com/sports/2026/6/23/algeria-jordan-score-fifa-world-cup-2026
+- Guardian report: https://www.theguardian.com/football/2026/jun/23/algeria-jordan-world-cup-group-j-match-report
+- ESPN report: https://www.espn.com/soccer/report/_/gameId/760455
+- Amine Gouiri image: https://commons.wikimedia.org/wiki/File:Amine_Gouiri_(2017).jpg

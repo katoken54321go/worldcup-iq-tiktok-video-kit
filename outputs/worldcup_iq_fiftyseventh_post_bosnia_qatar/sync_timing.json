@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.53,
+      "duration_seconds": 8.53,
+      "narration": "ボスニア、三発で希望をつなぎました！カタールを三対一で下し、ノックアウトステージへ望みを残します。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.53,
+      "end_seconds": 19.08,
+      "duration_seconds": 10.55,
+      "narration": "二十九分、ケリム・アライベゴビッチが左足で先制。さらにオウンゴールも誘い、前半から大きな流れを作りました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.08,
+      "end_seconds": 26.82,
+      "duration_seconds": 7.74,
+      "narration": "カタールも四十二分にアル・ハイドスが一点を返し、試合を簡単には終わらせません。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.82,
+      "end_seconds": 37.14,
+      "duration_seconds": 10.32,
+      "narration": "それでも七十七分、エルミン・マフミッチが決めて三対一。ボスニアは最後まで戦い抜き、可能性を自分たちで残しました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.98,
+      "duration_seconds": 7.98,
+      "narration": "波黑用三粒进球保住希望！三比一击败卡塔尔，继续冲击淘汰赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.98,
+      "end_seconds": 16.68,
+      "duration_seconds": 8.7,
+      "narration": "第29分钟，阿莱贝戈维奇左脚破门。随后波黑又利用对手乌龙，把优势扩大。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.68,
+      "end_seconds": 23.96,
+      "duration_seconds": 7.28,
+      "narration": "卡塔尔在第42分钟由海多斯扳回一球，让比赛重新紧张起来。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.96,
+      "end_seconds": 31.57,
+      "duration_seconds": 7.61,
+      "narration": "但第77分钟，马赫米奇打进第三球。波黑赢下关键战，把希望留到了最后。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.19,
+      "duration_seconds": 7.19,
+      "narration": "Bosnia keep their World Cup hopes alive! A three one win over Qatar gives them a real chance of moving on."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.19,
+      "end_seconds": 15.58,
+      "duration_seconds": 8.39,
+      "narration": "Kerim Alajbegovic opened the scoring in the 29th minute, and Bosnia doubled the lead five minutes later through an own goal."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.58,
+      "end_seconds": 21.81,
+      "duration_seconds": 6.23,
+      "narration": "Qatar hit back through Al Haydos before halftime, making the second half tense."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.81,
+      "end_seconds": 29.23,
+      "duration_seconds": 7.42,
+      "narration": "But Ermin Mahmic finished it in the 77th minute. Qatar are out, and Bosnia still have something to fight for."
+    }
+  ]
+}

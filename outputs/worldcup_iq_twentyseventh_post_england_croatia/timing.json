@@ -1,0 +1,53 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.21
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.21,
+      "end_seconds": 20.32
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.32,
+      "end_seconds": 30.49
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.62
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.62,
+      "end_seconds": 20.3
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.3,
+      "end_seconds": 32.27
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.15
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.15,
+      "end_seconds": 16.02
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.02,
+      "end_seconds": 25.59
+    }
+  ]
+}

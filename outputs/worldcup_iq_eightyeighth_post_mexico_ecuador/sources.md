@@ -1,0 +1,3 @@
+- Guardian live report: https://www.theguardian.com/football/live/2026/jul/01/fifa-world-cup-2026-live-mexico-v-ecuador-updates-mex-vs-ecu-last-round-32-match-score-latest
+- Fox Sports box score: https://www.foxsports.com/soccer/fifa-world-cup-men-mexico-vs-ecuador-jun-30-2026-game-boxscore-607909
+- Julian Quinones image: https://commons.wikimedia.org/wiki/File:Julian_Quinones.jpg

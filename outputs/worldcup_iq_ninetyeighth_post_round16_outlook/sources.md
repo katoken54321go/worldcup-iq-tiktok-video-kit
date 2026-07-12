@@ -1,0 +1,2 @@
+- FIFA official schedule: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums
+- User-provided completed Round of 16 bracket image: work/match_assets/worldcup_iq_98_round16_outlook/round16_source.png

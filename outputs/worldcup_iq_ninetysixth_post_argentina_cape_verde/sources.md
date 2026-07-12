@@ -1,0 +1,4 @@
+- ESPN summary: https://www.espn.com/soccer/match/_/gameId/760500/cape-verde-argentina
+- Guardian report: https://www.theguardian.com/football/2026/jul/04/argentina-cape-verde-world-cup-2026-last-32-match-report
+- ABC/AP report: https://abcnews.com/Sports/wireStory/messi-argentina-beat-cape-verde-3-2-extra-134458035
+- Lionel Messi image: https://commons.wikimedia.org/wiki/File:Lionel-Messi-Argentina-2022-FIFA-World-Cup_(cropped).jpg

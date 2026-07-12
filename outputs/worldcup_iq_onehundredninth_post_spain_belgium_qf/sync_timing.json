@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 13.5,
+      "duration_seconds": 13.5,
+      "narration": "メリノ、八十八分の決勝弾！スペイン対ベルギーは二対一。先制点はファビアン・ルイス、最後を決めたのはメリノ。スペインがフランスとの準決勝へ進みます。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 13.5,
+      "end_seconds": 24.6,
+      "duration_seconds": 11.1,
+      "narration": "三十分、右サイドからつないだスペイン。ダニ・オルモのシュートをクルトワが止めますが、こぼれ球にファビアン・ルイスが詰めて先制します。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 24.6,
+      "end_seconds": 35.8,
+      "duration_seconds": 11.2,
+      "narration": "しかし四十一分、ベルギーも反撃。ティモシー・カスターニュのクロスに、シャルル・デ・ケテラーレがヘッドで合わせ、試合を振り出しに戻しました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 35.8,
+      "end_seconds": 47.7,
+      "duration_seconds": 11.9,
+      "narration": "そして八十八分、途中出場のメリノが再び登場。クバルシのミドルで生まれたこぼれ球を押し込み決勝点。スペイン、フランスとの準決勝へ向かいます。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 13.55,
+      "duration_seconds": 13.55,
+      "narration": "梅里诺第88分钟完成绝杀！西班牙二比一比利时，法比安 鲁伊斯先拔头筹，梅里诺最后决定胜局，西班牙将在半决赛对阵法国。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 13.55,
+      "end_seconds": 24.84,
+      "duration_seconds": 11.29,
+      "narration": "第30分钟，西班牙从右路组织进攻。奥尔莫的射门被库尔图瓦挡出，法比安 鲁伊斯跟上补射，打破僵局。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 24.84,
+      "end_seconds": 37.48,
+      "duration_seconds": 12.64,
+      "narration": "第41分钟，比利时迅速回应。蒂莫西 卡斯塔涅送出传中，夏尔 德凯特拉雷头球破门，把比分扳成一比一。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 37.48,
+      "end_seconds": 50.03,
+      "duration_seconds": 12.55,
+      "narration": "第88分钟，替补登场的梅里诺再次成为英雄。库巴西远射造成门前混乱，梅里诺补射得分，西班牙晋级半决赛。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.19,
+      "duration_seconds": 10.19,
+      "narration": "Merino wins it in the eighty eighth! Spain two, Belgium one. Fabian Ruiz scored first, then Mikel Merino sent Spain into a semi-final against France."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.19,
+      "end_seconds": 20.33,
+      "duration_seconds": 10.14,
+      "narration": "In the thirtieth minute, Spain worked down the right. Dani Olmo's shot was saved by Courtois, but Fabian Ruiz arrived first for the rebound."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.33,
+      "end_seconds": 28.91,
+      "duration_seconds": 8.58,
+      "narration": "Belgium answered in the forty first. Timothy Castagne crossed, Charles De Ketelaere headed in, and the quarter-final was level again."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.91,
+      "end_seconds": 38.63,
+      "duration_seconds": 9.72,
+      "narration": "Then came the eighty eighth minute. Substitute Merino pounced after Pau Cubarsi's long shot created a rebound. Spain are through, and France are next."
+    }
+  ]
+}

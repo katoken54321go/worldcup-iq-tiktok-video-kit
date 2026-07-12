@@ -1,0 +1,3 @@
+- Guardian live: https://www.theguardian.com/football/live/2026/jun/25/japan-v-sweden-world-cup-2026-live
+- FOX highlights: https://www.foxsports.com/watch/fmc-h6c9m9cc34tjeh8o
+- Daizen Maeda image: https://commons.wikimedia.org/wiki/File:Celtic-20240722-018_(cropped).jpg

@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 13.14,
+      "duration_seconds": 13.14,
+      "narration": "モロッコ、開催国カナダを三対ゼロで撃破です！アゼディン・ウナヒの二発、そしてスフィアン・ラヒミの一撃で、堂々のベストエイト進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 13.14,
+      "end_seconds": 25.68,
+      "duration_seconds": 12.54,
+      "narration": "均衡を破ったのは五十分。アクラフ・ハキミが右寄りのフリーキックを中へ折り返し、ウナヒがエリア外から冷静に流し込みました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 25.68,
+      "end_seconds": 38.63,
+      "duration_seconds": 12.95,
+      "narration": "八十二分には、ブラヒム・ディアスの展開からウナヒが二点目。さらに九十分プラス八分、ディアスのスルーパスをラヒミが仕留めて勝負ありです。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 38.63,
+      "end_seconds": 50.08,
+      "duration_seconds": 11.45,
+      "narration": "カナダの挑戦にも大きな拍手です。ただ、モロッコは試合巧者でした。二大会連続ベストエイト、これはアフリカ勢として初の偉業です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.84,
+      "duration_seconds": 10.84,
+      "narration": "摩洛哥三比零击败东道主加拿大！乌纳希梅开二度，拉希米补时破门，摩洛哥强势进入八强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.84,
+      "end_seconds": 19.37,
+      "duration_seconds": 8.53,
+      "narration": "第50分钟，哈基米把任意球巧妙回做，乌纳希在禁区外完成精准射门，打破僵局。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.37,
+      "end_seconds": 33.06,
+      "duration_seconds": 13.69,
+      "narration": "第82分钟，迪亚斯推动快速反击，乌纳希完成第二球。补时第98分钟，迪亚斯再送关键传球，拉希米锁定胜局。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 33.06,
+      "end_seconds": 44.92,
+      "duration_seconds": 11.86,
+      "narration": "加拿大的旅程值得掌声，但摩洛哥更成熟，更懂淘汰赛。连续两届进入八强，这是非洲球队的历史级成就。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.35,
+      "duration_seconds": 9.35,
+      "narration": "Morocco have silenced the hosts! Canada nil, Morocco three, with Azzedine Ounahi scoring twice and Soufiane Rahimi sealing the night."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.35,
+      "end_seconds": 17.93,
+      "duration_seconds": 8.58,
+      "narration": "In the fiftieth minute, Achraf Hakimi disguised the free-kick and pulled it back. Ounahi curled the finish from the edge of the box."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.93,
+      "end_seconds": 28.72,
+      "duration_seconds": 10.79,
+      "narration": "In the eighty second minute, Brahim Diaz powered the counter and Ounahi smashed in number two. Then at ninety plus eight, Rahimi finished Diaz's through ball."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.72,
+      "end_seconds": 37.89,
+      "duration_seconds": 9.17,
+      "narration": "Canada's run deserves respect, but Morocco were ruthless. Back to back World Cup quarter-finals, and a massive African football milestone."
+    }
+  ]
+}

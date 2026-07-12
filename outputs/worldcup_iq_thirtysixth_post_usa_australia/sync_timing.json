@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.28,
+      "duration_seconds": 10.28,
+      "narration": "アメリカ、二連勝で決勝トーナメント進出です！オーストラリアを二対ゼロ、開催国がグループDをつかみにいきました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.28,
+      "end_seconds": 19.63,
+      "duration_seconds": 9.35,
+      "narration": "十一分、フォラリン・バログンが左から一気に突破。折り返しが相手オウンゴールを誘い、アメリカが先制します。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.63,
+      "end_seconds": 29.22,
+      "duration_seconds": 9.59,
+      "narration": "四十三分にはセットプレーの流れからアレックス・フリーマン。頭で押し込み、ワールドカップ初ゴールです。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 29.22,
+      "end_seconds": 37.84,
+      "duration_seconds": 8.62,
+      "narration": "二試合で勝ち点六。プリシッチ不在でも勝ち切ったアメリカ。勢いと層の厚さを見せる大きな勝利です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.58,
+      "duration_seconds": 8.58,
+      "narration": "美国两连胜，提前拿到淘汰赛席位！二比零击败澳大利亚，东道主继续升温。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.58,
+      "end_seconds": 17.76,
+      "duration_seconds": 9.18,
+      "narration": "第十一分钟，巴洛贡从左路强行突破，横传造成澳大利亚后卫自摆乌龙。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.76,
+      "end_seconds": 27.25,
+      "duration_seconds": 9.49,
+      "narration": "第四十三分钟，定位球制造混乱，阿莱克斯・弗里曼抓住二点机会，近距离头球破门。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.25,
+      "end_seconds": 34.02,
+      "duration_seconds": 6.77,
+      "narration": "两场比赛拿到六分，即使普利西奇缺席，美国依然赢得很有说服力。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.68,
+      "duration_seconds": 6.68,
+      "narration": "The United States are through! A two nil win over Australia gives the cohosts six points from two games."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.68,
+      "end_seconds": 13.77,
+      "duration_seconds": 7.09,
+      "narration": "In the eleventh minute, Folarin Balogun attacked the left channel and forced the own goal that opened the match."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.77,
+      "end_seconds": 21.15,
+      "duration_seconds": 7.38,
+      "narration": "Then in the forty third, Alex Freeman reacted inside the six-yard box and headed in his first World Cup goal."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.15,
+      "end_seconds": 28.81,
+      "duration_seconds": 7.66,
+      "narration": "No Pulisic, no problem on this night. The USA showed depth, control, and a knockout-round statement."
+    }
+  ]
+}

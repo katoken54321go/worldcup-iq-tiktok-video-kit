@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.55,
+      "duration_seconds": 7.55,
+      "narration": "コロンビア、しぶとく勝ち切りました！DRコンゴを一対ゼロで下し、決勝トーナメント進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.55,
+      "end_seconds": 16.03,
+      "duration_seconds": 8.48,
+      "narration": "コロンビアは二十本のシュートで攻め続けます。ただし三度ゴールが取り消され、なかなかスコアが動きません。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.03,
+      "end_seconds": 27.01,
+      "duration_seconds": 10.98,
+      "narration": "それでも七十六分、ダニエル・ムニョスがついに決めます。右サイドからの圧力が、最後にコンゴ守備をこじ開けました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.01,
+      "end_seconds": 37.11,
+      "duration_seconds": 10.1,
+      "narration": "DRコンゴはリオネル・ムパシが好セーブ連発。それでもコロンビアの波を止め切れず、グループKは大きく動きました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.79,
+      "duration_seconds": 7.79,
+      "narration": "哥伦比亚终于赢下来了！一比零击败刚果民主共和国，进入淘汰赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.79,
+      "end_seconds": 15.53,
+      "duration_seconds": 7.74,
+      "narration": "哥伦比亚全场完成二十脚射门，持续制造压力，但多次进球被判无效。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.53,
+      "end_seconds": 25.12,
+      "duration_seconds": 9.59,
+      "narration": "第七十六分钟，丹尼尔 穆尼奥斯终于破门。右路压力在最后阶段转化成了制胜球。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.12,
+      "end_seconds": 33.93,
+      "duration_seconds": 8.81,
+      "narration": "刚果门将姆帕西多次完成关键扑救，但哥伦比亚的进攻浪潮最终还是打开了大门。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.79,
+      "duration_seconds": 7.79,
+      "narration": "Colombia are through! A one nil win over DR Congo, decided by Daniel Munoz in the 76th minute."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.79,
+      "end_seconds": 14.28,
+      "duration_seconds": 6.49,
+      "narration": "Colombia kept pushing with 20 shots, but three goals were wiped out and the match stayed tense."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.28,
+      "end_seconds": 20.32,
+      "duration_seconds": 6.04,
+      "narration": "Then Munoz found the gap from the right-side pressure, turning Colombia's dominance into the winning goal."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.32,
+      "end_seconds": 29.54,
+      "duration_seconds": 9.22,
+      "narration": "Lionel Mpasi made save after save for DR Congo, but the pressure finally broke through. Colombia move into the Round of 32."
+    }
+  ]
+}

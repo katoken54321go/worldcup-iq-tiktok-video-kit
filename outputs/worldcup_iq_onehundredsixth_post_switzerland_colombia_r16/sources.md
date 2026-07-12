@@ -1,0 +1,4 @@
+- Guardian match report: https://www.theguardian.com/football/2026/jul/08/switzerland-colombia-world-cup-2026-last-16-match-report
+- Guardian live report: https://www.theguardian.com/football/live/2026/jul/07/switzerland-v-colombia-world-cup-2026-last-16-live
+- The Times live report: https://www.thetimes.com/sport/football/world-cup/article/world-cup-2026-latest-news-live-score-team-updates-argentina-egypt-switzerland-colombia-98zgkbpxh
+- Gregor Kobel photo: https://commons.wikimedia.org/wiki/File:GregorKobel.jpg

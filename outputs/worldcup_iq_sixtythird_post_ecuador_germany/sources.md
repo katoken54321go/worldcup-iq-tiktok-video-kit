@@ -1,0 +1,2 @@
+- Guardian live: https://www.theguardian.com/football/live/2026/jun/25/germany-v-ecuador-world-cup-2026-live
+- ESPN report: https://www.espn.com/soccer/story/_/id/49178092/ecuador-vs-germany-live-world-cup-2026-updates-score-result-commentary

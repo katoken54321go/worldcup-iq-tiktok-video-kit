@@ -1,0 +1,113 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 7.5,
+      "duration_seconds": 7.5,
+      "narration": "サウジアラビアがウルグアイを追い詰めました！ 一対一、グループHはまたしてもドローです。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 7.5,
+      "end_seconds": 16.44,
+      "duration_seconds": 8.94,
+      "narration": "四十分、アブドゥレラー・アルアムリが先制。コーナー後のこぼれ球を逃さず、サウジが先に試合を動かしました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 16.44,
+      "end_seconds": 26.48,
+      "duration_seconds": 10.04,
+      "narration": "後半のウルグアイは、バルベルデを中央へ移して圧力を強めます。押し込みながらも、なかなか一点が遠い展開でした。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 26.48,
+      "end_seconds": 35.42,
+      "duration_seconds": 8.94,
+      "narration": "それでも八十分、GKが弾いた次のボールにマキシ・アラウホが反応。同点弾でウルグアイを救います。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 35.42,
+      "end_seconds": 45.52,
+      "duration_seconds": 10.1,
+      "narration": "サウジには大きな勝ち点一。ウルグアイには苦しい勝ち点一。スペインも含め、グループHは完全に混戦です！"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 7.09,
+      "duration_seconds": 7.09,
+      "narration": "沙特阿拉伯逼平乌拉圭！一比一，H组又出现一场平局。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 7.09,
+      "end_seconds": 14.83,
+      "duration_seconds": 7.74,
+      "narration": "第四十分钟，阿卜杜拉·阿姆里抓住角球后的第二落点，为沙特先拔头筹。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 14.83,
+      "end_seconds": 22.81,
+      "duration_seconds": 7.98,
+      "narration": "下半场乌拉圭把巴尔韦德移到中路，持续加强压迫，但一直缺少最后一击。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 22.81,
+      "end_seconds": 31.75,
+      "duration_seconds": 8.94,
+      "narration": "第八十分钟，门将扑出第一下后，马克西·阿劳霍迅速补射，把比分扳平。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 31.75,
+      "end_seconds": 39.17,
+      "duration_seconds": 7.42,
+      "narration": "沙特拿到重要一分，乌拉圭惊险保住一分。H组现在完全开放。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 6.64,
+      "duration_seconds": 6.64,
+      "narration": "Saudi Arabia have held Uruguay! A one-one draw in Miami keeps Group H completely unpredictable."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 6.64,
+      "end_seconds": 14.19,
+      "duration_seconds": 7.55,
+      "narration": "In the fortieth minute, Abdulelah Al-Amri reacted after a corner scramble and put Saudi Arabia in front."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 14.19,
+      "end_seconds": 21.33,
+      "duration_seconds": 7.14,
+      "narration": "Uruguay pushed harder after halftime, with Federico Valverde moving central and helping them control territory."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 21.33,
+      "end_seconds": 29.21,
+      "duration_seconds": 7.88,
+      "narration": "In the eightieth minute, the first header was saved, but Maxi Araujo reacted fastest to score the equalizer."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 29.21,
+      "end_seconds": 37.66,
+      "duration_seconds": 8.45,
+      "narration": "A huge point for Saudi Arabia, a rescued point for Uruguay. With Spain also drawing, Group H is already wide open."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+- Al Jazeera report: https://www.aljazeera.com/sports/2026/6/22/lionel-messi-scores-brace-as-argentina-beat-austria-2-0-at-world-cup-2026
+- Guardian report: https://www.theguardian.com/football/2026/jun/22/argentina-austria-world-cup-group-j-match-report
+- ESPN recap: https://www.espn.com/soccer/story/_/id/49096236/fifa-world-cup-live-updates-argentina-vs-austria-lionel-messi-chases-history
+- Lionel Messi image: https://commons.wikimedia.org/wiki/File:Lionel_Messi_20180626.jpg

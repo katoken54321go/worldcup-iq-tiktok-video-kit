@@ -1,0 +1,3 @@
+- ESPN report: https://www.espn.com/soccer/report/_/gameId/760462
+- Olympics live scores: https://www.olympics.com/en/news/fifa-world-cup-2026-every-match-result-wednesday-24-june-live-scores
+- FOX goal clip: https://www.foxsports.com/watch/fmc-xmb907kavu2piczn

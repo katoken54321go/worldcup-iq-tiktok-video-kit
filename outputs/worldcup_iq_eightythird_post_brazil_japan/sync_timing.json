@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.73,
+      "duration_seconds": 9.73,
+      "narration": "日本のワールドカップは、ここで終焉です。悔しい。本当に悔しい。でも、このチームを最後まで応援したい。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.73,
+      "end_seconds": 19.17,
+      "duration_seconds": 9.44,
+      "narration": "にじゅうきゅうふん、さの かいしゅうが先制ゴール。日本はブラジルを相手に、確かに夢を見せてくれました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.17,
+      "end_seconds": 30.05,
+      "duration_seconds": 10.88,
+      "narration": "後半、ごじゅうごふんにカゼミーロが同点。そして後半アディショナルタイム、きゅうじゅうろっぷん、マルティネッリの一撃で逆転を許します。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 30.05,
+      "end_seconds": 42.91,
+      "duration_seconds": 12.86,
+      "narration": "結果は二対一。日本の大会は終わりました。それでも、ここまで戦った選手たちへ、心からありがとう。そしてまた、応援を続けましょう。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.8,
+      "duration_seconds": 8.8,
+      "narration": "日本的世界杯，到这里结束了。很遗憾，也很痛，但这支球队依然值得我们继续支持。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.8,
+      "end_seconds": 18.99,
+      "duration_seconds": 10.19,
+      "narration": "第29分钟，佐野海舟完成抢断后推进破门。面对巴西，日本确实让所有人看到了希望。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.99,
+      "end_seconds": 30.38,
+      "duration_seconds": 11.39,
+      "narration": "下半场第55分钟，卡塞米罗头球扳平。补时第96分钟，马丁内利完成致命一击，巴西反超比分。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 30.38,
+      "end_seconds": 43.1,
+      "duration_seconds": 12.72,
+      "narration": "最终比分，巴西二比一日本。日本结束本届世界杯，但这些球员的战斗值得尊重。谢谢日本队，我们会继续支持。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.23,
+      "duration_seconds": 9.23,
+      "narration": "Japan's World Cup ends here. It hurts, it really hurts, but this team still deserves our support."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.23,
+      "end_seconds": 18.67,
+      "duration_seconds": 9.44,
+      "narration": "In the twenty ninth minute, Kaishu Sano stole the ball, drove forward, and scored. For a moment, Japan made Brazil believe in danger."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.67,
+      "end_seconds": 28.62,
+      "duration_seconds": 9.95,
+      "narration": "Then Brazil raised the pressure. Casemiro equalized in the fifty fifth minute, and Gabriel Martinelli struck the winner in stoppage time."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.62,
+      "end_seconds": 38.94,
+      "duration_seconds": 10.32,
+      "narration": "Brazil win two one. Japan are out, but the courage, the discipline, and the fight were real. Thank you, Japan. The support continues."
+    }
+  ]
+}

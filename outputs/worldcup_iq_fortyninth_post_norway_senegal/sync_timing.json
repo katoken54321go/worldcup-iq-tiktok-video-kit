@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.75,
+      "duration_seconds": 8.75,
+      "narration": "ハーランド、また二発です！ノルウェーがセネガルを三対二で振り切り、決勝トーナメント進出を決めました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.75,
+      "end_seconds": 18.39,
+      "duration_seconds": 9.64,
+      "narration": "ノルウェーはウーデゴールからハーランドへの縦の線が強烈。少ないタッチでゴール前へ入り、怪物がまた決め切ります。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.39,
+      "end_seconds": 26.92,
+      "duration_seconds": 8.53,
+      "narration": "セネガルも終わりません。イスマイラ・サールが二点を返し、最後までノルウェーにプレッシャーをかけました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.92,
+      "end_seconds": 37.58,
+      "duration_seconds": 10.66,
+      "narration": "それでも勝ち切ったのはノルウェー。二連勝で勝ち点六、ハーランドは今大会四得点。完全に主役候補です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.4,
+      "duration_seconds": 6.4,
+      "narration": "哈兰德又进两个！挪威三比二击败塞内加尔，提前进入淘汰赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.4,
+      "end_seconds": 16.08,
+      "duration_seconds": 9.68,
+      "narration": "挪威最强的武器，还是厄德高到哈兰德的纵向线路。只需要一两脚传球，就能打到禁区。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.08,
+      "end_seconds": 24.61,
+      "duration_seconds": 8.53,
+      "narration": "塞内加尔没有放弃。伊斯梅拉 萨尔打进两球，把悬念一直保留到最后阶段。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.61,
+      "end_seconds": 34.47,
+      "duration_seconds": 9.86,
+      "narration": "但挪威最终守住胜利。两连胜，六个积分，哈兰德已经打进四球，金靴竞争彻底升温。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.54,
+      "duration_seconds": 6.54,
+      "narration": "Haaland scores twice again! Norway beat Senegal three two, and they are into the Round of 32."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.54,
+      "end_seconds": 13.54,
+      "duration_seconds": 7.0,
+      "narration": "The key route was clear. Odegaard into Haaland, quick vertical football, and one of the most ruthless finishers in the world."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.54,
+      "end_seconds": 20.37,
+      "duration_seconds": 6.83,
+      "narration": "Senegal pushed all the way back through two goals from Ismaila Sarr, keeping the match alive until the final moments."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.37,
+      "end_seconds": 27.14,
+      "duration_seconds": 6.77,
+      "narration": "But Norway held on. Two wins, six points, and Haaland already has four goals in the tournament."
+    }
+  ]
+}

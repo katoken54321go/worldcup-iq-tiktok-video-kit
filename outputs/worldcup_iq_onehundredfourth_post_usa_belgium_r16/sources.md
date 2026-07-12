@@ -1,0 +1,4 @@
+- FIFA match report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/usa-belgium-match-report-highlights
+- US Soccer match recap: https://www.ussoccer.com/stories/2026/07/usmnt/match-recap-highlights-vs-belgium-world-cup-round-of-16
+- AP report: https://www.nhregister.com/sports/article/belgium-gets-justice-for-balogun-playing-22335247.php
+- Charles De Ketelaere photo: https://commons.wikimedia.org/wiki/File:Charles_De_Ketelaere_USMNT_v_Belgium_Mar_28_2026-76_(cropped).jpg

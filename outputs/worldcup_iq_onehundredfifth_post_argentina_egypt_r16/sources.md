@@ -1,0 +1,4 @@
+- Guardian live report: https://www.theguardian.com/football/live/2026/jul/07/argentina-v-egypt-world-cup-2026-last-16-live
+- Guardian match report: https://www.theguardian.com/football/2026/jul/07/argentina-egypt-world-cup-2026-last-16-match-report
+- ESPN match report: https://www.espn.com/soccer/report/_/gameId/760509
+- Enzo Fernandez photo: https://commons.wikimedia.org/wiki/File:Enzo_Fern%C3%A1ndez_WC2022.jpg

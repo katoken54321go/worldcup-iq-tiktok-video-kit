@@ -1,0 +1,83 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.65
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.65,
+      "end_seconds": 21.16
+    },
+    {
+      "scene": 3,
+      "start_seconds": 21.16,
+      "end_seconds": 30.82
+    },
+    {
+      "scene": 4,
+      "start_seconds": 30.82,
+      "end_seconds": 40.7
+    },
+    {
+      "scene": 5,
+      "start_seconds": 40.7,
+      "end_seconds": 46.91
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.96
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.96,
+      "end_seconds": 21.93
+    },
+    {
+      "scene": 3,
+      "start_seconds": 21.93,
+      "end_seconds": 31.55
+    },
+    {
+      "scene": 4,
+      "start_seconds": 31.55,
+      "end_seconds": 39.46
+    },
+    {
+      "scene": 5,
+      "start_seconds": 39.46,
+      "end_seconds": 45.79
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.4
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.4,
+      "end_seconds": 17.92
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.92,
+      "end_seconds": 23.65
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.65,
+      "end_seconds": 31.06
+    },
+    {
+      "scene": 5,
+      "start_seconds": 31.06,
+      "end_seconds": 36.57
+    }
+  ]
+}

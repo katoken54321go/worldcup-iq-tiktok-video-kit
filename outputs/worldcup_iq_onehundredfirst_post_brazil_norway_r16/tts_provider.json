@@ -1,0 +1,9 @@
+{
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "languages": [
+    "ja",
+    "zh",
+    "en"
+  ]
+}

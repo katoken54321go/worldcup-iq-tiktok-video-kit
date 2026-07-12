@@ -1,0 +1,22 @@
+{
+  "date_jst": "2026-06-24",
+  "expected_fixtures": [
+    "COLOMBIA v CONGO DR",
+    "ENGLAND v GHANA",
+    "PANAMA v CROATIA",
+    "PORTUGAL v UZBEKISTAN"
+  ],
+  "actual_fixtures": [
+    "PORTUGAL v UZBEKISTAN",
+    "COLOMBIA v CONGO DR",
+    "ENGLAND v GHANA",
+    "PANAMA v CROATIA"
+  ],
+  "rule": "generation aborts if actual_fixtures do not exactly match expected_fixtures",
+  "primary_sources": [
+    "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/portugal-uzbekistan-match-report-highlights",
+    "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/colombia-congo-dr-match-report-highlights",
+    "https://www.aljazeera.com/sports/liveblog/2026/6/23/england-vs-ghana-live-world-cup-2026",
+    "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/panama-croatia-match-report-highlights"
+  ]
+}

@@ -1,0 +1,4 @@
+- FIFA official schedule and results: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums
+- Associated Press report: https://apnews.com/article/d47ccb4ac5b3af67eca1f82228155174
+- AFC match report: https://www.the-afc.com/en/national/fifa_world_cup.html/news/q-final-argentina-3-1-switzerland-aet
+- Julian Alvarez photo: https://commons.wikimedia.org/wiki/File:Argentina_national_football_team_-_2_-_2022_(Juli%C3%A1n_%C3%81lvarez).jpg

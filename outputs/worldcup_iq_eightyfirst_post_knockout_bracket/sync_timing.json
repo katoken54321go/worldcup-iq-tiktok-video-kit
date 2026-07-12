@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.18,
+      "duration_seconds": 9.18,
+      "narration": "ついに決勝トーナメントの組み合わせが決まりました！ ここからは一試合で世界が変わる、完全なる一発勝負です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.18,
+      "end_seconds": 19.22,
+      "duration_seconds": 10.04,
+      "narration": "日本の初戦は、六月三十日、火曜日の午前二時。相手はブラジル。いきなり大会最大級の壁が立ちはだかります。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.22,
+      "end_seconds": 32.46,
+      "duration_seconds": 13.24,
+      "narration": "左の山にはドイツ、フランス、スペイン、ポルトガル。右の山にはアルゼンチン、イングランド、ベルギー、そして日本。どこを見ても激戦です。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 32.46,
+      "end_seconds": 45.01,
+      "duration_seconds": 12.55,
+      "narration": "決勝は七月二十日、月曜日の朝四時。日本がこの山を駆け上がるのか、世界王者はどこになるのか。ここからが本当のワールドカップです。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.15,
+      "duration_seconds": 8.15,
+      "narration": "世界杯淘汰赛对阵正式出炉！从这一刻开始，每一场都是不能重来的生死战。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.15,
+      "end_seconds": 19.18,
+      "duration_seconds": 11.03,
+      "narration": "日本队第一轮就要面对巴西。比赛时间是日本时间六月三十日凌晨二点，这绝对是最有话题性的对决之一。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.18,
+      "end_seconds": 28.12,
+      "duration_seconds": 8.94,
+      "narration": "左半区有德国、法国、西班牙、葡萄牙。右半区有阿根廷、英格兰、比利时，还有日本。强队密度非常高。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.12,
+      "end_seconds": 40.17,
+      "duration_seconds": 12.05,
+      "narration": "决赛将在日本时间七月二十日凌晨四点打响。日本能不能跨过巴西，冠军会从哪条路线诞生，淘汰赛正式开始。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.18,
+      "duration_seconds": 6.18,
+      "narration": "The World Cup knockout bracket is set! From here, every match is a one-game season."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.18,
+      "end_seconds": 15.36,
+      "duration_seconds": 9.18,
+      "narration": "Japan open against Brazil on June thirtieth at two A M Japan time. That is one of the biggest Round of thirty two matchups on the board."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.36,
+      "end_seconds": 25.69,
+      "duration_seconds": 10.33,
+      "narration": "The left side is stacked with Germany, France, Spain and Portugal. The right side has Argentina, England, Belgium, and Japan chasing a historic run."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.69,
+      "end_seconds": 36.11,
+      "duration_seconds": 10.42,
+      "narration": "The final is scheduled for July twentieth at four A M Japan time. Can Japan climb this route, and who survives the road to the trophy? The real World Cup starts now."
+    }
+  ]
+}

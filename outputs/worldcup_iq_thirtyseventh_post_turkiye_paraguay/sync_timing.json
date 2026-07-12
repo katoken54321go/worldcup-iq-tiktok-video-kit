@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.55,
+      "duration_seconds": 10.55,
+      "narration": "開始六十五秒の一撃が、トルコの夢を砕きました！パラグアイが一対ゼロで勝利し、トルコは大会敗退です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.55,
+      "end_seconds": 20.23,
+      "duration_seconds": 9.68,
+      "narration": "マティアス・ガラルサが二十五メートル付近から低く鋭いミドル。これがこの試合唯一のゴールになります。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.23,
+      "end_seconds": 31.02,
+      "duration_seconds": 10.79,
+      "narration": "その後、ミゲル・アルミロンの退場でパラグアイは十人に。それでも中央を固め、トルコの猛攻を受け止め続けました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 31.02,
+      "end_seconds": 42.13,
+      "duration_seconds": 11.11,
+      "narration": "トルコは三十二本のシュートを放ちながら無得点。内容だけでは勝てない。それを突きつける、あまりにも重い一戦でした。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.35,
+      "duration_seconds": 9.35,
+      "narration": "开场六十五秒的一脚远射，直接击碎了土耳其的世界杯希望！巴拉圭一比零取胜。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.35,
+      "end_seconds": 17.88,
+      "duration_seconds": 8.53,
+      "narration": "马蒂亚斯・加拉尔萨在二十五米外起脚，低平球直钻球门，这也是全场唯一进球。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.88,
+      "end_seconds": 26.22,
+      "duration_seconds": 8.34,
+      "narration": "之后米格尔・阿尔米隆被罚下，巴拉圭少打一人，但他们收缩中路，用防守硬撑到最后。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.22,
+      "end_seconds": 35.58,
+      "duration_seconds": 9.36,
+      "narration": "土耳其全场三十二脚射门，却没有进球。控球和压制不等于胜利，这场比赛太残酷了。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.95,
+      "duration_seconds": 6.95,
+      "narration": "Sixty five seconds changed everything! Paraguay beat Turkiye one nil, and Turkiye are out of the World Cup."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.95,
+      "end_seconds": 13.78,
+      "duration_seconds": 6.83,
+      "narration": "Matias Galarza struck from distance with a low rocket. One early moment, one massive goal."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.78,
+      "end_seconds": 21.28,
+      "duration_seconds": 7.5,
+      "narration": "Miguel Almiron was sent off before halftime, but ten-man Paraguay defended the box with absolute commitment."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.28,
+      "end_seconds": 29.25,
+      "duration_seconds": 7.97,
+      "narration": "Turkiye finished with thirty two shots and no goal. Pressure, possession, and pain, but not the finish they needed."
+    }
+  ]
+}

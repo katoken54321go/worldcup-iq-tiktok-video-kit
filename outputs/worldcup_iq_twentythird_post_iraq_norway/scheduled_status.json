@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "platform": "TikTok Studio",
+  "timezone": "Asia/Tokyo",
+  "default_schedule_time": "19:00",
+  "music": {
+    "source": "favorites",
+    "title": "DAI DAI FIFA WORLD CUP 2026",
+    "volume_db": -15
+  },
+  "browser_preflight": [
+    "Close duplicate TikTok Studio tabs before starting.",
+    "Use one fresh TikTok Studio upload tab per video.",
+    "Confirm the editor Save button is visible before adding music.",
+    "After every scheduled post, verify it appears in TikTok Studio Content."
+  ],
+  "posts": [
+    {
+      "id": "japanese",
+      "language": "Japanese",
+      "video": "worldcup_iq_23_japanese_openai_tts_synced.mp4",
+      "caption": "worldcup_iq_23_japanese_upload_text.txt",
+      "thumbnail": "worldcup_iq_23_japanese_thumbnail.jpg",
+      "duration_seconds": null,
+      "scheduled_for": "2026-06-17 19:00",
+      "status": {
+        "generated": true,
+        "uploaded": true,
+        "music_set": true,
+        "volume_set": true,
+        "scheduled": true,
+        "verified": true
+      },
+      "notes": "Scheduled in TikTok Studio for June 17, 2026 19:00 JST."
+    },
+    {
+      "id": "chinese",
+      "language": "Chinese",
+      "video": "worldcup_iq_23_chinese_openai_tts_synced.mp4",
+      "caption": "worldcup_iq_23_chinese_upload_text.txt",
+      "thumbnail": "worldcup_iq_23_chinese_thumbnail.jpg",
+      "duration_seconds": null,
+      "scheduled_for": "2026-06-17 19:00",
+      "status": {
+        "generated": true,
+        "uploaded": true,
+        "music_set": true,
+        "volume_set": true,
+        "scheduled": true,
+        "verified": true
+      },
+      "notes": "Scheduled in TikTok Studio for June 17, 2026 19:00 JST."
+    },
+    {
+      "id": "english",
+      "language": "English",
+      "video": "worldcup_iq_23_english_openai_tts_synced.mp4",
+      "caption": "worldcup_iq_23_english_upload_text.txt",
+      "thumbnail": "worldcup_iq_23_english_thumbnail.jpg",
+      "duration_seconds": null,
+      "scheduled_for": "2026-06-17 19:00",
+      "status": {
+        "generated": true,
+        "uploaded": true,
+        "music_set": true,
+        "volume_set": true,
+        "scheduled": true,
+        "verified": true
+      },
+      "notes": "Scheduled in TikTok Studio for June 17, 2026 19:00 JST."
+    }
+  ],
+  "overall_status": "scheduled_in_tiktok_studio",
+  "output_dir": "worldcup_iq_twentythird_post_iraq_norway"
+}

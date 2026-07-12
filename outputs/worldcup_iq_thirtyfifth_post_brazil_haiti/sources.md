@@ -1,0 +1,4 @@
+- ESPN/PA report: https://www.espn.com/soccer/report/_/gameId/760444
+- Guardian match report: https://www.theguardian.com/football/2026/jun/20/brazil-haiti-world-cup-match-report
+- AP report: https://apnews.com/article/world-cup-brazil-haiti-score-273a340acf4031717f1a0332b369f55b
+- Matheus Cunha image: https://commons.wikimedia.org/wiki/File:Brasil_vs_Egito.jpg

@@ -1,0 +1,3 @@
+- FIFA match centre: https://www.fifa.com/en/match-centre/match/17/285023/289273/400021491
+- VSiN preview: https://vsin.com/soccer/senegal-vs-norway-prediction-2026-fifa-world-cup-preview-and-pick/
+- Sports Illustrated preview: https://www.si.com/soccer/norway-vs-senegal-world-cup-preview-predictions-lineups-6-22-26

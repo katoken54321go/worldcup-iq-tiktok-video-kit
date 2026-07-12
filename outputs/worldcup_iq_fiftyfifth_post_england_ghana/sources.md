@@ -1,0 +1,4 @@
+- Al Jazeera live report: https://www.aljazeera.com/sports/liveblog/2026/6/23/england-vs-ghana-live-world-cup-2026
+- The Analyst stats: https://theanalyst.com/articles/england-vs-ghana-stats-world-cup-2026
+- ESPN analysis: https://www.espn.com/soccer/story/_/id/49157561/england-ghana-2026-fifa-world-cup-harry-kane
+- Marc Guehi image: https://commons.wikimedia.org/wiki/File:Marc_Guehi_December_2018.jpg

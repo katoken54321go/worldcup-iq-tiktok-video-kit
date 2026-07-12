@@ -1,0 +1,2 @@
+- Sky Sports report: https://www.skysports.com/football/news/12098/13556680/world-cup-2026-senegal-5-0-iraq-ismaila-sarr-iliman-ndiaye-score-as-lions-of-teranga-move-closer-to-knockout-stages
+- The Times live: https://www.thetimes.com/sport/football/world-cup/article/world-cup-2026-latest-news-live-scores-team-updates-day-16-g9krfpfhc

@@ -1,0 +1,4 @@
+- FIFA match report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/mexico-england-match-report-highlights
+- Guardian live report: https://www.theguardian.com/football/live/2026/jul/05/mexico-v-england-world-cup-2026-last-16-live
+- Guardian match report: https://www.theguardian.com/football/2026/jul/06/england-mexico-match-report-jude-bellingham-harry-kane-world-cup
+- Jude Bellingham photo: local archive from Wikimedia Commons source

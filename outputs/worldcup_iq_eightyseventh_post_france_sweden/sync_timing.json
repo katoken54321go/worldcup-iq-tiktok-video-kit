@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.1,
+      "duration_seconds": 8.1,
+      "narration": "エムバペ、二発で粉砕です！フランスがスウェーデンを三対ゼロで退け、ベストじゅうろくへ進みました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.1,
+      "end_seconds": 16.44,
+      "duration_seconds": 8.34,
+      "narration": "前半よんじゅうごふん、エムバペが先制。終了間際の一撃で、フランスが試合の流れをつかみます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.44,
+      "end_seconds": 25.67,
+      "duration_seconds": 9.23,
+      "narration": "後半はちふん、バルコラが追加点。さらに後半にじゅうきゅうふん、エムバペがもう一度決めて、勝負を終わらせました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.67,
+      "end_seconds": 38.39,
+      "duration_seconds": 12.72,
+      "narration": "三対ゼロ、完封勝利。得点時間はエムバペが四十五分と七十四分、バルコラが五十三分。フランスがラウンドオブじゅうろくへ進出です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.95,
+      "duration_seconds": 6.95,
+      "narration": "姆巴佩梅开二度，法国三比零击败瑞典，强势晋级世界杯十六强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.95,
+      "end_seconds": 16.78,
+      "duration_seconds": 9.83,
+      "narration": "上半场第45分钟，姆巴佩打进第一球。这个半场结束前的进球，让法国掌握了比赛节奏。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.78,
+      "end_seconds": 27.66,
+      "duration_seconds": 10.88,
+      "narration": "下半场第8分钟，也就是第53分钟，巴尔科拉打进第二球。第74分钟，姆巴佩再次破门完成双响。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.66,
+      "end_seconds": 39.92,
+      "duration_seconds": 12.26,
+      "narration": "三比零，零封晋级。法国的进球时间是姆巴佩第45分钟和第74分钟，巴尔科拉第53分钟，法国进入十六强。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.9,
+      "duration_seconds": 6.9,
+      "narration": "Mbappe hits two! France beat Sweden three nil, and move into the Round of 16 with a statement win."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.9,
+      "end_seconds": 14.04,
+      "duration_seconds": 7.14,
+      "narration": "In the forty fifth minute, Kylian Mbappe scored the opener, right before halftime, and France took control."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.04,
+      "end_seconds": 22.52,
+      "duration_seconds": 8.48,
+      "narration": "In the fifty third minute, Bradley Barcola added the second. Then in the seventy fourth, Mbappe scored again to finish it."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.52,
+      "end_seconds": 31.23,
+      "duration_seconds": 8.71,
+      "narration": "Three nil, clean sheet, total control. The goals were Mbappe in the forty fifth and seventy fourth, and Barcola in the fifty third."
+    }
+  ]
+}

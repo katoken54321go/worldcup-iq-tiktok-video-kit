@@ -1,0 +1,4 @@
+- FIFA report: https://www.fifa.com/en/articles/france-iraq-match-report-highlights
+- AP report: https://www.news4jax.com/sports/2026/06/23/kylian-mbappe-scores-2-goals-to-lead-france-to-3-0-win-over-iraq-and-into-world-cup-knockout-stage/
+- AS live summary: https://en.as.com/soccer/france-vs-iraq-live-online-updates-goals-score-and-highlights-2026-world-cup-group-i-f202606-d/
+- Kylian Mbappe image: https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_2019.jpg

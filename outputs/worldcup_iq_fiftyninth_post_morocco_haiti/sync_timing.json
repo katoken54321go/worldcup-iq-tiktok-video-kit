@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.94,
+      "duration_seconds": 8.94,
+      "narration": "モロッコ、二度追いついて最後は突き放しました！ハイチを四対二で下し、決勝トーナメント進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.94,
+      "end_seconds": 17.83,
+      "duration_seconds": 8.89,
+      "narration": "ハイチはボノのオウンゴール、そしてウィルソン・イシドールの強烈な一撃で、二度リードを奪ります。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.83,
+      "end_seconds": 27.13,
+      "duration_seconds": 9.3,
+      "narration": "それでもモロッコは崩れません。アクラフ・ハキミが反撃を作り、イスマエル・サイバリは三試合連続ゴールです。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.13,
+      "end_seconds": 37.74,
+      "duration_seconds": 10.61,
+      "narration": "終盤はラヒミとヤシンの交代組が決めて四対二。ハイチも誇りを見せましたが、モロッコがしっかり32強へ進みました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.0,
+      "duration_seconds": 7.0,
+      "narration": "摩洛哥两次落后，但最后完成逆转！四比二击败海地，进入淘汰赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.0,
+      "end_seconds": 16.73,
+      "duration_seconds": 9.73,
+      "narration": "海地先靠乌龙球领先，之后伊西多尔打进精彩远射，两次把摩洛哥逼到身后。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.73,
+      "end_seconds": 24.61,
+      "duration_seconds": 7.88,
+      "narration": "但摩洛哥没有慌。哈基米打进关键球，赛巴里也连续第三场世界杯破门。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.61,
+      "end_seconds": 34.81,
+      "duration_seconds": 10.2,
+      "narration": "比赛最后阶段，拉希米和亚辛替补登场后进球。摩洛哥晋级，海地也留下了值得尊重的比赛。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.54,
+      "duration_seconds": 6.54,
+      "narration": "Morocco came back twice and then pulled away! A four two win over Haiti sends them into the knockouts."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.54,
+      "end_seconds": 13.87,
+      "duration_seconds": 7.33,
+      "narration": "Haiti led through an own goal and then a brilliant Wilson Isidor strike, showing real pride in their final match."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.87,
+      "end_seconds": 20.82,
+      "duration_seconds": 6.95,
+      "narration": "But Morocco answered through Achraf Hakimi, and Ismael Saibari scored for the third group game in a row."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.82,
+      "end_seconds": 29.12,
+      "duration_seconds": 8.3,
+      "narration": "Late goals from Soufiane Rahimi and Gessime Yassine sealed it. Morocco advance, while Haiti leave with a story of fight."
+    }
+  ]
+}

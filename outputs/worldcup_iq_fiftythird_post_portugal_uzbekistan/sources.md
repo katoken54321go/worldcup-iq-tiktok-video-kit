@@ -1,0 +1,4 @@
+- FIFA match report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/portugal-uzbekistan-match-report-highlights
+- Al Jazeera report: https://www.aljazeera.com/sports/2026/6/23/ronaldo-scores-twice-as-portugal-thrash-uzbekistan-5-0-at-world-cup-2026
+- ESPN report: https://www.espn.com/soccer/report/_/gameId/760461
+- Cristiano Ronaldo image: https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Portugal_2018.jpg

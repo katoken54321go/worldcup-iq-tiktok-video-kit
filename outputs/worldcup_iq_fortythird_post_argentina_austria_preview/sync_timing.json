@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.7,
+      "duration_seconds": 8.7,
+      "narration": "今日の主役候補は、またしてもメッシです！初戦ハットトリックの王者アルゼンチンが、オーストリアと激突します。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.7,
+      "end_seconds": 18.38,
+      "duration_seconds": 9.68,
+      "narration": "注目は、メッシがワールドカップ歴代最多得点へさらに近づけるか。初戦の決定力は、まさに別次元でした。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.38,
+      "end_seconds": 28.66,
+      "duration_seconds": 10.28,
+      "narration": "ただしオーストリアは前から来ます。ラルフ・ラングニックのチームらしく、中央で奪って一気に縦へ出る圧力が武器です。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.66,
+      "end_seconds": 39.03,
+      "duration_seconds": 10.37,
+      "narration": "アルゼンチンが落ち着いて外せるのか、それともオーストリアが王者を飲み込むのか。グループJの首位争い、ここは熱いです。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.48,
+      "duration_seconds": 8.48,
+      "narration": "今天的焦点，依然可能是梅西。首战完成帽子戏法的阿根廷，将面对奥地利。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.48,
+      "end_seconds": 18.67,
+      "duration_seconds": 10.19,
+      "narration": "最大的看点，是梅西能不能继续接近世界杯历史进球纪录。第一场比赛，他的终结能力已经震动全场。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.67,
+      "end_seconds": 26.87,
+      "duration_seconds": 8.2,
+      "narration": "但奥地利不会退得太深。他们会用高位逼抢压迫中路，抢到球后立刻向前打。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.87,
+      "end_seconds": 35.13,
+      "duration_seconds": 8.26,
+      "narration": "阿根廷能否冷静破压，还是奥地利把冠军拖入混战。J组头名之争，这场值得关注。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.79,
+      "duration_seconds": 7.79,
+      "narration": "Messi is back under the spotlight! After an opening hat-trick, Argentina now face Austria in a major Group J test."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.79,
+      "end_seconds": 15.82,
+      "duration_seconds": 8.03,
+      "narration": "The record chase is the headline. Messi is moving closer to World Cup scoring history, and the first match showed the finishing is still elite."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.82,
+      "end_seconds": 23.37,
+      "duration_seconds": 7.55,
+      "narration": "But Austria are built to press. They want central turnovers, fast vertical attacks, and a match that feels uncomfortable."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.37,
+      "end_seconds": 31.82,
+      "duration_seconds": 8.45,
+      "narration": "Can Argentina play through it, or can Austria drag the champions into chaos? Group J control is on the line."
+    }
+  ]
+}

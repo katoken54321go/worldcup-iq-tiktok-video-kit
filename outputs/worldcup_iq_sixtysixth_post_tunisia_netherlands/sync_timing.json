@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.04,
+      "duration_seconds": 9.04,
+      "narration": "オランダがグループFを制圧です！ チュニジアを三対一で下し、七ポイントで首位通過を決めました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.04,
+      "end_seconds": 19.18,
+      "duration_seconds": 10.14,
+      "narration": "開始三分に相手オウンゴールで先制。さらに七分、ブライアン・ブロビーが押し込み、序盤で試合を大きく傾けます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.18,
+      "end_seconds": 29.27,
+      "duration_seconds": 10.09,
+      "narration": "チュニジアも後半にマストゥーリが一矢報いますが、オランダは揺らぎません。ファンヘッケが再び突き放しました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 29.27,
+      "end_seconds": 37.72,
+      "duration_seconds": 8.45,
+      "narration": "大量得点を重ねたグループステージ。次はモロッコとの一発勝負、攻撃力の真価が問われます。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.19,
+      "duration_seconds": 7.19,
+      "narration": "荷兰队锁定小组第一！三比一击败突尼斯，以七分结束小组赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.19,
+      "end_seconds": 17.83,
+      "duration_seconds": 10.64,
+      "narration": "开场第三分钟，荷兰利用右路传中制造乌龙。第七分钟，布莱恩布罗贝门前补射，迅速扩大领先。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.83,
+      "end_seconds": 25.43,
+      "duration_seconds": 7.6,
+      "narration": "突尼斯下半场追回一球，但荷兰没有慌乱。范赫克再次把分差拉开。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.43,
+      "end_seconds": 33.04,
+      "duration_seconds": 7.61,
+      "narration": "小组赛进攻火力十足，接下来对阵摩洛哥，荷兰真正的考验开始了。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.09,
+      "duration_seconds": 7.09,
+      "narration": "The Netherlands win Group F! A three-one victory over Tunisia sends them through on seven points."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.09,
+      "end_seconds": 14.28,
+      "duration_seconds": 7.19,
+      "narration": "The start was ruthless. An own goal in the third minute, then Brian Brobbey at the back post in the seventh."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.28,
+      "end_seconds": 22.91,
+      "duration_seconds": 8.63,
+      "narration": "Tunisia pulled one back after halftime, but the Dutch response was calm. Jan Paul van Hecke restored the two-goal cushion."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.91,
+      "end_seconds": 29.37,
+      "duration_seconds": 6.46,
+      "narration": "Top of the group, Morocco next. The Netherlands have goals, depth, and a real attacking rhythm."
+    }
+  ]
+}

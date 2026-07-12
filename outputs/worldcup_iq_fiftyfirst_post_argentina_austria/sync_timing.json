@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.83,
+      "duration_seconds": 9.83,
+      "narration": "メッシ、ワールドカップ最多得点記録を塗り替えました！アルゼンチンがオーストリアを二対ゼロで下し、決勝トーナメント進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.83,
+      "end_seconds": 20.81,
+      "duration_seconds": 10.98,
+      "narration": "序盤にはPK失敗。それでもメッシは折れません。前半終盤、左からの展開を受けて冷静に流し込みます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.81,
+      "end_seconds": 28.36,
+      "duration_seconds": 7.55,
+      "narration": "このゴールで通算記録を更新。さらにアディショナルタイムにも決めて、この試合二得点です。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.36,
+      "end_seconds": 38.73,
+      "duration_seconds": 10.37,
+      "narration": "オーストリアのプレスも苦しめましたが、最後はメッシの質。アルゼンチンは二連勝、王者の足取りは重くありません。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.2,
+      "duration_seconds": 8.2,
+      "narration": "梅西刷新世界杯历史进球纪录！阿根廷二比零击败奥地利，提前进入淘汰赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.2,
+      "end_seconds": 14.74,
+      "duration_seconds": 6.54,
+      "narration": "比赛开局，梅西罚丢点球，但他没有被这个瞬间击倒。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.74,
+      "end_seconds": 24.04,
+      "duration_seconds": 9.3,
+      "narration": "上半场结束前，梅西接左路传球冷静破门，完成历史时刻。补时阶段，他又打进第二球。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.04,
+      "end_seconds": 34.19,
+      "duration_seconds": 10.15,
+      "narration": "奥地利的逼抢制造了麻烦，但最后决定比赛的，还是梅西的质量。阿根廷两连胜晋级。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.35,
+      "duration_seconds": 6.35,
+      "narration": "Messi breaks the World Cup scoring record! Argentina beat Austria two nil, and the champions are into the knockouts."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.35,
+      "end_seconds": 12.24,
+      "duration_seconds": 5.89,
+      "narration": "The night started with a missed penalty, but Messi did not disappear from the game."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 12.24,
+      "end_seconds": 18.97,
+      "duration_seconds": 6.73,
+      "narration": "Late in the first half, he finished a left-side move to make history. Then he scored again in stoppage time."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 18.97,
+      "end_seconds": 28.52,
+      "duration_seconds": 9.55,
+      "narration": "Austria pressed and made it uncomfortable, but Messi's quality decided the match. Argentina have two wins and a place in the Round of 32."
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+- Guardian report: https://www.theguardian.com/football/2026/jun/28/croatia-ghana-world-cup-group-l-match-report
+- Nikola Vlasic image: https://commons.wikimedia.org/wiki/File:Nikola_Vla%C5%A1i%C4%87.jpg

@@ -1,0 +1,3 @@
+- FIFA match centre: https://www.fifa.com/en/match-centre/match/17/285023/289273/400021494
+- Guardian preview: https://www.theguardian.com/football/2026/jun/22/lionel-messi-argentina-austria-world-cup
+- Inter Miami preview: https://www.intermiamicf.com/news/match-preview-messi-and-de-paul-set-to-face-austria-in-argentina-s-second-fifa-world-cup-2026-group-stage-match

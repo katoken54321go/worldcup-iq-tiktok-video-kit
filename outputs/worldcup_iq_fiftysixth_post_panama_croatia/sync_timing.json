@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.63,
+      "duration_seconds": 8.63,
+      "narration": "クロアチア、苦しみながら生き残りました！パナマを一対ゼロ、ブディミルの一撃で勝ち点三です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.63,
+      "end_seconds": 18.53,
+      "duration_seconds": 9.9,
+      "narration": "五十四分、スタニシッチのクロスにアンテ・ブディミル。途中出場のストライカーが、試合を一気に動かしました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.53,
+      "end_seconds": 28.67,
+      "duration_seconds": 10.14,
+      "narration": "この日はルカ・モドリッチの代表二百試合目。節目の試合で、クロアチアはどうしても必要な勝利をつかみます。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.67,
+      "end_seconds": 38.99,
+      "duration_seconds": 10.32,
+      "narration": "パナマもバー直撃の場面を作りましたが、最後の一点が遠い。敗退が決まり、クロアチアは最終戦へ望みをつなぎました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.84,
+      "duration_seconds": 7.84,
+      "narration": "克罗地亚艰难活了下来！一比零击败巴拿马，布迪米尔打进制胜球。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.84,
+      "end_seconds": 15.08,
+      "duration_seconds": 7.24,
+      "narration": "第54分钟，斯塔尼希奇送出传中，替补登场的布迪米尔在门前完成终结。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.08,
+      "end_seconds": 25.32,
+      "duration_seconds": 10.24,
+      "narration": "这也是莫德里奇国家队第200场比赛。克罗地亚在这样的节点，拿到非常关键的三分。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.32,
+      "end_seconds": 34.97,
+      "duration_seconds": 9.65,
+      "narration": "巴拿马也有击中横梁的机会，但始终没能进球。他们提前出局，克罗地亚把希望带到最后一轮。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.69,
+      "duration_seconds": 7.69,
+      "narration": "Croatia survive! A one nil win over Panama, decided by substitute Ante Budimir in the 54th minute."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.69,
+      "end_seconds": 16.39,
+      "duration_seconds": 8.7,
+      "narration": "Josip Stanisic delivered the cross, and Budimir arrived to turn it in. One moment, one goal, three huge points."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.39,
+      "end_seconds": 23.53,
+      "duration_seconds": 7.14,
+      "narration": "It was also Luka Modric's 200th Croatia appearance, a landmark day that needed a result."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.53,
+      "end_seconds": 30.78,
+      "duration_seconds": 7.25,
+      "narration": "Panama hit the bar and pushed late, but the goal never came. They are eliminated, while Croatia stay alive."
+    }
+  ]
+}

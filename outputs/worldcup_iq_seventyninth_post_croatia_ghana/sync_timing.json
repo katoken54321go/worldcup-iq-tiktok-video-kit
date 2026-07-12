@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.88,
+      "duration_seconds": 7.88,
+      "narration": "クロアチア、最後に二位をもぎ取りました！ ガーナを二対一、決勝点はニコラ・ブラシッチです。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.88,
+      "end_seconds": 16.36,
+      "duration_seconds": 8.48,
+      "narration": "三十一分、スチッチのミドルで先制。クロアチアは雨の中でもボールを握り、試合を進めました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.36,
+      "end_seconds": 24.65,
+      "duration_seconds": 8.29,
+      "narration": "ガーナも七十三分にルッカセンが同点。三位突破へ向けて、最後まで強い反撃を見せます。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.65,
+      "end_seconds": 34.75,
+      "duration_seconds": 10.1,
+      "narration": "しかし八十三分、モドリッチのパスからブラシッチが決勝弾。両チーム突破ですが、順位を決める大きな一撃でした。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.39,
+      "duration_seconds": 8.39,
+      "narration": "克罗地亚最后时刻抢到小组第二！二比一击败加纳，弗拉希奇打进制胜球。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.39,
+      "end_seconds": 16.18,
+      "duration_seconds": 7.79,
+      "narration": "第三十一分钟，苏契奇远射破门，克罗地亚在雨战中先取得优势。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.18,
+      "end_seconds": 22.67,
+      "duration_seconds": 6.49,
+      "narration": "加纳第七十三分钟由卢卡森扳平，球队也在为三名出线拼到底。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.67,
+      "end_seconds": 33.47,
+      "duration_seconds": 10.8,
+      "narration": "第八十三分钟，莫德里奇送出关键传球，尼科拉弗拉希奇完成最后一击。两队都晋级，但克罗地亚拿到第二。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.28,
+      "duration_seconds": 7.28,
+      "narration": "Croatia grabbed second place at the end! A two-one win over Ghana, with Nikola Vlasic scoring the decisive goal."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.28,
+      "end_seconds": 14.66,
+      "duration_seconds": 7.38,
+      "narration": "Petar Sucic opened the scoring from range in the thirty first minute, giving Croatia control in the rain."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.66,
+      "end_seconds": 20.84,
+      "duration_seconds": 6.18,
+      "narration": "Ghana answered through Derrick Luckassen in the seventy third, and they still had enough to advance from third."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.84,
+      "end_seconds": 28.95,
+      "duration_seconds": 8.11,
+      "narration": "But Luka Modric found the final pass, and Vlasic finished in the eighty third. Both go through, but Croatia take second."
+    }
+  ]
+}

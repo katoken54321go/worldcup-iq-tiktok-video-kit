@@ -1,0 +1,4 @@
+- ESPN report: https://www.espn.com/soccer/report/_/gameId/760497
+- Al Jazeera live summary: https://www.aljazeera.com/sports/liveblog/2026/7/2/spain-vs-austria-live-fifa-world-cup-2026
+- Sky Sports report: https://www.skysports.com/football/spain-vs-austria/report/549849
+- Mikel Oyarzabal image: https://commons.wikimedia.org/wiki/File:Oyarzabal_Spain_football_team_in_2025_(cropped).jpg

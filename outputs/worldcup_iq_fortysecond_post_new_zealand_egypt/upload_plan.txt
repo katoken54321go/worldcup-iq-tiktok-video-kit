@@ -1,0 +1,42 @@
+TikTok Upload Plan
+
+Platform: TikTok Studio
+Timezone: Asia/Tokyo
+Default schedule time: 19:30
+Music: DAI DAI FIFA WORLD CUP 2026
+Music source: favorites
+Audio volume: -15 dB
+
+Preflight
+- Close duplicate TikTok Studio tabs before starting.
+- Use one fresh TikTok Studio upload tab per video.
+- Confirm the editor Save button is visible before adding music.
+- After every scheduled post, verify it appears in TikTok Studio Content.
+
+Posts
+- Japanese
+  Video: worldcup_iq_42_japanese_openai_tts_synced.mp4
+  Caption: worldcup_iq_42_japanese_upload_text.txt
+  Thumbnail: worldcup_iq_42_japanese_thumbnail.jpg
+  Duration seconds: 40.31
+  Schedule: 19:30
+  Checklist: upload video, paste caption, add music, set -15 dB, schedule, verify in Content.
+- Chinese
+  Video: worldcup_iq_42_chinese_openai_tts_synced.mp4
+  Caption: worldcup_iq_42_chinese_upload_text.txt
+  Thumbnail: worldcup_iq_42_chinese_thumbnail.jpg
+  Duration seconds: 38.6
+  Schedule: 19:30
+  Checklist: upload video, paste caption, add music, set -15 dB, schedule, verify in Content.
+- English
+  Video: worldcup_iq_42_english_openai_tts_synced.mp4
+  Caption: worldcup_iq_42_english_upload_text.txt
+  Thumbnail: worldcup_iq_42_english_thumbnail.jpg
+  Duration seconds: 29.64
+  Schedule: 19:30
+  Checklist: upload video, paste caption, add music, set -15 dB, schedule, verify in Content.
+
+Recovery
+- If upload fails, close duplicate TikTok Studio tabs and restart from this post.
+- If music Save is not visible, widen the Chrome window before continuing.
+- Update scheduled_status.json after each completed step.

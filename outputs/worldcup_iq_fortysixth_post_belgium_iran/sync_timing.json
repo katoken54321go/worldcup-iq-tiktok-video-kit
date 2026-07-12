@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.9,
+      "duration_seconds": 9.9,
+      "narration": "ベルギー、またしてもゴールを割れません！イランがゼロ対ゼロで耐え切り、守護神ベイランヴァンドが主役になりました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.9,
+      "end_seconds": 18.05,
+      "duration_seconds": 8.15,
+      "narration": "ベルギーはボールを握り、何度もゴール前へ迫ります。しかし最後に立ったのは、アリレザ・ベイランヴァンドです。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.05,
+      "end_seconds": 27.09,
+      "duration_seconds": 9.04,
+      "narration": "特にデ・カイペルの決定機を止めた場面は大きい。イランは粘り強い守備で、価値ある勝ち点一をもぎ取りました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.09,
+      "end_seconds": 36.35,
+      "duration_seconds": 9.26,
+      "narration": "ベルギーはナタン・ヌゴイの退場も響き、二試合続けて攻撃が重い。グループGは一気に読めなくなっています。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.53,
+      "duration_seconds": 8.53,
+      "narration": "比利时又一次没能进球！伊朗零比零守住平局，门将贝兰万德成为全场焦点。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.53,
+      "end_seconds": 15.21,
+      "duration_seconds": 6.68,
+      "narration": "比利时掌控球权，也不断压到禁区附近，但最后一关始终过不去。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.21,
+      "end_seconds": 23.84,
+      "duration_seconds": 8.63,
+      "narration": "贝兰万德挡出了关键机会，尤其是对德凯佩尔的那次扑救，直接改变了比赛走向。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.84,
+      "end_seconds": 33.49,
+      "duration_seconds": 9.65,
+      "narration": "之后恩戈伊被罚下，比利时只剩十人。这个平局让G组形势变得更加复杂。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.29,
+      "duration_seconds": 8.29,
+      "narration": "Belgium are blanked again! Iran hold them nil nil, and Alireza Beiranvand turns the match into a goalkeeper statement."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.29,
+      "end_seconds": 14.09,
+      "duration_seconds": 5.8,
+      "narration": "Belgium had the ball and the territory, but every big moment needed one more clean finish."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.09,
+      "end_seconds": 21.04,
+      "duration_seconds": 6.95,
+      "narration": "Beiranvand delivered the save of the match, denying Maxim De Cuyper and giving Iran the platform to survive."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.04,
+      "end_seconds": 29.61,
+      "duration_seconds": 8.57,
+      "narration": "Then Nathan Ngoy's red card made Belgium's night even heavier. Group G is now wide open, and Belgium have real pressure."
+    }
+  ]
+}

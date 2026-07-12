@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 12.44,
+      "duration_seconds": 12.44,
+      "narration": "ベストエイト、ついに出そろいました！ワールドカップ二〇二六、優勝まであと三勝。ここからは一試合ごとに歴史が動きます。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 12.44,
+      "end_seconds": 24.57,
+      "duration_seconds": 12.13,
+      "narration": "まず左山は、フランス対モロッコ、そしてスペイン対ベルギー。堅さ、速さ、個の力、どのチームも準決勝にふさわしい強度です。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 24.57,
+      "end_seconds": 37.06,
+      "duration_seconds": 12.49,
+      "narration": "右山は、ノルウェー対イングランド、そしてアルゼンチン対スイス。ハーランドとケイン、メッシとコベル。物語の熱量がすごいです。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 37.06,
+      "end_seconds": 48.63,
+      "duration_seconds": 11.57,
+      "narration": "開催国は姿を消し、残ったのは本物の勝負師たち。あなたの優勝予想はどこですか。準々決勝、ここからさらに熱くなります。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.84,
+      "duration_seconds": 10.84,
+      "narration": "世界杯八强全部出炉！距离冠军只差三场胜利，从现在开始，每一场比赛都像决赛一样残酷。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.84,
+      "end_seconds": 22.23,
+      "duration_seconds": 11.39,
+      "narration": "左半区是法国对摩洛哥，西班牙对比利时。速度，控制，防守，个人能力，四支球队都有进入四强的理由。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 22.23,
+      "end_seconds": 33.81,
+      "duration_seconds": 11.58,
+      "narration": "右半区是挪威对英格兰，阿根廷对瑞士。哈兰德对英格兰，梅西面对瑞士防线，每一组都充满故事。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 33.81,
+      "end_seconds": 44.01,
+      "duration_seconds": 10.2,
+      "narration": "东道主已经全部出局，留下来的都是真正的争冠球队。你认为谁能成为世界冠军？八强战马上开火。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.24,
+      "duration_seconds": 7.24,
+      "narration": "The World Cup quarter-finals are set! Eight teams remain, three wins from glory, and every match now feels like a final."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.24,
+      "end_seconds": 16.54,
+      "duration_seconds": 9.3,
+      "narration": "On one side, France face Morocco, and Spain meet Belgium. Control, speed, defensive strength, individual quality, this side is loaded."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.54,
+      "end_seconds": 27.83,
+      "duration_seconds": 11.29,
+      "narration": "On the other side, Norway face England, and Argentina meet Switzerland. Haaland, Kane, Messi, Kobel, the storylines are massive."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.83,
+      "end_seconds": 35.99,
+      "duration_seconds": 8.16,
+      "narration": "All three host nations are out. What remains is pure knockout football. Who is your champion? The quarter-finals are ready to explode."
+    }
+  ]
+}

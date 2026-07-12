@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 11.7,
+      "duration_seconds": 11.7,
+      "narration": "ハーランドが、サッカー王国ブラジルを沈めました！ブラジル対ノルウェーは一対二。ノルウェーが歴史的な勝利でベストエイト進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 11.7,
+      "end_seconds": 22.58,
+      "duration_seconds": 10.88,
+      "narration": "最初の分岐点は十四分。ブラジルが得たPKを、ニランがビッグセーブ。ここでブラジルが流れをつかみ切れなかったのが大きかったです。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 22.58,
+      "end_seconds": 34.81,
+      "duration_seconds": 12.23,
+      "narration": "そして七十九分。シェルデルップのクロスに、エーリング・ハーランドが高く、強く、ヘディングで先制。これが怪物の仕事です。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 34.81,
+      "end_seconds": 46.76,
+      "duration_seconds": 11.95,
+      "narration": "九十分にもハーランドが追加点。ネイマールが九十分プラス十ぷんにPKを決めましたが、反撃はここまで。ノルウェー、堂々のベストエイトです。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.3,
+      "duration_seconds": 9.3,
+      "narration": "哈兰德击沉巴西！巴西一比二不敌挪威，挪威用历史级胜利闯进世界杯八强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.3,
+      "end_seconds": 20.14,
+      "duration_seconds": 10.84,
+      "narration": "第14分钟是第一处转折。巴西获得点球，但尼兰完成关键扑救，巴西没有把优势转化成比分。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.14,
+      "end_seconds": 29.78,
+      "duration_seconds": 9.64,
+      "narration": "第79分钟，谢尔德鲁普传中，哈兰德高高跃起头球破门。这就是顶级中锋的决定力。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 29.78,
+      "end_seconds": 41.04,
+      "duration_seconds": 11.26,
+      "narration": "第90分钟，哈兰德再进一球。内马尔在补时第100分钟罚进点球，但巴西已经追不回来。挪威昂首进入八强。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.64,
+      "duration_seconds": 7.64,
+      "narration": "Haaland has sunk Brazil! Brazil one, Norway two, and Norway are into the World Cup quarter-finals with a historic knockout win."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.64,
+      "end_seconds": 16.34,
+      "duration_seconds": 8.7,
+      "narration": "The first turning point came in the fourteenth minute. Brazil won a penalty, but Nyland saved Bruno Guimaraes' effort and kept the game alive."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.34,
+      "end_seconds": 24.54,
+      "duration_seconds": 8.2,
+      "narration": "Then in the seventy ninth minute, Andreas Schjelderup crossed, and Erling Haaland rose above everyone to head Norway in front."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.54,
+      "end_seconds": 34.96,
+      "duration_seconds": 10.42,
+      "narration": "At ninety minutes, Haaland struck again. Neymar scored a penalty at ninety plus ten, but it was too late. Norway march on to face England."
+    }
+  ]
+}

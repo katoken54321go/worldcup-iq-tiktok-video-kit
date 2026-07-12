@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.78,
+      "duration_seconds": 9.78,
+      "narration": "スイス、終盤だけで試合を壊しました！ ボスニアに四対一、最後の三十分で一気に爆発です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.78,
+      "end_seconds": 16.87,
+      "duration_seconds": 7.09,
+      "narration": "七十四分、途中出場のジョアン・マンザンビが先制。そこから試合の温度が一気に変わりました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.87,
+      "end_seconds": 28.95,
+      "duration_seconds": 12.08,
+      "narration": "八十分にボスニアが退場者を出すと、スイスはスペースを逃しません。バルガス、マンザンビ、そしてジャカのPKで突き放します。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.95,
+      "end_seconds": 39.97,
+      "duration_seconds": 11.02,
+      "narration": "マンザンビは交代出場から二得点。スイスは勝ち点四でグループB首位へ。終盤の爆発力が勝負を決めました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.84,
+      "duration_seconds": 8.84,
+      "narration": "瑞士在最后阶段彻底爆发！四比一击败波黑，比赛最后三十分钟完全变了样。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.84,
+      "end_seconds": 18.02,
+      "duration_seconds": 9.18,
+      "narration": "第七十四分钟，替补登场的乔安·曼赞比率先进球，比赛节奏瞬间被点燃。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.02,
+      "end_seconds": 27.92,
+      "duration_seconds": 9.9,
+      "narration": "第八十分钟，波黑被罚下一人，瑞士马上利用空间。巴尔加斯、曼赞比和扎卡连续进球。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.92,
+      "end_seconds": 37.78,
+      "duration_seconds": 9.86,
+      "narration": "曼赞比替补登场完成两球。瑞士拿到四分，升至B组第一，终盘爆发力决定了比赛。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.5,
+      "duration_seconds": 7.5,
+      "narration": "Switzerland exploded late! A four one win over Bosnia, with the match catching fire in the final thirty minutes."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.5,
+      "end_seconds": 14.74,
+      "duration_seconds": 7.24,
+      "narration": "In the seventy fourth minute, substitute Johan Manzambi scored the opener and changed the rhythm of the game."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.74,
+      "end_seconds": 24.23,
+      "duration_seconds": 9.49,
+      "narration": "Then Bosnia's red card in the eightieth minute opened the pitch. Switzerland punished it through Vargas, Manzambi again, and Xhaka from the spot."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.23,
+      "end_seconds": 31.65,
+      "duration_seconds": 7.42,
+      "narration": "Manzambi finished with two goals off the bench. Switzerland move to four points and top Group B with a serious statement."
+    }
+  ]
+}

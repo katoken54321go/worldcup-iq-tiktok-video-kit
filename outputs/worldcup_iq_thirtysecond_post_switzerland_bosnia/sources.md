@@ -1,0 +1,4 @@
+- Al Jazeera/AP report: https://www.aljazeera.com/sports/2026/6/18/switzerland-beat-bosnia-and-herzegovina-4-1-top-group-b-in-world-cup
+- Guardian live report: https://www.theguardian.com/football/live/2026/jun/18/switzerland-v-bosnia-and-herzegovina-world-cup-2026-live
+- TNT Sports timeline: https://www.tntsports.co.uk/football/world-cup/2026/live-switzerland-bosnia-and-herzegovina_mtc1579425/live-commentary.shtml
+- Granit Xhaka image: https://commons.wikimedia.org/wiki/File:Granit_Xhaka_(cropped).jpg

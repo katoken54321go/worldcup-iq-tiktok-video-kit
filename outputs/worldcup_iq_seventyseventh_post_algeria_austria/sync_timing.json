@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.63,
+      "duration_seconds": 8.63,
+      "narration": "アルジェリア対オーストリア、ラスト二分があまりに劇的でした！ 三対三、両者が決勝トーナメントへ進みます。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.63,
+      "end_seconds": 17.57,
+      "duration_seconds": 8.94,
+      "narration": "オーストリアはアルナウトビッチとザビッツァーでリード。アルジェリアも粘り、試合は最後まで読めません。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.57,
+      "end_seconds": 25.86,
+      "duration_seconds": 8.29,
+      "narration": "後半アディショナルタイム、リヤド・マフレズが勝ち越し弾。この瞬間、オーストリアは敗退の危機に落ちました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.86,
+      "end_seconds": 34.07,
+      "duration_seconds": 8.21,
+      "narration": "しかし直後、カライジッチが同点弾。わずか一分で運命が反転する、今大会屈指のドラマでした。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.58,
+      "duration_seconds": 8.58,
+      "narration": "阿尔及利亚和奥地利踢出疯狂结局！三比三，两队都进入淘汰赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.58,
+      "end_seconds": 17.16,
+      "duration_seconds": 8.58,
+      "narration": "奥地利先靠阿瑙托维奇和萨比策建立优势，但阿尔及利亚一直没有放弃。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.16,
+      "end_seconds": 24.85,
+      "duration_seconds": 7.69,
+      "narration": "补时阶段，里亚德马赫雷斯打进反超球，那一刻奥地利几乎要出局。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.85,
+      "end_seconds": 31.67,
+      "duration_seconds": 6.82,
+      "narration": "但一分钟后，卡拉季奇完成扳平。命运在最后时刻连续反转。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.34,
+      "duration_seconds": 8.34,
+      "narration": "Algeria and Austria produced pure stoppage-time chaos! A three-three draw sends both teams into the knockouts."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.34,
+      "end_seconds": 15.07,
+      "duration_seconds": 6.73,
+      "narration": "Austria led through Marko Arnautovic and Marcel Sabitzer, but Algeria kept finding a way back."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.07,
+      "end_seconds": 21.75,
+      "duration_seconds": 6.68,
+      "narration": "In the ninety fourth minute, Riyad Mahrez scored a goal that briefly put Austria on the edge of elimination."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.75,
+      "end_seconds": 28.06,
+      "duration_seconds": 6.31,
+      "narration": "One minute later, Sasa Kalajdzic answered. The table flipped again, and both teams survived."
+    }
+  ]
+}

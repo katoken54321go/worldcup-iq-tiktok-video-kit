@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.84,
+      "duration_seconds": 8.84,
+      "narration": "スペイン、三発完勝です！オーストリアを三対ゼロで退け、ベストじゅうろくへ進みました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.84,
+      "end_seconds": 17.97,
+      "duration_seconds": 9.13,
+      "narration": "さんじゅうろっぷん、ミケル・オヤルサバルが先制。スペインらしいテンポの速い崩しで、試合の主導権を握ります。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.97,
+      "end_seconds": 27.32,
+      "duration_seconds": 9.35,
+      "narration": "ろくじゅうろっぷんにはペドロ・ポロが追加点。サイドの推進力と押し込みで、オーストリアを突き放しました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.32,
+      "end_seconds": 37.42,
+      "duration_seconds": 10.1,
+      "narration": "そしてはちじゅうきゅうふん、再びオヤルサバル。二得点の主役が締めて、スペインが堂々のラウンドオブじゅうろく進出です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.3,
+      "duration_seconds": 6.3,
+      "narration": "西班牙三球完胜奥地利，三比零晋级世界杯十六强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.3,
+      "end_seconds": 17.04,
+      "duration_seconds": 10.74,
+      "narration": "第36分钟，米克尔 奥亚萨瓦尔先拔头筹。西班牙用快速传导和中路渗透掌控比赛。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.04,
+      "end_seconds": 24.64,
+      "duration_seconds": 7.6,
+      "narration": "第66分钟，佩德罗 波罗再进一球，把优势扩大到两球。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.64,
+      "end_seconds": 34.05,
+      "duration_seconds": 9.41,
+      "narration": "第89分钟，奥亚萨瓦尔完成梅开二度。西班牙用一场干净利落的胜利，进入十六强。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.33,
+      "duration_seconds": 7.33,
+      "narration": "Spain cruise into the last 16! A three nil win over Austria sends La Roja through with authority."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.33,
+      "end_seconds": 15.43,
+      "duration_seconds": 8.1,
+      "narration": "In the thirty sixth minute, Mikel Oyarzabal opened the scoring after Spain took control with quick passing and central combinations."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.43,
+      "end_seconds": 22.43,
+      "duration_seconds": 7.0,
+      "narration": "In the sixty sixth, Pedro Porro added the second, turning Spain's pressure into a decisive lead."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.43,
+      "end_seconds": 29.85,
+      "duration_seconds": 7.42,
+      "narration": "Then in the eighty ninth, Oyarzabal scored again. Two goals for the main man, and Spain move into the Round of 16."
+    }
+  ]
+}

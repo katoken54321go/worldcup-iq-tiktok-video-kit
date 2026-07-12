@@ -1,0 +1,2 @@
+- The Guardian report: https://www.theguardian.com/football/2026/jun/30/france-sweden-world-cup-last-32-match-report
+- Mbappe image: https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_2019.jpg

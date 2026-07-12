@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.18,
+      "duration_seconds": 9.18,
+      "narration": "ベスト16、ついに出そろいました！ 明日からは、優勝まであと4勝。負ければ終わりの生存競争です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.18,
+      "end_seconds": 21.58,
+      "duration_seconds": 12.4,
+      "narration": "最初の焦点は、ドイツを倒したパラグアイ対フランス。そして開催国カナダは、オランダを破ったモロッコと激突します。波乱はまだ終わりません。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 21.58,
+      "end_seconds": 32.56,
+      "duration_seconds": 10.98,
+      "narration": "ブラジル対ノルウェーは、ヴィニシウスとハーランドに注目。メキシコ対イングランド、さらにポルトガル対スペインのイベリア決戦も見逃せません。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 32.56,
+      "end_seconds": 47.01,
+      "duration_seconds": 14.45,
+      "narration": "アメリカ対ベルギー、アルゼンチン対エジプトではメッシとサラー、そしてスイス対コロンビア。開催国3チームは全員生き残りました。あなたの優勝予想はどこですか！"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.23,
+      "duration_seconds": 9.23,
+      "narration": "世界杯十六强全部出炉！从明天开始，距离冠军只剩四场胜利，每一场都是生死战。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.23,
+      "end_seconds": 21.22,
+      "duration_seconds": 11.99,
+      "narration": "首先看巴拉圭对法国。淘汰德国的巴拉圭挑战夺冠热门。东道主加拿大则面对淘汰荷兰的摩洛哥，冷门可能继续。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 21.22,
+      "end_seconds": 32.97,
+      "duration_seconds": 11.75,
+      "narration": "巴西对挪威关注维尼修斯和哈兰德。墨西哥对英格兰，以及葡萄牙对西班牙的伊比利亚大战，同样不容错过。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 32.97,
+      "end_seconds": 45.52,
+      "duration_seconds": 12.55,
+      "narration": "美国对比利时，阿根廷对埃及将看到梅西与萨拉赫。最后是瑞士对哥伦比亚。三个东道主全部晋级，你看好谁夺冠？"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.18,
+      "duration_seconds": 9.18,
+      "narration": "The World Cup final 16 are set! Starting tomorrow, every team is only four wins from the trophy, and every match is win or go home."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.18,
+      "end_seconds": 18.53,
+      "duration_seconds": 9.35,
+      "narration": "First, Paraguay face France after stunning Germany. Hosts Canada meet Morocco, who eliminated the Netherlands. The upsets may not be over."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.53,
+      "end_seconds": 28.48,
+      "duration_seconds": 9.95,
+      "narration": "Brazil against Norway puts Vinicius and Haaland in the spotlight. Mexico face England, while Portugal and Spain collide in a huge Iberian derby."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.48,
+      "end_seconds": 40.53,
+      "duration_seconds": 12.05,
+      "narration": "The U S A face Belgium, Argentina meet Egypt in a Messi versus Salah headline, and Switzerland play Colombia. All three hosts are alive. Who is your champion?"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 11.58,
+      "duration_seconds": 11.58,
+      "narration": "ベルギー、開催国アメリカを粉砕です！アメリカ対ベルギーは一対四。デ・ケテラーレの二発で、試合の流れを完全に握りました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 11.58,
+      "end_seconds": 20.52,
+      "duration_seconds": 8.94,
+      "narration": "九分、ベルギーは高い位置で奪って一気に前進。シャルル・デ・ケテラーレが冷静に決めて先制します。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.52,
+      "end_seconds": 33.61,
+      "duration_seconds": 13.09,
+      "narration": "三十一分、マリク・ティルマンの直接フリーキックでアメリカが同点。しかし、その二分後にデ・ケテラーレがもう一度決め、ベルギーがすぐに突き放しました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 33.61,
+      "end_seconds": 47.58,
+      "duration_seconds": 13.97,
+      "narration": "後半はファナーケン、そしてルカクが九十分プラス三ぷんに締めの一撃。アメリカのワールドカップはここで終幕。ベルギーはスペインとの準々決勝へ向かいます。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 11.15,
+      "duration_seconds": 11.15,
+      "narration": "比利时击碎东道主梦想！美国一比四不敌比利时，德凯特拉雷梅开二度，比赛节奏完全被比利时掌控。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 11.15,
+      "end_seconds": 20.09,
+      "duration_seconds": 8.94,
+      "narration": "第9分钟，比利时前场压迫成功，快速打到禁区前沿，德凯特拉雷冷静破门。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.09,
+      "end_seconds": 33.18,
+      "duration_seconds": 13.09,
+      "narration": "第31分钟，蒂尔曼直接任意球帮助美国扳平。但仅仅两分钟后，德凯特拉雷再次进球，比利时立刻重新领先。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 33.18,
+      "end_seconds": 44.94,
+      "duration_seconds": 11.76,
+      "narration": "下半场，范纳肯扩大比分，卢卡库在补时第93分钟完成最后一击。美国的主场世界杯结束，比利时将对阵西班牙。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.48,
+      "duration_seconds": 8.48,
+      "narration": "Belgium have crushed the hosts! USA one, Belgium four, with Charles De Ketelaere scoring twice to end the American run."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.48,
+      "end_seconds": 15.16,
+      "duration_seconds": 6.68,
+      "narration": "In the ninth minute, Belgium pressed high, broke forward quickly, and De Ketelaere finished with real composure."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.16,
+      "end_seconds": 22.59,
+      "duration_seconds": 7.43,
+      "narration": "Malik Tillman levelled it with a direct free-kick in the thirty first minute, and for a moment Seattle was alive again."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.59,
+      "end_seconds": 32.19,
+      "duration_seconds": 9.6,
+      "narration": "But two minutes later, De Ketelaere scored again. Vanaken added the third, Lukaku hit the fourth at ninety plus three, and Belgium now face Spain."
+    }
+  ]
+}

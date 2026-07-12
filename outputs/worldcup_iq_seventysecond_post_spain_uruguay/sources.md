@@ -1,0 +1,2 @@
+- Sportsnet daily: https://www.sportsnet.ca/fifa-world-cup/article/world-cup-daily-cape-verde-keeps-dreaming/
+- Oceania Football results: https://www.oceaniafootball.com/all-whites-eliminated-while-cape-verde-make-historic-progression/

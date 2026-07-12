@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.3,
+      "duration_seconds": 9.3,
+      "narration": "コロンビア、スコアレスでも強さを示しました！ ポルトガルとゼロ対ゼロ、グループK首位突破です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.3,
+      "end_seconds": 18.48,
+      "duration_seconds": 9.18,
+      "narration": "主役の一人は右サイドのダニエル・ムニョス。強度と走力でポルトガルの前進を何度も止めました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.48,
+      "end_seconds": 25.67,
+      "duration_seconds": 7.19,
+      "narration": "ポルトガルはロナウドまで良い形でボールが届かず、攻撃の迫力を出し切れません。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.67,
+      "end_seconds": 35.49,
+      "duration_seconds": 9.82,
+      "narration": "終盤にはコロンビアの幻ゴールもありましたが、結果はドロー。内容ではコロンビアが首位にふさわしい試合でした。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.43,
+      "duration_seconds": 7.43,
+      "narration": "哥伦比亚用零比零证明强度！战平葡萄牙后，他们拿到小组K第一。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.43,
+      "end_seconds": 14.81,
+      "duration_seconds": 7.38,
+      "narration": "右路的丹尼尔穆尼奥斯非常关键，用跑动和对抗不断限制葡萄牙推进。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.81,
+      "end_seconds": 23.05,
+      "duration_seconds": 8.24,
+      "narration": "葡萄牙很难把球舒服地送到C罗脚下，进攻始终缺少连续威胁。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.05,
+      "end_seconds": 32.31,
+      "duration_seconds": 9.26,
+      "narration": "补时阶段哥伦比亚一度破门但被判越位。即使如此，哥伦比亚的表现也配得上小组第一。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.0,
+      "duration_seconds": 7.0,
+      "narration": "Colombia showed control even without a goal! A nil-nil draw with Portugal sends them through as Group K winners."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.0,
+      "end_seconds": 14.14,
+      "duration_seconds": 7.14,
+      "narration": "Daniel Munoz helped set the tone on the right side, matching intensity with constant forward pressure."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.14,
+      "end_seconds": 20.58,
+      "duration_seconds": 6.44,
+      "narration": "Portugal could not get Cristiano Ronaldo into the game often enough, and their attack lacked rhythm."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.58,
+      "end_seconds": 27.9,
+      "duration_seconds": 7.32,
+      "narration": "Davinson Sanchez had a late header ruled out, but Colombia still take first place. Portugal move on in second."
+    }
+  ]
+}

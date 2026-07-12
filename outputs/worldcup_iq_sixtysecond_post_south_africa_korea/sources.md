@@ -1,0 +1,4 @@
+- Guardian report: https://www.theguardian.com/football/live/2026/jun/24/south-africa-v-south-korea-world-cup-2026-live
+- ESPN final score: https://www.espn.com/soccer/match/_/gameId/760466/south-korea-south-africa
+- Yahoo recap: https://sports.yahoo.com/soccer/fifa-world-cup/south-korea-south-africa-13587193/
+- South Africa icon: https://commons.wikimedia.org/wiki/File:Soccer_South_Africa.png

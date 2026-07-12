@@ -1,0 +1,4 @@
+- FIFA report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/switzerland-algeria-match-report-highlights
+- Sky Sports report: https://www.skysports.com/football/switzerland-vs-algeria/549848
+- ESPN summary: https://www.espn.com/soccer/match/_/gameId/760498/algeria-switzerland
+- Breel Embolo image: local project asset, Switzerland team wear

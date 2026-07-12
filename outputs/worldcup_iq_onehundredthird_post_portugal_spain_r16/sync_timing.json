@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.43,
+      "duration_seconds": 10.43,
+      "narration": "メリーノ、土壇場の一撃です！ポルトガル対スペインはゼロ対一。九十一ぷんの決勝ゴールで、スペインがベストエイトへ進みました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.43,
+      "end_seconds": 20.57,
+      "duration_seconds": 10.14,
+      "narration": "前半は、ロナウドとヤマルの対決に注目が集まりながらも、試合そのものは完全な神経戦。互いに決定打を許しません。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.57,
+      "end_seconds": 30.57,
+      "duration_seconds": 10.0,
+      "narration": "勝負を分けたのは後半アディショナルタイム。素早いリスタートからフェラン・トーレスが運び、最後はミケル・メリーノが押し込みました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 30.57,
+      "end_seconds": 41.03,
+      "duration_seconds": 10.46,
+      "narration": "スペインはこれで大会六試合連続クリーンシート。派手さだけではなく、耐えて仕留める強さで、準々決勝へ進出です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.5,
+      "duration_seconds": 10.5,
+      "narration": "梅里诺补时绝杀！葡萄牙零比一西班牙，第91分钟的进球，让西班牙进入世界杯八强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.5,
+      "end_seconds": 20.45,
+      "duration_seconds": 9.95,
+      "narration": "上半场，C罗和亚马尔的对决吸引关注，但比赛真正的主线是控制，耐心，还有互相限制。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.45,
+      "end_seconds": 32.03,
+      "duration_seconds": 11.58,
+      "narration": "决定比赛的是补时阶段。西班牙快速重启任意球，费兰推进到禁区附近，最后梅里诺在门前完成终结。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 32.03,
+      "end_seconds": 43.09,
+      "duration_seconds": 11.06,
+      "narration": "西班牙已经连续六场零封。不是只有控球和技术，他们也能在淘汰赛里耐住压力，完成致命一击。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.8,
+      "duration_seconds": 8.8,
+      "narration": "Merino breaks Portugal hearts! Portugal nil, Spain one, and a ninety first minute winner sends Spain into the quarter-finals."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.8,
+      "end_seconds": 17.24,
+      "duration_seconds": 8.44,
+      "narration": "The headlines were Ronaldo and Yamal, but the match itself was a tactical arm wrestle, full of control, patience, and very few openings."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.24,
+      "end_seconds": 26.59,
+      "duration_seconds": 9.35,
+      "narration": "Then came the decisive moment. Spain restarted quickly, Ferran Torres carried the move, and Mikel Merino arrived to finish at the perfect time."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.59,
+      "end_seconds": 35.16,
+      "duration_seconds": 8.57,
+      "narration": "Spain now have six straight clean sheets in this tournament. They can control the ball, suffer without it, and still find the one moment that matters."
+    }
+  ]
+}

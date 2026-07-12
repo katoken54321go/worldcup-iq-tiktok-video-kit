@@ -1,0 +1,113 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 9.9,
+      "duration_seconds": 9.9,
+      "narration": "ドイツ、七発発進です！ キュラソーを七対一で下し、グループE初戦から圧倒的な火力を見せつけました。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 9.9,
+      "end_seconds": 19.39,
+      "duration_seconds": 9.49,
+      "narration": "六分、フェリックス・エヌメチャが先制。中央に人数をかけ、こぼれ球にも反応するドイツらしい押し込みでした。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 19.39,
+      "end_seconds": 32.43,
+      "duration_seconds": 13.04,
+      "narration": "しかし二十一分、リヴァノ・コメネンシアが同点弾。キュラソーにとってワールドカップ初ゴール。これは敗戦の中でも消えない歴史です。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 32.43,
+      "end_seconds": 42.47,
+      "duration_seconds": 10.04,
+      "narration": "その後はドイツが休水後に修正。ハヴァーツ、ムシアラ、ウンダフ、そして若いブラウンまで、次々にゴールへ絡みました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 42.47,
+      "end_seconds": 53.39,
+      "duration_seconds": 10.92,
+      "narration": "七対一という数字以上に、ドイツの層の厚さが強烈。キュラソーの勇気も、ドイツの完成度も残った一戦です！"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 8.24,
+      "duration_seconds": 8.24,
+      "narration": "德国七球强势开局！七比一击败库拉索，小组赛第一场就展示了恐怖火力。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 8.24,
+      "end_seconds": 18.57,
+      "duration_seconds": 10.33,
+      "narration": "第六分钟，费利克斯·恩梅查先进一球。德国在中路持续压迫，第二点反应非常快。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 18.57,
+      "end_seconds": 31.21,
+      "duration_seconds": 12.64,
+      "narration": "但第二十一分钟，利瓦诺·科梅嫩西亚扳平比分。这是库拉索队史世界杯第一球，即使输球，也会被记住。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 31.21,
+      "end_seconds": 42.5,
+      "duration_seconds": 11.29,
+      "narration": "之后德国在补水暂停后重新调整节奏。哈弗茨、穆西亚拉、翁达夫，还有年轻的布朗，都参与了进球浪潮。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 42.5,
+      "end_seconds": 53.85,
+      "duration_seconds": 11.35,
+      "narration": "七比一不只是比分，更是德国阵容厚度的展示。库拉索有勇气，德国有完成度，这场比赛两边都有故事。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 6.59,
+      "duration_seconds": 6.59,
+      "narration": "Germany have hit seven! A seven-one win over Curacao gave Group E an explosive opening statement."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 6.59,
+      "end_seconds": 14.09,
+      "duration_seconds": 7.5,
+      "narration": "Felix Nmecha opened the scoring in the sixth minute, with Germany loading the center and reacting first to loose balls."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 14.09,
+      "end_seconds": 25.07,
+      "duration_seconds": 10.98,
+      "narration": "But in the twenty-first minute, Livano Comenencia equalized. Curacao scored their first ever World Cup goal, a moment that survives even in defeat."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 25.07,
+      "end_seconds": 36.0,
+      "duration_seconds": 10.93,
+      "narration": "Germany then reset after the hydration break. Kai Havertz, Jamal Musiala, Deniz Undav and Nathaniel Brown all helped turn control into a rout."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 36.0,
+      "end_seconds": 45.0,
+      "duration_seconds": 9.0,
+      "narration": "The scoreline says dominance, but the story has two sides. Germany showed depth. Curacao showed courage and made history."
+    }
+  ]
+}

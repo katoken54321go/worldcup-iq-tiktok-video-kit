@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.24,
+      "duration_seconds": 10.24,
+      "narration": "カナダ、ついにワールドカップ初勝利です！ カタールを六対ゼロで圧倒し、ジョナサン・デイヴィッドがハットトリックを達成しました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.24,
+      "end_seconds": 20.79,
+      "duration_seconds": 10.55,
+      "narration": "十六分にサイル・ラリンが先制。そこからデイヴィッドが前半に二発。こぼれ球への反応と、ゴール前の冷静さが光りました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.79,
+      "end_seconds": 31.48,
+      "duration_seconds": 10.69,
+      "narration": "六十四分にネイサン・サリバ、七十五分にオウンゴール。そして九十分プラス二分、デイヴィッドが三点目を押し込みます。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 31.48,
+      "end_seconds": 43.29,
+      "duration_seconds": 11.81,
+      "narration": "カナダはシュート三十二本、枠内十本、xG四点四六。開催国の歴史的勝利です。ただし、コネの負傷は本当に心配です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.44,
+      "duration_seconds": 9.44,
+      "narration": "加拿大终于拿到世界杯首胜！他们六比零大胜卡塔尔，乔纳森·戴维完成帽子戏法。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.44,
+      "end_seconds": 19.77,
+      "duration_seconds": 10.33,
+      "narration": "第十六分钟，赛尔·拉林先开纪录。随后戴维在上半场连进两球，禁区里的反应速度非常关键。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.77,
+      "end_seconds": 30.7,
+      "duration_seconds": 10.93,
+      "narration": "第六十四分钟，内森·萨利巴扩大比分。第七十五分钟出现乌龙球。补时阶段，戴维打进第三球。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 30.7,
+      "end_seconds": 42.0,
+      "duration_seconds": 11.3,
+      "narration": "加拿大全场三十二脚射门，十次射正，xG达到四点四六。东道主值得祝贺，但科内受伤令人担心。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.1,
+      "duration_seconds": 8.1,
+      "narration": "Canada have their first ever World Cup win! A six nil statement over Qatar, powered by a Jonathan David hat trick."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.1,
+      "end_seconds": 16.44,
+      "duration_seconds": 8.34,
+      "narration": "Cyle Larin opened the scoring in the sixteenth minute. Then David struck twice before halftime, reacting quickest inside the box."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.44,
+      "end_seconds": 23.08,
+      "duration_seconds": 6.64,
+      "narration": "Nathan Saliba made it four, an own goal followed, and David completed the hat trick in stoppage time."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.08,
+      "end_seconds": 33.33,
+      "duration_seconds": 10.25,
+      "narration": "Canada finished with thirty two shots, ten on target, and four point four six expected goals. Historic win, but Ismael Kone's injury is the concern."
+    }
+  ]
+}

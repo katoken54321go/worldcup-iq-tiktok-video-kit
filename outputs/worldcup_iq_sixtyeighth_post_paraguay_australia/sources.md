@@ -1,0 +1,3 @@
+- Guardian report: https://www.theguardian.com/football/2026/jun/26/australia-socceroos-paraguay-world-cup-2026-match-report
+- Guardian player ratings: https://www.theguardian.com/football/2026/jun/26/paraguay-australia-player-ratings-world-cup-group-d
+- ESPN final: https://www.espn.com/soccer/match/_/gameId/760469/australia-paraguay

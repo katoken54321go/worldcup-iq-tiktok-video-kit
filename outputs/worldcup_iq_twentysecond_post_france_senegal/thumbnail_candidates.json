@@ -1,0 +1,35 @@
+{
+  "japanese": {
+    "rule": "hero-first thumbnail: player/reaction image first, tactics after the hook",
+    "primary": "worldcup_iq_22_japanese_thumbnail.jpg",
+    "candidates": {
+      "primary": "worldcup_iq_22_japanese_thumbnail.jpg",
+      "score": "worldcup_iq_22_japanese_thumbnail_score.jpg",
+      "question": "worldcup_iq_22_japanese_thumbnail_question.jpg"
+    },
+    "hero_asset": "C:\\Users\\Kentaro Kato\\Documents\\Codex\\2026-06-08\\tiktok\\work\\match_assets\\worldcup_iq_22_france_senegal\\kylian_mbappe_france_cc_by_sa.jpg",
+    "hero_name": "KYLIAN MBAPPE"
+  },
+  "chinese": {
+    "rule": "hero-first thumbnail: player/reaction image first, tactics after the hook",
+    "primary": "worldcup_iq_22_chinese_thumbnail.jpg",
+    "candidates": {
+      "primary": "worldcup_iq_22_chinese_thumbnail.jpg",
+      "score": "worldcup_iq_22_chinese_thumbnail_score.jpg",
+      "question": "worldcup_iq_22_chinese_thumbnail_question.jpg"
+    },
+    "hero_asset": "C:\\Users\\Kentaro Kato\\Documents\\Codex\\2026-06-08\\tiktok\\work\\match_assets\\worldcup_iq_22_france_senegal\\kylian_mbappe_france_cc_by_sa.jpg",
+    "hero_name": "KYLIAN MBAPPE"
+  },
+  "english": {
+    "rule": "hero-first thumbnail: player/reaction image first, tactics after the hook",
+    "primary": "worldcup_iq_22_english_thumbnail.jpg",
+    "candidates": {
+      "primary": "worldcup_iq_22_english_thumbnail.jpg",
+      "score": "worldcup_iq_22_english_thumbnail_score.jpg",
+      "question": "worldcup_iq_22_english_thumbnail_question.jpg"
+    },
+    "hero_asset": "C:\\Users\\Kentaro Kato\\Documents\\Codex\\2026-06-08\\tiktok\\work\\match_assets\\worldcup_iq_22_france_senegal\\kylian_mbappe_france_cc_by_sa.jpg",
+    "hero_name": "KYLIAN MBAPPE"
+  }
+}

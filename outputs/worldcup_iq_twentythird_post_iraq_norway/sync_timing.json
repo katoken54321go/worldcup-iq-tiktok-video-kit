@@ -1,0 +1,113 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 10.84,
+      "duration_seconds": 10.84,
+      "narration": "ハーランド、ワールドカップ初登場でいきなり2発！ノルウェーがイラクを4対1で下し、強烈な開幕メッセージを叩き込みました。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 10.84,
+      "end_seconds": 21.63,
+      "duration_seconds": 10.79,
+      "narration": "前半29分、アーリング・ハーランドが先制。イラクも39分、アイメン・フセインが追いつき、試合は一度わからなくなります。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 21.63,
+      "end_seconds": 30.33,
+      "duration_seconds": 8.7,
+      "narration": "しかし43分、またしてもハーランド。前半のうちに勝ち越し、ノルウェーが主導権を握り返します。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 30.33,
+      "end_seconds": 38.67,
+      "duration_seconds": 8.34,
+      "narration": "後半は高さとセットプレー。レオ・エスティゴーが追加点、終盤にもオウンゴールで突き放しました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 38.67,
+      "end_seconds": 44.12,
+      "duration_seconds": 5.45,
+      "narration": "初戦からエースが2点。ノルウェーは、この大会の危険な存在です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 10.43,
+      "duration_seconds": 10.43,
+      "narration": "哈兰德世界杯首秀就梅开二度！挪威四比一击败伊拉克，第一场就打出了强烈存在感。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 10.43,
+      "end_seconds": 21.91,
+      "duration_seconds": 11.48,
+      "narration": "第29分钟，埃尔林·哈兰德先开纪录。伊拉克在第39分钟由艾曼·侯赛因扳平，比赛一度重新打开。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 21.91,
+      "end_seconds": 29.51,
+      "duration_seconds": 7.6,
+      "narration": "但第43分钟，又是哈兰德完成进球。挪威在半场结束前重新拿回领先。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 29.51,
+      "end_seconds": 39.19,
+      "duration_seconds": 9.68,
+      "narration": "下半场，挪威继续利用高度和定位球。厄斯蒂高德扩大比分，最后又靠乌龙球锁定胜局。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 39.19,
+      "end_seconds": 46.15,
+      "duration_seconds": 6.96,
+      "narration": "首战两球的哈兰德，让挪威从第一天起就变得非常危险。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 8.1,
+      "duration_seconds": 8.1,
+      "narration": "Haaland announces himself on the World Cup stage! Norway beat Iraq four-one, and Erling Haaland scored twice on his tournament debut."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 8.1,
+      "end_seconds": 17.93,
+      "duration_seconds": 9.83,
+      "narration": "In the 29th minute, Haaland opened the scoring. Iraq answered in the 39th through Aymen Hussein, and suddenly the game was alive again."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 17.93,
+      "end_seconds": 25.43,
+      "duration_seconds": 7.5,
+      "narration": "But in the 43rd minute, Haaland struck once more. Norway went into halftime back in front, with control restored."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 25.43,
+      "end_seconds": 32.98,
+      "duration_seconds": 7.55,
+      "narration": "After the break, Norway leaned on height and set pieces. Leo Ostigard added the third, and a late own goal sealed it."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 32.98,
+      "end_seconds": 38.04,
+      "duration_seconds": 5.06,
+      "narration": "Two goals in game one. Norway have arrived as a team nobody should ignore."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+- Guardian report: https://www.theguardian.com/football/live/2026/jun/24/morocco-v-haiti-world-cup-2026-live
+- ESPN report: https://www.espn.com/soccer/report/_/gameId/760464
+- The Analyst stats: https://theanalyst.com/articles/morocco-vs-haiti-stats-world-cup-2026
+- Ismael Saibari image: https://commons.wikimedia.org/wiki/File:Ismael_Saibari.jpg

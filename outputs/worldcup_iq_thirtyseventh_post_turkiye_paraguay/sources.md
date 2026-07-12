@@ -1,0 +1,4 @@
+- Guardian live report: https://www.theguardian.com/football/live/2026/jun/20/fifa-world-cup-2026-live-turkey-v-paraguay-updates-tur-vs-par-group-d-match-score-latest
+- Al Jazeera/AFP report: https://www.aljazeera.com/sports/2026/6/20/turkiye-knocked-out-of-world-cup-2026-after-1-0-defeat-to-10-man-paraguay
+- AP via Fox 13 Seattle: https://www.fox13seattle.com/sports/paraguay-beat-turkey-1-0-us-wins-group-world-cup
+- Matias Galarza image: https://commons.wikimedia.org/wiki/File:Mat%C3%ADas_Galarza_-_Brasileir%C3%A3o_S%C3%A9rie_A-_Bragantino_4_x_2_Coritiba_-_52150854647_(cropped).jpg

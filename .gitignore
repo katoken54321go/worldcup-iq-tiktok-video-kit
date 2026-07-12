@@ -16,3 +16,12 @@ work/create_github_repo_from_credential.py
 *.log
 *.mp3
 *.m4a
+
+# Rendered videos are reproducible and quickly make the repository too large.
+outputs/**/*.mp4
+
+# Local visual QA scratch files. Final QA contact sheets under outputs remain tracked.
+work/qa_*.jpg
+work/en_report*_frame_*.jpg
+work/growth_thumbnail_smoke/
+work/qa_day10_other_actual/

@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.54,
+      "duration_seconds": 9.54,
+      "narration": "エムバペ、代表百試合目で二発です！フランスがイラクを三対ゼロで下し、決勝トーナメント進出を決めました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.54,
+      "end_seconds": 17.74,
+      "duration_seconds": 8.2,
+      "narration": "十四分、いきなりエムバペが先制。節目の試合で、いきなり主役になるあたりがスターです。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.74,
+      "end_seconds": 26.13,
+      "duration_seconds": 8.39,
+      "narration": "五十四分にもエムバペ。左サイドの加速とゴール前の冷静さで、イラク守備を押し下げ続けました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.13,
+      "end_seconds": 35.13,
+      "duration_seconds": 9.0,
+      "narration": "六十六分にはウスマン・デンベレも追加点。雨の中でも崩れなかったフランス、二連勝で堂々の突破です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.35,
+      "duration_seconds": 9.35,
+      "narration": "姆巴佩国家队第一百场完成双响！法国三比零击败伊拉克，提前进入淘汰赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.35,
+      "end_seconds": 17.79,
+      "duration_seconds": 8.44,
+      "narration": "第十四分钟，姆巴佩先拔头筹。在这样的里程碑比赛里，他又一次成为主角。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.79,
+      "end_seconds": 27.47,
+      "duration_seconds": 9.68,
+      "narration": "第54分钟，姆巴佩再次破门。左路速度和门前冷静，让伊拉克防线一直承受压力。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.47,
+      "end_seconds": 35.53,
+      "duration_seconds": 8.06,
+      "narration": "第66分钟，登贝莱也取得进球。法国两连胜晋级，强队气质非常稳定。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.33,
+      "duration_seconds": 7.33,
+      "narration": "Mbappe marks his 100th France appearance with two goals! France beat Iraq three nil and move into the knockouts."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.33,
+      "end_seconds": 12.62,
+      "duration_seconds": 5.29,
+      "narration": "The first arrived in the 14th minute, a perfect way to start a milestone match."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 12.62,
+      "end_seconds": 21.56,
+      "duration_seconds": 8.94,
+      "narration": "Then in the 54th, Mbappe struck again. The left channel, the acceleration, the calm finish, it was all there."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.56,
+      "end_seconds": 29.53,
+      "duration_seconds": 7.97,
+      "narration": "Ousmane Dembele added the third in the 66th minute. France have two wins, a clean sheet, and a place in the Round of 32."
+    }
+  ]
+}

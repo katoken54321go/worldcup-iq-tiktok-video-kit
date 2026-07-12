@@ -1,0 +1,3 @@
+- Guardian report: https://www.theguardian.com/football/2026/jul/04/colombia-ghana-world-cup-2026-last-32-match-report
+- Fox highlights: https://www.foxsports.com/watch/fmc-0byh8frn88s7uuce
+- Jhon Arias image: https://commons.wikimedia.org/wiki/File:Jhon_Arias_(2024).jpg

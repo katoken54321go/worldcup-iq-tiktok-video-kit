@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.09,
+      "duration_seconds": 10.09,
+      "narration": "南アフリカ、史上初の決勝トーナメント進出です！韓国を一対ゼロで下し、グループA二位突破を決めました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.09,
+      "end_seconds": 19.73,
+      "duration_seconds": 9.64,
+      "narration": "六十三分、タペロ・マセコが左足で決勝点。モレミのパスから、南アフリカが一気に歴史を引き寄せます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.73,
+      "end_seconds": 27.93,
+      "duration_seconds": 8.2,
+      "narration": "韓国はボールを持ち、終盤にはソン・フンミンも投入しましたが、最後の崩しが届きません。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.93,
+      "end_seconds": 38.08,
+      "duration_seconds": 10.15,
+      "narration": "開催国の一角だった南アフリカが、初めてのノックアウトへ。これは国全体を揺らす、大きな勝利です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.0,
+      "duration_seconds": 7.0,
+      "narration": "南非创造历史！一比零击败韩国，第一次进入世界杯淘汰赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.0,
+      "end_seconds": 16.23,
+      "duration_seconds": 9.23,
+      "narration": "第63分钟，塔佩洛 马塞科左脚破门。莫雷米的传球，直接改变了小组形势。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.23,
+      "end_seconds": 25.12,
+      "duration_seconds": 8.89,
+      "narration": "韩国虽然控制球权，最后阶段也换上孙兴慜，但始终没有打进扳平球。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.12,
+      "end_seconds": 32.78,
+      "duration_seconds": 7.66,
+      "narration": "南非以A组第二晋级。这不仅是一场胜利，也是球队历史上最重要的时刻之一。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.19,
+      "duration_seconds": 7.19,
+      "narration": "South Africa make history! A one nil win over Korea Republic sends them to the knockouts for the first time."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.19,
+      "end_seconds": 14.02,
+      "duration_seconds": 6.83,
+      "narration": "The breakthrough came in the 63rd minute, when Thapelo Maseko finished from Tshepang Moremi's pass."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.02,
+      "end_seconds": 21.3,
+      "duration_seconds": 7.28,
+      "narration": "Korea had possession and pushed late, including Son Heung-min off the bench, but the final action was missing."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.3,
+      "end_seconds": 28.02,
+      "duration_seconds": 6.72,
+      "narration": "South Africa finish second in Group A. This is a landmark World Cup moment for the team and the country."
+    }
+  ]
+}

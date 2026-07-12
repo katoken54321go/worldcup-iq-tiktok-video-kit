@@ -1,0 +1,4 @@
+- U.S. Soccer match recap: https://www.ussoccer.com/stories/2026/06/usmnt/match-recap-highlights-vs-australia-world-cup-knockout-advance
+- Al Jazeera/Reuters report: https://www.aljazeera.com/sports/2026/6/19/usa-beat-australia-2-0-to-book-knockout-spot-at-world
+- Guardian live report: https://www.theguardian.com/football/live/2026/jun/19/usa-v-australia-world-cup-2026-live
+- Alex Freeman image: https://commons.wikimedia.org/wiki/File:Alex_Freeman_USMNT_v_Belgium_Mar_28_2026-59_(cropped).jpg

@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.69,
+      "duration_seconds": 10.69,
+      "narration": "コベルがスイスを救いました！スイス対コロンビアは百二十分ゼロ対ゼロ、PK四対三でスイスがベストエイト進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.69,
+      "end_seconds": 21.38,
+      "duration_seconds": 10.69,
+      "narration": "試合は最後まで張り詰めた神経戦。コロンビアは延長でクロスバー直撃の場面もありましたが、ゴールだけが遠い展開でした。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 21.38,
+      "end_seconds": 30.01,
+      "duration_seconds": 8.63,
+      "narration": "PK戦では、ダビンソン・サンチェスがバー。さらにクチョ・エルナンデスのキックを、グレゴール・コベルがビッグセーブします。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 30.01,
+      "end_seconds": 41.36,
+      "duration_seconds": 11.35,
+      "narration": "そして最後はルベン・バルガス。冷静に決め切って、スイスは一九五四年以来のワールドカップベストエイト。次はアルゼンチンです。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.35,
+      "duration_seconds": 9.35,
+      "narration": "科贝尔拯救瑞士！瑞士零比零哥伦比亚，点球大战四比三，瑞士进入世界杯八强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.35,
+      "end_seconds": 18.75,
+      "duration_seconds": 9.4,
+      "narration": "120分钟里，比赛始终紧张。哥伦比亚在加时阶段击中横梁，但双方都没能打破僵局。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.75,
+      "end_seconds": 28.65,
+      "duration_seconds": 9.9,
+      "narration": "点球大战中，达文森 桑切斯射中横梁，库乔 埃尔南德斯的点球又被格雷戈尔 科贝尔扑出。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.65,
+      "end_seconds": 41.15,
+      "duration_seconds": 12.5,
+      "narration": "最后，鲁本 巴尔加斯冷静罚进制胜点球。瑞士自1954年以来再次进入世界杯八强，下一轮面对阿根廷。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.68,
+      "duration_seconds": 9.68,
+      "narration": "Kobel sends Switzerland through! Switzerland nil, Colombia nil after one hundred twenty minutes, then four three to the Swiss on penalties."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.68,
+      "end_seconds": 18.81,
+      "duration_seconds": 9.13,
+      "narration": "This was tense from start to finish. Colombia had the bigger extra-time scare, even hitting the crossbar, but Switzerland stayed alive."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.81,
+      "end_seconds": 26.09,
+      "duration_seconds": 7.28,
+      "narration": "In the shootout, Davinson Sanchez hit the bar, then Gregor Kobel saved from Cucho Hernandez to swing the pressure."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.09,
+      "end_seconds": 36.7,
+      "duration_seconds": 10.61,
+      "narration": "Ruben Vargas converted the final kick, and Switzerland reach their first World Cup quarter-final since nineteen fifty four. Argentina are next."
+    }
+  ]
+}

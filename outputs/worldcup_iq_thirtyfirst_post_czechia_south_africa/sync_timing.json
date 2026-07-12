@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.9,
+      "duration_seconds": 9.9,
+      "narration": "南アフリカ、ぎりぎりで生き残りました！ チェコと一対一、テボホ・モコエナの八十三分PKで勝ち点一をつかみます。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.9,
+      "end_seconds": 17.93,
+      "duration_seconds": 8.03,
+      "narration": "チェコは六分、サディレクが裏へ抜けて先制。前半の入りは完全にチェコの時間でした。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.93,
+      "end_seconds": 28.31,
+      "duration_seconds": 10.38,
+      "narration": "しかし終盤、南アフリカのシュートが相手の手に当たりPKへ。モコエナが重圧の中で沈め、試合を振り出しに戻します。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.31,
+      "end_seconds": 38.63,
+      "duration_seconds": 10.32,
+      "narration": "内容は派手ではありません。ただ、この勝ち点一で両チームは最終戦へ望みをつなぎました。次は本当に落とせません。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.59,
+      "duration_seconds": 9.59,
+      "narration": "南非在最后阶段保住希望！一比一战平捷克，特博霍·莫科纳第八十三分钟点球扳平。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.59,
+      "end_seconds": 16.68,
+      "duration_seconds": 7.09,
+      "narration": "捷克第六分钟由萨迪莱克先进一球，开局阶段明显更主动。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.68,
+      "end_seconds": 26.12,
+      "duration_seconds": 9.44,
+      "narration": "但比赛末段，南非的射门造成禁区手球。莫科纳站上点球点，冷静命中，把比分追成一比一。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.12,
+      "end_seconds": 34.42,
+      "duration_seconds": 8.3,
+      "narration": "这场球不华丽，但这一分非常关键。两队都还有出线希望，最后一轮已经没有退路。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.64,
+      "duration_seconds": 7.64,
+      "narration": "South Africa are still alive! A one one draw with Czechia, rescued by Teboho Mokoena's eighty third minute penalty."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.64,
+      "end_seconds": 14.54,
+      "duration_seconds": 6.9,
+      "narration": "Czechia struck first in the sixth minute, when Michal Sadilek slid in the opener after a sharp early run."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.54,
+      "end_seconds": 23.62,
+      "duration_seconds": 9.08,
+      "narration": "But late on, a handball decision gave South Africa the lifeline. Mokoena stepped up, finished the penalty, and changed the group picture."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.62,
+      "end_seconds": 31.13,
+      "duration_seconds": 7.51,
+      "narration": "It was not a classic, but the point matters. Both teams now go into the final match with everything still on the line."
+    }
+  ]
+}

@@ -1,9 +1,11 @@
+import asyncio
 import json
 import math
 import os
 import re
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 from functools import lru_cache
@@ -33,6 +35,12 @@ KEY_FILE = ROOT / ".openai_key"
 
 W, H = 720, 1280
 FPS = 24
+
+EDGE_TTS_VOICES = {
+    "ja": "ja-JP-KeitaNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "en": "en-US-GuyNeural",
+}
 MODEL = "gpt-4o-mini-tts"
 VOICE = "cedar"
 VIDEO_SECONDS = 34.0
@@ -581,8 +589,10 @@ def create_tts_segments(key, lang, spec):
     if is_japanese_language_key(lang):
         validate_japanese_tts_pronunciations(tts_segments, f"{OUT_DIR.name} {lang} TTS")
     spec["tts_segments"] = tts_segments
+    spec["_tts_providers"] = []
     for scene_idx, text in enumerate(tts_segments):
         audio_path = OUT_DIR / f"_{lang}_scene_{scene_idx}.mp3"
+        provider = "openai"
         payload = {
             "model": MODEL,
             "voice": VOICE,
@@ -596,16 +606,46 @@ def create_tts_segments(key, lang, spec):
             headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
             method="POST",
         )
-        try:
-            with urllib.request.urlopen(req, timeout=180) as resp:
-                audio_path.write_bytes(resp.read())
-        except urllib.error.HTTPError as exc:
-            print(f"TTS request failed: HTTP {exc.code}", file=sys.stderr)
-            print(exc.read().decode("utf-8", errors="replace")[:1000], file=sys.stderr)
-            raise SystemExit(1)
+        for attempt in range(1, 4):
+            try:
+                with urllib.request.urlopen(req, timeout=240) as resp:
+                    audio_path.write_bytes(resp.read())
+                break
+            except urllib.error.HTTPError as exc:
+                body = exc.read().decode("utf-8", errors="replace")
+                if exc.code == 429 and "insufficient_quota" in body:
+                    print(f"OpenAI TTS quota exceeded; falling back to Edge TTS for {lang} scene {scene_idx + 1}", file=sys.stderr)
+                    create_edge_tts_segment(lang, text, audio_path)
+                    provider = "edge"
+                    break
+                print(f"TTS request failed: HTTP {exc.code}", file=sys.stderr)
+                print(body[:1000], file=sys.stderr)
+                raise SystemExit(1)
+            except (TimeoutError, OSError) as exc:
+                if attempt == 3:
+                    raise
+                wait_seconds = 4 * attempt
+                print(f"TTS request timed out for {lang} scene {scene_idx + 1}; retrying in {wait_seconds}s ({attempt}/3): {exc}", file=sys.stderr)
+                time.sleep(wait_seconds)
         paths.append(audio_path)
         durations.append(media_duration(ffmpeg, audio_path))
+        spec["_tts_providers"].append(provider)
     return paths, durations
+
+
+def create_edge_tts_segment(lang, text, audio_path):
+    try:
+        import edge_tts
+    except ImportError as exc:
+        raise RuntimeError("edge-tts is required for TTS fallback. Install with: python -m pip install edge-tts") from exc
+
+    voice = EDGE_TTS_VOICES.get(lang, EDGE_TTS_VOICES["en"])
+
+    async def _save():
+        communicate = edge_tts.Communicate(text, voice=voice, rate="+0%", volume="+0%")
+        await communicate.save(str(audio_path))
+
+    asyncio.run(_save())
 
 
 def concatenate_tts(lang, audio_paths):

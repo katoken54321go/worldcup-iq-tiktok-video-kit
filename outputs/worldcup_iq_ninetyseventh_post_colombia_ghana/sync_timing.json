@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.34,
+      "duration_seconds": 8.34,
+      "narration": "アリアスの一撃で、コロンビア突破です！ガーナを一対ゼロで破り、ベストじゅうろくへ進みました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.34,
+      "end_seconds": 16.61,
+      "duration_seconds": 8.27,
+      "narration": "じゅうよんふん、ルイス・スアレスの仕掛けからジョン・アリアスが決める。コロンビアが早い時間に先制します。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.61,
+      "end_seconds": 25.02,
+      "duration_seconds": 8.41,
+      "narration": "その後もコロンビアはシュート二十本。ガーナを押し込みながら、守備でも大きな決定機を作らせません。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 25.02,
+      "end_seconds": 32.56,
+      "duration_seconds": 7.54,
+      "narration": "派手なスコアではありませんが、勝ち切る強さがありました。次はスイスとのラウンドオブじゅうろくです。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.56,
+      "duration_seconds": 6.56,
+      "narration": "阿里亚斯一击制胜，哥伦比亚一比零击败加纳，进入世界杯十六强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.56,
+      "end_seconds": 15.38,
+      "duration_seconds": 8.82,
+      "narration": "第14分钟，路易斯 苏亚雷斯在边路制造机会，阿里亚斯完成终结，哥伦比亚早早领先。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.38,
+      "end_seconds": 23.94,
+      "duration_seconds": 8.56,
+      "narration": "此后哥伦比亚持续压制，全场完成20次射门，防守端也让加纳很难制造真正威胁。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.94,
+      "end_seconds": 31.02,
+      "duration_seconds": 7.08,
+      "narration": "比分只有一比零，但比赛控制力很强。哥伦比亚下一轮将面对瑞士。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.38,
+      "duration_seconds": 7.38,
+      "narration": "Arias sends Colombia through! A one nil win over Ghana takes Colombia into the Round of 16."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.38,
+      "end_seconds": 14.23,
+      "duration_seconds": 6.85,
+      "narration": "In the fourteenth minute, Luis Suarez created the opening, and Jhon Arias finished to give Colombia the lead."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.23,
+      "end_seconds": 20.91,
+      "duration_seconds": 6.68,
+      "narration": "From there, Colombia controlled the rhythm, producing twenty shots and keeping Ghana away from clear chances."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.91,
+      "end_seconds": 28.49,
+      "duration_seconds": 7.58,
+      "narration": "It was not a huge scoreline, but it was a mature knockout win. Next up, Colombia face Switzerland."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+- FIFA report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/australia-egypt-match-report-highlights
+- Al Jazeera report: https://www.aljazeera.com/sports/2026/7/3/egypt-beat-australia-on-penalties-to-win-first-world-cup-knockout-match
+- ABC/AP report: https://abcnews.com/Sports/wireStory/egypt-australia-head-penalty-shootout-world-cup-match-134453072
+- Mohamed Salah image: https://commons.wikimedia.org/wiki/File:Mo_Salah_2018.png

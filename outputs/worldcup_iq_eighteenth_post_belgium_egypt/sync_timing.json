@@ -1,0 +1,113 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 8.89,
+      "duration_seconds": 8.89,
+      "narration": "エジプト、勝利目前で惜しいドローです！ ベルギーと一対一、グループG初戦は熱い引き分けになりました。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 8.89,
+      "end_seconds": 19.82,
+      "duration_seconds": 10.93,
+      "narration": "十九分、エマム・アシュールが強烈な一撃。サラーも絡んだ形から、エジプトがワールドカップで初めてリードを奪います。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 19.82,
+      "end_seconds": 27.37,
+      "duration_seconds": 7.55,
+      "narration": "ベルギーは前半、ドクとトロサールが封じられ、攻撃の幅を作れませんでした。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 27.37,
+      "end_seconds": 38.35,
+      "duration_seconds": 10.98,
+      "narration": "流れを変えたのは六十六分のルカク投入。入った直後にゴール前へ走り込み、モハメド・ハニーのオウンゴールを誘発します。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 38.35,
+      "end_seconds": 47.01,
+      "duration_seconds": 8.66,
+      "narration": "ベルギーは救われた勝ち点一。エジプトは勝ち切りたかった勝ち点一。グループGは全チームが並びました！"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 9.54,
+      "duration_seconds": 9.54,
+      "narration": "埃及差一点赢下比利时！一比一的结果，让G组第一轮全部回到同一起点。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 9.54,
+      "end_seconds": 20.47,
+      "duration_seconds": 10.93,
+      "narration": "第十九分钟，埃马姆·阿舒尔打进精彩进球。萨拉赫参与进攻，埃及在世界杯上取得领先。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 20.47,
+      "end_seconds": 27.75,
+      "duration_seconds": 7.28,
+      "narration": "上半场比利时非常被动，多库和特罗萨德被限制，边路优势没有打出来。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 27.75,
+      "end_seconds": 37.24,
+      "duration_seconds": 9.49,
+      "narration": "第六十六分钟，卢卡库替补登场后立刻冲击禁区，造成穆罕默德·哈尼乌龙，比利时扳平比分。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 37.24,
+      "end_seconds": 45.35,
+      "duration_seconds": 8.11,
+      "narration": "比利时拿到救命一分，埃及错过历史性胜利。这个小组，悬念已经拉满。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 8.03,
+      "duration_seconds": 8.03,
+      "narration": "Egypt nearly stunned Belgium! A one-one draw in Seattle leaves Group G completely level after the opening round."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 8.03,
+      "end_seconds": 16.78,
+      "duration_seconds": 8.75,
+      "narration": "In the nineteenth minute, Emam Ashour struck first after a move involving Mohamed Salah, giving Egypt a famous World Cup lead."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 16.78,
+      "end_seconds": 25.02,
+      "duration_seconds": 8.24,
+      "narration": "Belgium struggled in the first half. Jeremy Doku and Leandro Trossard were contained, and the attack lost its width."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 25.02,
+      "end_seconds": 34.61,
+      "duration_seconds": 9.59,
+      "narration": "Then Romelu Lukaku came on in the sixty-sixth minute and immediately attacked the box, forcing Mohamed Hany into the own goal."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 34.61,
+      "end_seconds": 41.33,
+      "duration_seconds": 6.72,
+      "narration": "Belgium rescued a point. Egypt will feel they deserved all three. Group G is already wide open."
+    }
+  ]
+}

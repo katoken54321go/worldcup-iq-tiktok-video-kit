@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.0,
+      "duration_seconds": 10.0,
+      "narration": "二十八本撃っても、どうしても破れない！エクアドル対キュラソーはゼロ対ゼロ、主役は十五セーブのエロイ・ルームです。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.0,
+      "end_seconds": 19.64,
+      "duration_seconds": 9.64,
+      "narration": "エクアドルはボールを握り、何度もゴール前に迫りました。バレンシア、イェボア、次々とシュートを放ちます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.64,
+      "end_seconds": 29.18,
+      "duration_seconds": 9.54,
+      "narration": "しかし最後に立ちはだかったのがキュラソーの守護神、エロイ・ルーム。十五セーブという歴史的な数字でゴールを守り切りました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 29.18,
+      "end_seconds": 37.8,
+      "duration_seconds": 8.62,
+      "narration": "キュラソーはワールドカップ初の勝ち点。エクアドルは勝ち切れず、次のドイツ戦が一気に重くなりました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.79,
+      "duration_seconds": 10.79,
+      "narration": "二十八脚射门也破不了。厄瓜多尔零比零战平库拉索，真正的主角是完成十五次扑救的鲁姆。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.79,
+      "end_seconds": 18.63,
+      "duration_seconds": 7.84,
+      "narration": "厄瓜多尔掌控比赛，不断把球打进禁区，瓦伦西亚和队友一次次完成射门。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.63,
+      "end_seconds": 26.92,
+      "duration_seconds": 8.29,
+      "narration": "但库拉索门将鲁姆几乎挡下了一切。十五次扑救，这是足以被记住的一场门将表演。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.92,
+      "end_seconds": 36.78,
+      "duration_seconds": 9.86,
+      "narration": "库拉索拿到世界杯历史第一分。厄瓜多尔没有赢下这场球，下一轮对德国压力巨大。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.53,
+      "duration_seconds": 8.53,
+      "narration": "Twenty eight shots, zero goals! Ecuador against Curacao ends nil nil, because Eloy Room turned the night into a goalkeeper clinic."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.53,
+      "end_seconds": 17.61,
+      "duration_seconds": 9.08,
+      "narration": "Ecuador had the ball, the territory, and the chances. Valencia and Yeboah kept arriving, but the finish never came."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.61,
+      "end_seconds": 24.94,
+      "duration_seconds": 7.33,
+      "narration": "Room made fifteen saves, a historic World Cup performance, and dragged Curacao to the clean sheet."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.94,
+      "end_seconds": 33.46,
+      "duration_seconds": 8.52,
+      "narration": "Curacao earn their first ever World Cup point. Ecuador leave frustrated, and now the Germany match becomes massive."
+    }
+  ]
+}

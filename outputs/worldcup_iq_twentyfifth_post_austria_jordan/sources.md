@@ -1,0 +1,3 @@
+- https://www.fifa.com/en/match-centre/match/17/285023/289273/400021498
+- https://www.theguardian.com/football/live/2026/jun/17/fifa-world-cup-2026-live-austria-v-jordan-updates-aut-vs-jor-group-j-match-score-latest
+- https://www.foxsports.com/soccer/fifa-world-cup-men-austria-vs-jordan-jun-17-2026-game-boxscore-647632

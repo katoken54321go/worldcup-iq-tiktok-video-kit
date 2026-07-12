@@ -1,0 +1,4 @@
+- Guardian match report: https://www.theguardian.com/football/2026/jun/19/mexico-south-korea-world-cup-2026-group-a-match-report
+- Al Jazeera/AP report: https://www.aljazeera.com/sports/2026/6/19/mexico-beat-south-korea-1-0-become-first-team-to-reach-world-cup-knockouts
+- AP report: https://apnews.com/article/31e17a499d793f415c1214610b29ffb5
+- Luis Romo image: https://commons.wikimedia.org/wiki/File:Luis_Romo.png

@@ -1,0 +1,113 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 8.94,
+      "duration_seconds": 8.94,
+      "narration": "九十分、アマドが決めました！ コートジボワールがエクアドルを一対ゼロで下し、劇的な白星発進です。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 8.94,
+      "end_seconds": 17.28,
+      "duration_seconds": 8.34,
+      "narration": "前半はエクアドルにも大きなチャンス。クロスバーを叩く場面がありながら、最後の一押しを決め切れません。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 17.28,
+      "end_seconds": 25.67,
+      "duration_seconds": 8.39,
+      "narration": "コートジボワールは耐えながらも、枠内シュートで上回り、終盤まで勝つための形を残しました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 25.67,
+      "end_seconds": 33.41,
+      "duration_seconds": 7.74,
+      "narration": "そして九十分。途中出場のアマド・ディアロが、ボックス際の流れから低く冷静に決め切ります。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 33.41,
+      "end_seconds": 42.91,
+      "duration_seconds": 9.5,
+      "narration": "この一対ゼロは大きい。クリーンシート、終盤の勝負強さ、そしてグループEでの貴重な勝ち点三です！"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 9.54,
+      "duration_seconds": 9.54,
+      "narration": "第九十分钟，阿马德完成绝杀！科特迪瓦一比零击败厄瓜多尔，世界杯首战拿到三分。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 9.54,
+      "end_seconds": 20.04,
+      "duration_seconds": 10.5,
+      "narration": "上半场厄瓜多尔有机会，多次威胁球门，也有击中门框的场面，但最后一脚始终没有把握住。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 20.04,
+      "end_seconds": 29.39,
+      "duration_seconds": 9.35,
+      "narration": "科特迪瓦一边承受压力，一边保持反击威胁，射正次数也占优，比赛一直没有失控。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 29.39,
+      "end_seconds": 39.99,
+      "duration_seconds": 10.6,
+      "narration": "第九十分钟，替补登场的阿马德·迪亚洛接应进攻，冷静低射，完成决定比赛的一球。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 39.99,
+      "end_seconds": 47.96,
+      "duration_seconds": 7.97,
+      "narration": "一比零，零封，最后阶段绝杀。这是科特迪瓦在E组非常重要的开门红。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 7.84,
+      "duration_seconds": 7.84,
+      "narration": "Amad Diallo has won it at the death! Cote d'Ivoire beat Ecuador one nil with a dramatic ninetieth-minute winner."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 7.84,
+      "end_seconds": 14.19,
+      "duration_seconds": 6.35,
+      "narration": "Ecuador had the chances, including efforts off the woodwork, but they could not turn pressure into a goal."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 14.19,
+      "end_seconds": 20.97,
+      "duration_seconds": 6.78,
+      "narration": "Cote d'Ivoire survived those moments and kept a threat of their own, finishing with the better shots-on-target count."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.97,
+      "end_seconds": 28.9,
+      "duration_seconds": 7.93,
+      "narration": "Then came the ninetieth minute. Amad Diallo arrived from the bench and finished low and calm after a late move across the box."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.9,
+      "end_seconds": 37.3,
+      "duration_seconds": 8.4,
+      "narration": "One nil, clean sheet, three points. In Group E, this is exactly the kind of opener that can change the whole tournament."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+- FIFA match report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/scotland-brazil-match-report-highlights
+- Al Jazeera live report: https://www.aljazeera.com/sports/liveblog/2026/6/24/scotland-vs-brazil-live-world-cup-2026
+- ESPN report: https://www.espn.com/soccer/report/_/gameId/760465
+- Vinicius Junior image: https://commons.wikimedia.org/wiki/File:Vinicius_Junior_2018.jpg

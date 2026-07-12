@@ -1,0 +1,113 @@
+{
+  "ja": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 8.29,
+      "duration_seconds": 8.29,
+      "narration": "イラン対ニュージーランドは、撃ち合いの二対二です！ グループGは最後まで熱い展開になりました。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 8.29,
+      "end_seconds": 15.53,
+      "duration_seconds": 7.24,
+      "narration": "ニュージーランドはイーライ・ジャストが二得点。クリス・ウッドのサポートも効き、二度リードを奪います。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 15.53,
+      "end_seconds": 23.51,
+      "duration_seconds": 7.98,
+      "narration": "それでもイランは折れません。ラミン・レザイアンが一度目の同点弾を決め、試合を戻しました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 23.51,
+      "end_seconds": 32.14,
+      "duration_seconds": 8.63,
+      "narration": "さらに後半、モハマド・モヘビがヘディングで再び同点。イランが二度追いつく粘りを見せます。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 32.14,
+      "end_seconds": 39.75,
+      "duration_seconds": 7.61,
+      "narration": "ベルギー対エジプトも引き分け。グループGは全チーム勝ち点一で、次戦が一気に重要になりました！"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 7.84,
+      "duration_seconds": 7.84,
+      "narration": "伊朗和新西兰踢出疯狂的二比二！G组第一轮，悬念彻底拉满。"
+    },
+    {
+      "scene": 1,
+      "start_seconds": 7.84,
+      "end_seconds": 15.48,
+      "duration_seconds": 7.64,
+      "narration": "新西兰两次领先，伊莱·贾斯特完成梅开二度，创造了球队世界杯历史。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 15.48,
+      "end_seconds": 22.62,
+      "duration_seconds": 7.14,
+      "narration": "克里斯·伍德也非常关键，两次送出助攻，在前场成为稳定支点。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 22.62,
+      "end_seconds": 30.86,
+      "duration_seconds": 8.24,
+      "narration": "但伊朗没有放弃。雷扎伊安先扳平一次，莫哈马德·莫赫比下半场头球再次追平。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 30.86,
+      "end_seconds": 38.18,
+      "duration_seconds": 7.32,
+      "narration": "比利时和埃及也是平局。G组四支球队全部一分，下一轮会非常关键。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 7.6,
+      "duration_seconds": 7.6,
+      "narration": "Four goals, no winner! Iran and New Zealand produced a thrilling two-two draw in Group G."
+    },
+    {
+      "scene": 1,
+      "start_seconds": 7.6,
+      "end_seconds": 13.44,
+      "duration_seconds": 5.84,
+      "narration": "New Zealand led twice through Eli Just, who scored a historic World Cup brace for the All Whites."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 13.44,
+      "end_seconds": 19.28,
+      "duration_seconds": 5.84,
+      "narration": "Chris Wood was the platform, assisting both goals and giving New Zealand a clear attacking outlet."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.28,
+      "end_seconds": 26.47,
+      "duration_seconds": 7.19,
+      "narration": "Iran answered twice. Ramin Rezaeian equalized first, then Mohammad Mohebi headed in the second response."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.47,
+      "end_seconds": 33.79,
+      "duration_seconds": 7.32,
+      "narration": "Belgium and Egypt also drew, so every team in Group G sits on one point. The next round is massive."
+    }
+  ]
+}

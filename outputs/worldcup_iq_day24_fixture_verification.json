@@ -1,0 +1,27 @@
+{
+  "date_jst": "2026-06-27",
+  "expected_fixtures": [
+    "CAPE VERDE v SAUDI ARABIA",
+    "EGYPT v IRAN",
+    "NEW ZEALAND v BELGIUM",
+    "NORWAY v FRANCE",
+    "SENEGAL v IRAQ",
+    "URUGUAY v SPAIN"
+  ],
+  "actual_fixtures": [
+    "NORWAY v FRANCE",
+    "SENEGAL v IRAQ",
+    "CAPE VERDE v SAUDI ARABIA",
+    "URUGUAY v SPAIN",
+    "EGYPT v IRAN",
+    "NEW ZEALAND v BELGIUM"
+  ],
+  "rule": "generation aborts if actual_fixtures do not exactly match expected_fixtures",
+  "primary_sources": [
+    "https://www.sportsnet.ca/fifa-world-cup/article/world-cup-daily-cape-verde-keeps-dreaming/",
+    "https://www.oceaniafootball.com/all-whites-eliminated-while-cape-verde-make-historic-progression/",
+    "https://www.skysports.com/football/news/12098/13556680/world-cup-2026-senegal-5-0-iraq-ismaila-sarr-iliman-ndiaye-score-as-lions-of-teranga-move-closer-to-knockout-stages",
+    "https://www.theguardian.com/football/2026/jun/27/egypt-iran-world-cup-group-g-match-report",
+    "https://www.theguardian.com/football/live/2026/jun/27/fifa-world-cup-2026-live-new-zealand-v-belgium-updates-nzl-vs-bel-group-g-match-score-latest"
+  ]
+}

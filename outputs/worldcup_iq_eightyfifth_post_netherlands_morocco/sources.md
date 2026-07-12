@@ -1,0 +1,3 @@
+- Guardian live report: https://www.theguardian.com/football/live/2026/jun/29/netherlands-v-morocco-world-cup-2026-last-32-live
+- The Times live report: https://www.thetimes.com/sport/football/world-cup/article/world-cup-2026-latest-news-live-scores-team-updates-brazil-japan-germany-netherlands-gcz6mv0mm
+- Ismael Saibari image: https://commons.wikimedia.org/wiki/File:Ismael_Saibari.jpg

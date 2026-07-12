@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.5,
+      "duration_seconds": 7.5,
+      "narration": "イングランド、苦しみながらも首位突破です！ パナマを二対ゼロ、主役はジュード・ベリンガムでした。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.5,
+      "end_seconds": 15.53,
+      "duration_seconds": 8.03,
+      "narration": "前半は重い展開。それでも六十二分、サカのコーナーからベリンガムが低いボレーを突き刺します。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.53,
+      "end_seconds": 24.06,
+      "duration_seconds": 8.53,
+      "narration": "さらに六十七分、ケインがヘディングで追加点。イングランド男子のワールドカップ最多得点記録も更新しました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.06,
+      "end_seconds": 32.46,
+      "duration_seconds": 8.4,
+      "narration": "内容には課題もありますが、結果は首位通過。次はDRコンゴ、ここからが本当の勝負です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.09,
+      "duration_seconds": 7.09,
+      "narration": "英格兰拿到小组第一！二比零击败巴拿马，贝林厄姆再次站出来。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.09,
+      "end_seconds": 15.57,
+      "duration_seconds": 8.48,
+      "narration": "上半场局面并不顺，但第六十二分钟，萨卡角球制造机会，贝林厄姆低射破门。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.57,
+      "end_seconds": 22.21,
+      "duration_seconds": 6.64,
+      "narration": "五分钟后，凯恩头球扩大比分，也刷新英格兰男子世界杯进球纪录。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.21,
+      "end_seconds": 29.96,
+      "duration_seconds": 7.75,
+      "narration": "表现仍有需要提高的地方，但结果足够关键。英格兰下一轮面对刚果民主共和国。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.0,
+      "duration_seconds": 7.0,
+      "narration": "England are through as Group L winners! A two-nil win over Panama was unlocked by Jude Bellingham."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.0,
+      "end_seconds": 14.19,
+      "duration_seconds": 7.19,
+      "narration": "The first half was slow, but in the sixty second minute, Bellingham guided in a low volley from Bukayo Saka's corner."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.19,
+      "end_seconds": 20.59,
+      "duration_seconds": 6.4,
+      "narration": "Five minutes later, Harry Kane headed in the second and became England's leading men's World Cup scorer."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.59,
+      "end_seconds": 27.74,
+      "duration_seconds": 7.15,
+      "narration": "The performance was not perfect, but the result is clear. England top the group and face DR Congo next."
+    }
+  ]
+}

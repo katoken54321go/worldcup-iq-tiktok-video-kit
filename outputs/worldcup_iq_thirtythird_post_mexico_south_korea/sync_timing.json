@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.23,
+      "duration_seconds": 9.23,
+      "narration": "メキシコ、決勝トーナメント一番乗りです！ 韓国を一対ゼロで下し、開催国がグループA突破を決めました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.23,
+      "end_seconds": 18.41,
+      "duration_seconds": 9.18,
+      "narration": "五十分、韓国GKがこぼしたボールをルイス・ロモが逃しません。派手ではなくても、勝負を決める一撃です。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 18.41,
+      "end_seconds": 27.71,
+      "duration_seconds": 9.3,
+      "narration": "終盤は韓国も押し込みましたが、メキシコのランヘルがビッグセーブ。最後まで無失点で守り切りました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.71,
+      "end_seconds": 36.47,
+      "duration_seconds": 8.76,
+      "narration": "これでメキシコは二連勝、二試合連続クリーンシート。ホームの熱量をそのままに、ラウンド32へ進みます。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.58,
+      "duration_seconds": 8.58,
+      "narration": "墨西哥成为本届世界杯第一支晋级淘汰赛的球队！他们一比零击败韩国。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.58,
+      "end_seconds": 19.78,
+      "duration_seconds": 11.2,
+      "narration": "第五十分钟，韩国门将脱手，路易斯·罗莫抓住机会补射破门。这不是华丽进攻，却是决定比赛的一球。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.78,
+      "end_seconds": 28.77,
+      "duration_seconds": 8.99,
+      "narration": "比赛最后阶段，韩国加强进攻，但墨西哥门将兰赫尔做出关键扑救，守住零封。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 28.77,
+      "end_seconds": 37.07,
+      "duration_seconds": 8.3,
+      "narration": "墨西哥两连胜，两场比赛没有丢球。东道主的气势已经进入淘汰赛。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.19,
+      "duration_seconds": 7.19,
+      "narration": "Mexico are the first team through! A one nil win over South Korea sends the co-hosts into the Round of thirty two."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.19,
+      "end_seconds": 15.53,
+      "duration_seconds": 8.34,
+      "narration": "In the fiftieth minute, a loose ball spilled by the Korean goalkeeper fell to Luis Romo. He reacted first and scored the winner."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.53,
+      "end_seconds": 22.67,
+      "duration_seconds": 7.14,
+      "narration": "South Korea pushed late, but Raul Rangel made the saves Mexico needed. The clean sheet survived."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 22.67,
+      "end_seconds": 29.82,
+      "duration_seconds": 7.15,
+      "narration": "Two games, two wins, no goals conceded. Mexico have not been spectacular, but they have been ruthless."
+    }
+  ]
+}

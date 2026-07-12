@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.04,
+      "duration_seconds": 9.04,
+      "narration": "エムバペ、重圧を撃ち抜きました！パラグアイ対フランスは、七十分のPK一発でフランスがベストエイト進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.04,
+      "end_seconds": 20.28,
+      "duration_seconds": 11.24,
+      "narration": "決定機になったのは七十分。デジレ・ドゥエがエリア内で倒され、確認の末にPK。キリアン・エムバペが冷静に沈めました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.28,
+      "end_seconds": 30.61,
+      "duration_seconds": 10.33,
+      "narration": "フランスは保持率七十六パーセント、シュート十五本、コーナー十二本。押し込み続けましたが、流れの中では最後まで苦しみました。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 30.61,
+      "end_seconds": 42.87,
+      "duration_seconds": 12.26,
+      "narration": "パラグアイの守備と粘りも見事でした。ただ、最後に違いを作るのがエムバペ。次はモロッコ、ここからさらに熱くなります。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 11.94,
+      "duration_seconds": 11.94,
+      "narration": "姆巴佩顶住压力！巴拉圭零比一法国，第70分钟的点球成为全场唯一进球，法国进入八强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 11.94,
+      "end_seconds": 21.98,
+      "duration_seconds": 10.04,
+      "narration": "关键时刻来自第70分钟。杜埃在禁区内被放倒，经过确认后判罚点球，姆巴佩冷静命中。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 21.98,
+      "end_seconds": 33.08,
+      "duration_seconds": 11.1,
+      "narration": "法国全场控球76%，完成15次射门，还有12个角球。优势很明显，但运动战最后一击并不顺畅。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 33.08,
+      "end_seconds": 43.04,
+      "duration_seconds": 9.96,
+      "narration": "巴拉圭的防守和韧性值得尊重。法国晋级，但问题也存在。下一轮面对摩洛哥，强度只会更高。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.03,
+      "duration_seconds": 8.03,
+      "narration": "Mbappe handled the pressure! Paraguay nil, France one, and a seventieth minute penalty sends France into the quarter-finals."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.03,
+      "end_seconds": 15.91,
+      "duration_seconds": 7.88,
+      "narration": "The decisive moment came when Desire Doue went down in the box. After the check, Kylian Mbappe stepped up and converted."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.91,
+      "end_seconds": 24.9,
+      "duration_seconds": 8.99,
+      "narration": "France had seventy six percent possession, fifteen shots, and twelve corners. The control was real, but the final action was hard work."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.9,
+      "end_seconds": 33.76,
+      "duration_seconds": 8.86,
+      "narration": "Paraguay made this tense and uncomfortable, but France survive. Next up, Morocco, and that quarter-final is going to be fierce."
+    }
+  ]
+}

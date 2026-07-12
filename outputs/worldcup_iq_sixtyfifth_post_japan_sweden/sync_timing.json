@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 9.04,
+      "duration_seconds": 9.04,
+      "narration": "日本代表、価値ある勝ち点一で決勝トーナメント進出です！ スウェーデンと一対一、苦しい時間を耐え切りました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 9.04,
+      "end_seconds": 19.18,
+      "duration_seconds": 10.14,
+      "narration": "ごじゅうろっぷん、まえだ だいぜんが連動した崩しに走り込み、先制ゴール。日本らしいテンポと背後への動きが出ました。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 19.18,
+      "end_seconds": 30.21,
+      "duration_seconds": 11.03,
+      "narration": "しかし六十一分、スウェーデンのエランガが強烈な一撃。わずか五分で同点に追いつかれ、試合は一気に緊迫します。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 30.21,
+      "end_seconds": 39.52,
+      "duration_seconds": 9.31,
+      "narration": "終盤はすずき ざいおんのビッグセーブが光りました。日本はグループ二位で突破、次はさらに大きな挑戦です。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.6,
+      "duration_seconds": 7.6,
+      "narration": "日本队拿到关键一分！一比一战平瑞典，成功进入世界杯淘汰赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.6,
+      "end_seconds": 15.53,
+      "duration_seconds": 7.93,
+      "narration": "第五十六分钟，前田大然插上完成破门，日本用速度和连动打出优势。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.53,
+      "end_seconds": 23.17,
+      "duration_seconds": 7.64,
+      "narration": "但第六十一分钟，埃兰加用一脚精彩远射扳平比分，瑞典也锁住晋级资格。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.17,
+      "end_seconds": 32.22,
+      "duration_seconds": 9.05,
+      "narration": "最后阶段，铃木彩艳做出关键扑救。日本小组第二出线，下一轮是真正的大考。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 5.24,
+      "duration_seconds": 5.24,
+      "narration": "Japan are through! A one-one draw with Sweden gives them the point they needed."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 5.24,
+      "end_seconds": 13.22,
+      "duration_seconds": 7.98,
+      "narration": "In the fifty sixth minute, Daizen Maeda finished a flowing move, turning Japan's speed and timing into the opening goal."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.22,
+      "end_seconds": 20.46,
+      "duration_seconds": 7.24,
+      "narration": "Five minutes later, Anthony Elanga struck back for Sweden with a brilliant shot, and the pressure returned immediately."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.46,
+      "end_seconds": 29.17,
+      "duration_seconds": 8.71,
+      "narration": "Late on, Zion Suzuki made the save Japan needed. One point, second place, and a knockout match ahead."
+    }
+  ]
+}

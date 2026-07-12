@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.55,
+      "duration_seconds": 7.55,
+      "narration": "イングランド、七十九パーセント支配でもゴールなしです！ガーナがゼロ対ゼロで耐え切りました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.55,
+      "end_seconds": 16.95,
+      "duration_seconds": 9.4,
+      "narration": "イングランドは十九本のシュートを放ち、ボールをほぼ握り続けます。それでも最後の崩しが足りません。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.95,
+      "end_seconds": 27.04,
+      "duration_seconds": 10.09,
+      "narration": "マーク・グエイは百二十六本のパスを成功。記録的な数字ですが、前線を決定的に動かす一手には届きませんでした。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.04,
+      "end_seconds": 36.04,
+      "duration_seconds": 9.0,
+      "narration": "終盤にはハリー・ケインにも大きなチャンス。ただ、ガーナの集中力は切れず、グループLは一気に難しくなりました。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.9,
+      "duration_seconds": 6.9,
+      "narration": "英格兰接近七十九控球，却没有进球！加纳零比零守住平局。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.9,
+      "end_seconds": 14.33,
+      "duration_seconds": 7.43,
+      "narration": "英格兰完成十九脚射门，也长时间控制球权，但最后一传始终不够锐利。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 14.33,
+      "end_seconds": 23.08,
+      "duration_seconds": 8.75,
+      "narration": "马克 格伊完成一百二十六次成功传球，数据非常惊人，但没有真正打穿加纳防线。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.08,
+      "end_seconds": 31.43,
+      "duration_seconds": 8.35,
+      "narration": "最后阶段凯恩也错过机会。加纳守住一分，L组形势一下变得更复杂。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.43,
+      "duration_seconds": 7.43,
+      "narration": "England had almost 79 percent possession and still no goal! Ghana hold them nil nil in Boston."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.43,
+      "end_seconds": 15.22,
+      "duration_seconds": 7.79,
+      "narration": "England took 19 shots and controlled the ball for long spells, but the final pass and final finish were missing."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.22,
+      "end_seconds": 23.46,
+      "duration_seconds": 8.24,
+      "narration": "Marc Guehi completed 126 passes, a huge World Cup number, but the possession did not truly pierce Ghana's block."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 23.46,
+      "end_seconds": 30.23,
+      "duration_seconds": 6.77,
+      "narration": "Harry Kane had a late chance, but Ghana stayed locked in. Group L is now much more complicated."
+    }
+  ]
+}

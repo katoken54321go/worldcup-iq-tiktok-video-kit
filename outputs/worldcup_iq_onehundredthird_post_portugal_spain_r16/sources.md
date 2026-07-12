@@ -1,0 +1,4 @@
+- FIFA match report: https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/portugal-spain-match-report-highlights
+- Al Jazeera live report: https://www.aljazeera.com/sports/liveblog/2026/7/6/portugal-vs-spain-live-fifa-world-cup-2026-round-of-16
+- Guardian feature: https://www.theguardian.com/football/2026/jul/06/mikel-merino-spain-world-cup-winner-portugal
+- Mikel Merino photo: https://commons.wikimedia.org/wiki/File:Spain_football_team_in_2025_Mikel_Merino.jpg

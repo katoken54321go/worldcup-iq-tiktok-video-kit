@@ -1,0 +1,2 @@
+- Guardian live: https://www.theguardian.com/football/live/2026/jun/27/fifa-world-cup-2026-live-new-zealand-v-belgium-updates-nzl-vs-bel-group-g-match-score-latest
+- Oceania Football report: https://www.oceaniafootball.com/all-whites-eliminated-while-cape-verde-make-historic-progression/

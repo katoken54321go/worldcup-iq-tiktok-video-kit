@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.29,
+      "duration_seconds": 8.29,
+      "narration": "ロナウド、夢をつなぎました！ポルトガルがクロアチアを二対一で破り、ベストじゅうろくへ進出です。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.29,
+      "end_seconds": 16.32,
+      "duration_seconds": 8.03,
+      "narration": "ごじゅうさんぷん、イバン・ペリシッチが先制。クロアチアが後半に試合を動かし、ポルトガルを追い込みます。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 16.32,
+      "end_seconds": 24.9,
+      "duration_seconds": 8.58,
+      "narration": "しかし、ろくじゅうはっぷん。VARを経て得たPKを、クリスティアーノ・ロナウドがきっちり決めて同点です。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 24.9,
+      "end_seconds": 38.36,
+      "duration_seconds": 13.46,
+      "narration": "そしてきゅうじゅっぷんプラスよんぷん、ゴンサロ・ラモスが決勝弾。最後はVARのドラマもありましたが、ポルトガルがスペインとのラウンドオブじゅうろくへ進みます。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.09,
+      "duration_seconds": 7.09,
+      "narration": "C罗点球续命，葡萄牙二比一逆转克罗地亚，晋级世界杯十六强。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.09,
+      "end_seconds": 15.67,
+      "duration_seconds": 8.58,
+      "narration": "第53分钟，佩里西奇为克罗地亚先拔头筹，葡萄牙被逼到必须进攻的局面。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 15.67,
+      "end_seconds": 26.0,
+      "duration_seconds": 10.33,
+      "narration": "第68分钟，VAR之后葡萄牙获得点球，克里斯蒂亚诺 罗纳尔多冷静命中，把比分扳平。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 26.0,
+      "end_seconds": 34.52,
+      "duration_seconds": 8.52,
+      "narration": "第90加4分钟，贡萨洛 拉莫斯完成绝杀。葡萄牙惊险晋级，下一轮将面对西班牙。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 6.54,
+      "duration_seconds": 6.54,
+      "narration": "Ronaldo keeps Portugal alive! Portugal beat Croatia two one, and move into the Round of 16."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 6.54,
+      "end_seconds": 13.54,
+      "duration_seconds": 7.0,
+      "narration": "In the fifty third minute, Ivan Perisic gave Croatia the lead, and Portugal were suddenly under real pressure."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 13.54,
+      "end_seconds": 21.69,
+      "duration_seconds": 8.15,
+      "narration": "Then came the VAR check and the penalty. In the sixty eighth, Cristiano Ronaldo scored from the spot to make it one one."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 21.69,
+      "end_seconds": 30.59,
+      "duration_seconds": 8.9,
+      "narration": "At ninety plus four, Goncalo Ramos glanced in the winner from Rafael Leao's cross. Portugal survive the drama and set up Spain next."
+    }
+  ]
+}

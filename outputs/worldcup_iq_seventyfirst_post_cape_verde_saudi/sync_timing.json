@@ -1,0 +1,92 @@
+{
+  "ja": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.19,
+      "duration_seconds": 10.19,
+      "narration": "カーボベルデ、夢の決勝トーナメントです！ サウジアラビアとゼロ対ゼロ、初出場で歴史を作りました。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 10.19,
+      "end_seconds": 20.33,
+      "duration_seconds": 10.14,
+      "narration": "この試合で必要だったのは勝ち点一。カーボベルデは中央を締め、焦らず、相手に決定的な形を作らせません。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 20.33,
+      "end_seconds": 30.57,
+      "duration_seconds": 10.24,
+      "narration": "ケビン・ピナを中心に中盤で粘り、守備ラインも集中を切らさない。派手さよりも、全員で積み上げた九十分でした。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 30.57,
+      "end_seconds": 40.48,
+      "duration_seconds": 9.91,
+      "narration": "三試合すべて引き分け、それでもグループ二位。次はアルゼンチン、でもこのチームなら、また夢を見せてくれるかもしれません。"
+    }
+  ],
+  "zh": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.29,
+      "duration_seconds": 8.29,
+      "narration": "佛得角创造世界杯童话！零比零战平沙特，首次参赛就进入淘汰赛。"
+    },
+    {
+      "scene": 2,
+      "start_seconds": 8.29,
+      "end_seconds": 17.64,
+      "duration_seconds": 9.35,
+      "narration": "他们需要的就是一分。面对沙特的推进，佛得角守住中路，不给对手轻松的终结机会。"
+    },
+    {
+      "scene": 3,
+      "start_seconds": 17.64,
+      "end_seconds": 27.28,
+      "duration_seconds": 9.64,
+      "narration": "凯文皮纳在中场不断稳定节奏，后防线也保持专注。九十分钟，每个人都完成了任务。"
+    },
+    {
+      "scene": 4,
+      "start_seconds": 27.28,
+      "end_seconds": 35.25,
+      "duration_seconds": 7.97,
+      "narration": "三场平局，小组第二。下一轮面对阿根廷，但这个故事，已经足够震撼。"
+    }
+  ],
+  "en": [
+    {
+      "scene": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 7.38,
+      "duration_seconds": 7.38,
+      "narration": "Cape Verde have made World Cup history! A nil-nil draw with Saudi Arabia sends the debutants to the knockouts."
+    },
+    {
+      "scene": 2,
+      "start_seconds": 7.38,
+      "end_seconds": 12.72,
+      "duration_seconds": 5.34,
+      "narration": "They needed one point, and they managed the match with discipline, patience, and belief."
+    },
+    {
+      "scene": 3,
+      "start_seconds": 12.72,
+      "end_seconds": 20.51,
+      "duration_seconds": 7.79,
+      "narration": "Kevin Pina helped steady the midfield, while the back line kept Saudi Arabia away from the clearest chances."
+    },
+    {
+      "scene": 4,
+      "start_seconds": 20.51,
+      "end_seconds": 26.56,
+      "duration_seconds": 6.05,
+      "narration": "Three draws, second in Group H, and Argentina next. The dream is still alive."
+    }
+  ]
+}
